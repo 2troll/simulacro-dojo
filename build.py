@@ -101,7 +101,31 @@ def main():
             continue
         with open(os.path.join(RAIZ, "www", f"bank-{examen}.json"), "w", encoding="utf-8") as f:
             json.dump(sets, f, ensure_ascii=False, separators=(",", ":"))
+    if not sys.argv[1:] and not temario():
+        error = True
     sys.exit(1 if error else 0)
+
+
+def temario():
+    """Copia datos/temario.json a www/ tras comprobar su forma (técnicas de cada tema, para la pestaña Temario)."""
+    ruta = os.path.join(RAIZ, "datos", "temario.json")
+    if not os.path.exists(ruta):
+        print("temario: no hay datos/temario.json (la pestaña dirá «en preparación»)")
+        return True
+    datos = cargar(ruta)
+    malos = 0
+    for examen, temas in datos.items():
+        for t in temas:
+            if not t.get("titulo") or not isinstance(t.get("tecnicas"), list) or not t["tecnicas"]:
+                print(f"  [temario/{examen}] tema sin título o sin técnicas: {t.get('id')}")
+                malos += 1
+        print(f"temario {examen}: {len(temas)} temas, {sum(len(t.get('tecnicas') or []) for t in temas)} técnicas")
+    if malos:
+        print("ERROR: temario con temas rotos", file=sys.stderr)
+        return False
+    with open(os.path.join(RAIZ, "www", "temario.json"), "w", encoding="utf-8") as f:
+        json.dump(datos, f, ensure_ascii=False, separators=(",", ":"))
+    return True
 
 
 if __name__ == "__main__":

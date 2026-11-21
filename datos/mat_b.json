@@ -1,0 +1,762 @@
+[
+ {
+  "sec": "algebra",
+  "task": "Algebra: equations and inequalities",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Solve the equation |x − 3| = 2x − 3.",
+    "o": [
+     "x = 2",
+     "x = 0",
+     "x = 0, x = 2",
+     "x = 6"
+    ],
+    "a": 0,
+    "e": "Valor absoluto: exige 2x − 3 ≥ 0, es decir x ≥ 3/2.\nCaso x ≥ 3: x − 3 = 2x − 3 → x = 0, que no cumple x ≥ 3.\nCaso x < 3: 3 − x = 2x − 3 → x = 2, que cumple 3/2 ≤ x < 3.\nComprueba: |2 − 3| = 1 y 2·2 − 3 = 1. Con x = 0: |−3| = 3 pero 2·0 − 3 = −3, falso."
+   }
+  ]
+ },
+ {
+  "sec": "algebra",
+  "task": "Algebra: equations and inequalities",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Solve the equation √(3x + 1) − √(x − 1) = 2.",
+    "o": [
+     "x = 5",
+     "x = 1, x = 5",
+     "x = 1",
+     "x = −1, x = 5"
+    ],
+    "a": 1,
+    "e": "Dominio: x ≥ 1. Aísla: √(3x + 1) = 2 + √(x − 1) y eleva al cuadrado: 3x + 1 = 4 + 4√(x − 1) + x − 1.\nSimplifica: 2x − 2 = 4√(x − 1) → x − 1 = 2√(x − 1) → √(x − 1)(√(x − 1) − 2) = 0.\nAsí √(x − 1) = 0 (x = 1) o √(x − 1) = 2 (x = 5). Truco: no dividas entre √(x − 1), perderías x = 1.\nComprueba: x = 1: √4 − 0 = 2 ✓. x = 5: √16 − √4 = 2 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "algebra",
+  "task": "Algebra: equations and inequalities",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "For which values of a does the equation x² − 2ax + a + 6 = 0 have exactly one solution?",
+    "o": [
+     "a = 2, a = −3",
+     "a = 3",
+     "a = −2, a = 3",
+     "a = −2, a = 6"
+    ],
+    "a": 2,
+    "e": "Una sola solución ⇔ discriminante 0: D = 4a² − 4(a + 6) = 4(a² − a − 6) = 0.\na² − a − 6 = (a − 3)(a + 2) = 0 → a = 3 o a = −2.\nComprueba: a = 3 → x² − 6x + 9 = (x − 3)² (raíz doble x = 3). a = −2 → x² + 4x + 4 = (x + 2)² (raíz doble x = −2)."
+   }
+  ]
+ },
+ {
+  "sec": "algebra",
+  "task": "Algebra: equations and inequalities",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "How many integers x satisfy the inequality |x² − 4x| < 5?",
+    "o": [
+     "4",
+     "6",
+     "7",
+     "5"
+    ],
+    "a": 3,
+    "e": "|u| < 5 ⇔ −5 < u < 5 con u = x² − 4x.\nx² − 4x = (x − 2)² − 4 ≥ −4 > −5, así que la parte izquierda se cumple siempre.\nQueda x² − 4x − 5 < 0 → (x − 5)(x + 1) < 0 → −1 < x < 5, o sea x = 0, 1, 2, 3, 4.\nComprueba: x = −1 da |1 + 4| = 5, no es < 5 (extremo excluido); x = 4 da |16 − 16| = 0 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "algebra",
+  "task": "Algebra: equations and inequalities",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "If x + y = 5 and x² + y² = 17, find x³ + y³.",
+    "o": [
+     "65",
+     "85",
+     "113",
+     "45"
+    ],
+    "a": 0,
+    "e": "De (x + y)² = x² + 2xy + y²: 25 = 17 + 2xy → xy = 4.\nx³ + y³ = (x + y)(x² − xy + y²) = 5·(17 − 4) = 5·13 = 65.\nComprueba: x, y son raíces de t² − 5t + 4 = 0, o sea 1 y 4: 1 + 64 = 65 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "funcs",
+  "task": "Functions and graphs",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "How many integers belong to the domain of f(x) = √(9 − x²) / (x − 1)?",
+    "o": [
+     "7",
+     "6",
+     "5",
+     "4"
+    ],
+    "a": 1,
+    "e": "Dos condiciones: 9 − x² ≥ 0 → −3 ≤ x ≤ 3, y el denominador x − 1 ≠ 0 → x ≠ 1.\nEnteros de −3 a 3: son 7. Quita x = 1: quedan 6.\nComprueba: −3, −2, −1, 0, 2, 3."
+   }
+  ]
+ },
+ {
+  "sec": "funcs",
+  "task": "Functions and graphs",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Find the smallest value of the function f(x) = |x − 1| + |x − 4| + |x + 2|.",
+    "o": [
+     "5",
+     "7",
+     "6",
+     "9"
+    ],
+    "a": 2,
+    "e": "Suma de distancias a −2, 1 y 4: el mínimo está en la mediana, x = 1 (el punto del medio).\nf(1) = 0 + 3 + 3 = 6.\nComprueba los otros puntos críticos: f(−2) = 3 + 6 + 0 = 9 y f(4) = 3 + 0 + 6 = 9, mayores. Entre ellos la función es lineal a trozos, así que 6 es el mínimo."
+   }
+  ]
+ },
+ {
+  "sec": "funcs",
+  "task": "Functions and graphs",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "For which a is the smallest value of f(x) = x² − 4x + a on the segment [3, 5] equal to 5?",
+    "o": [
+     "9",
+     "0",
+     "2",
+     "8"
+    ],
+    "a": 3,
+    "e": "El vértice está en x = 2, fuera de [3, 5]; a su derecha la parábola crece, así que el mínimo en [3, 5] está en x = 3.\nf(3) = 9 − 12 + a = a − 3 = 5 → a = 8.\nTruco: no uses el vértice (daría a = 9, error). Comprueba: f(x) = x² − 4x + 8, f(3) = 5, f(5) = 13."
+   }
+  ]
+ },
+ {
+  "sec": "funcs",
+  "task": "Functions and graphs",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Let f(x) = 2x + 3 and g(x) = x² − 1. Solve the equation f(g(x)) = 19.",
+    "o": [
+     "x = 3, x = −3",
+     "x = 3",
+     "x = 9, x = −9",
+     "x = 6, x = −6"
+    ],
+    "a": 0,
+    "e": "f(g(x)) = 2(x² − 1) + 3 = 2x² + 1.\n2x² + 1 = 19 → x² = 9 → x = 3 o x = −3.\nComprueba: g(3) = 8 y f(8) = 19; g(−3) = 8 también."
+   }
+  ]
+ },
+ {
+  "sec": "funcs",
+  "task": "Functions and graphs",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "For which positive k does the equation |x² − 4x| = k have exactly three solutions?",
+    "o": [
+     "k = 2",
+     "k = 4",
+     "k = 0",
+     "k = 8"
+    ],
+    "a": 1,
+    "e": "Dibuja y = |x² − 4x|: la parábola con la parte negativa reflejada. Los ceros están en x = 0 y x = 4; el vértice (2, −4) se refleja en (2, 4), un máximo local.\nTres cortes con la recta y = k ocurren cuando k pasa justo por ese pico: k = 4.\nComprueba: x² − 4x = 4 → x = 2 ± 2√2 (dos raíces) y x² − 4x = −4 → (x − 2)² = 0 → x = 2. Total 3. Con 0 < k < 4 hay 4 soluciones y con k > 4 solo 2."
+   }
+  ]
+ },
+ {
+  "sec": "logs",
+  "task": "Exponents and logarithms",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Solve the equation 4^x − 5·2^x + 4 = 0.",
+    "o": [
+     "x = 1, x = 4",
+     "x = 0, x = 4",
+     "x = 0, x = 2",
+     "x = 2"
+    ],
+    "a": 2,
+    "e": "Sea t = 2^x > 0; como 4^x = t², queda t² − 5t + 4 = 0 → t = 1 o t = 4.\n2^x = 1 → x = 0; 2^x = 4 → x = 2.\nComprueba: x = 0: 1 − 5 + 4 = 0 ✓. x = 2: 16 − 20 + 4 = 0 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "logs",
+  "task": "Exponents and logarithms",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "How many integer solutions does the inequality log₂(x − 1) + log₂(x − 3) < 5 have?",
+    "o": [
+     "11",
+     "10",
+     "3",
+     "4"
+    ],
+    "a": 3,
+    "e": "Dominio: x − 1 > 0 y x − 3 > 0 → x > 3.\nUnimos logaritmos: log₂((x − 1)(x − 3)) < 5 → (x − 1)(x − 3) < 32 → x² − 4x − 29 < 0 → 2 − √33 < x < 2 + √33 (≈ −3,74 < x < 7,74).\nCon x > 3: 3 < x < 7,74, enteros 4, 5, 6, 7 → 4 soluciones.\nTrampa: sin el dominio saldrían 11 enteros (−3 a 7). Comprueba x = 7: log₂6 + log₂4 ≈ 4,58 < 5 ✓; x = 8: log₂7 + log₂5 ≈ 5,13 ✗."
+   }
+  ]
+ },
+ {
+  "sec": "logs",
+  "task": "Exponents and logarithms",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Find the sum of all integer solutions of the inequality log_{1/2}(x² − 3x) ≥ −2.",
+    "o": [
+     "3",
+     "9",
+     "4",
+     "0"
+    ],
+    "a": 0,
+    "e": "Dominio: x² − 3x > 0 → x < 0 o x > 3.\nBase 1/2 < 1: al quitar el logaritmo la desigualdad se invierte. −2 = log_{1/2} 4, luego x² − 3x ≤ 4 → (x − 4)(x + 1) ≤ 0 → −1 ≤ x ≤ 4.\nIntersección con el dominio: [−1, 0) ∪ (3, 4]. Enteros: −1 y 4. Suma: 3.\nComprueba: x = −1: x² − 3x = 4, log_{1/2} 4 = −2 ✓. x = 4: 16 − 12 = 4 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "logs",
+  "task": "Exponents and logarithms",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Compute log₂3 · log₃5 · log₅16.",
+    "o": [
+     "3",
+     "4",
+     "2",
+     "8"
+    ],
+    "a": 1,
+    "e": "Cadena de cambio de base: log₂3 · log₃5 · log₅16 = (ln3/ln2)(ln5/ln3)(ln16/ln5) = ln16/ln2 = log₂16.\nlog₂16 = 4.\nComprueba: 2⁴ = 16 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "logs",
+  "task": "Exponents and logarithms",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Solve the equation log₂x + log_x 2 = 5/2.",
+    "o": [
+     "x = 4, x = 1/4",
+     "x = 4",
+     "x = 4, x = √2",
+     "x = 2, x = 1/2"
+    ],
+    "a": 2,
+    "e": "Dominio: x > 0, x ≠ 1. Sea t = log₂x; entonces log_x 2 = 1/t.\nt + 1/t = 5/2 → 2t² − 5t + 2 = 0 → t = 2 o t = 1/2.\nt = 2 → x = 4; t = 1/2 → x = 2^(1/2) = √2.\nComprueba: x = 4: 2 + 1/2 = 5/2 ✓. x = √2: 1/2 + 2 = 5/2 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "seqs",
+  "task": "Sequences",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "In an arithmetic sequence a₃ = 7 and a₈ = 22. Find the sum of the first 20 terms.",
+    "o": [
+     "600",
+     "580",
+     "610",
+     "590"
+    ],
+    "a": 3,
+    "e": "a₈ − a₃ = 5d = 15 → d = 3. Entonces a₁ = a₃ − 2d = 1.\nS₂₀ = 20(2a₁ + 19d)/2 = 10(2 + 57) = 590.\nComprueba: a₂₀ = 1 + 19·3 = 58 y S₂₀ = 20(1 + 58)/2 = 590 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "seqs",
+  "task": "Sequences",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The first term of a geometric sequence is 3 and the common ratio is 2. What is the smallest n for which the sum of the first n terms exceeds 1000?",
+    "o": [
+     "9",
+     "8",
+     "10",
+     "11"
+    ],
+    "a": 0,
+    "e": "Sₙ = 3(2ⁿ − 1) > 1000 → 2ⁿ > 334,3…\n2⁸ = 256 < 334, 2⁹ = 512 > 334 → n = 9.\nComprueba: S₈ = 3·255 = 765 < 1000 y S₉ = 3·511 = 1533 > 1000 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "seqs",
+  "task": "Sequences",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "A sequence is defined by a₁ = 2 and aₙ₊₁ = 3aₙ − 2. Find a₅.",
+    "o": [
+     "80",
+     "82",
+     "81",
+     "244"
+    ],
+    "a": 1,
+    "e": "Calcula paso a paso: a₂ = 3·2 − 2 = 4; a₃ = 3·4 − 2 = 10; a₄ = 3·10 − 2 = 28; a₅ = 3·28 − 2 = 82.\nTruco rápido: aₙ − 1 se triplica cada vez (1, 3, 9, 27, 81), luego a₅ = 81 + 1 = 82.\nComprueba con la fórmula aₙ = 3ⁿ⁻¹ + 1: 81 + 1 = 82 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "seqs",
+  "task": "Sequences",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The sum of the first n terms of a sequence is Sₙ = n² + 2n. Find a₁₀.",
+    "o": [
+     "120",
+     "19",
+     "21",
+     "23"
+    ],
+    "a": 2,
+    "e": "El término n es la diferencia de sumas: a₁₀ = S₁₀ − S₉.\nS₁₀ = 100 + 20 = 120 y S₉ = 81 + 18 = 99 → a₁₀ = 21.\nComprueba: aₙ = 2n + 1 (para n = 1: S₁ = 3 = 2·1 + 1), y 2·10 + 1 = 21 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "seqs",
+  "task": "Sequences",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Three numbers form an increasing arithmetic progression. Their sum is 21 and their product is 231. Find the largest number.",
+    "o": [
+     "9",
+     "10",
+     "14",
+     "11"
+    ],
+    "a": 3,
+    "e": "Pon los números como 7 − d, 7 y 7 + d (la suma 21 da el del medio: 21/3 = 7).\nProducto: 7(49 − d²) = 231 → 49 − d² = 33 → d² = 16 → d = 4 (creciente).\nLos números son 3, 7 y 11; el mayor es 11.\nComprueba: 3 + 7 + 11 = 21 y 3·7·11 = 231 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "trig",
+  "task": "Trigonometry",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "If tan α = 2, find (sin α + cos α)/(sin α − cos α).",
+    "o": [
+     "3",
+     "1/3",
+     "2",
+     "1"
+    ],
+    "a": 0,
+    "e": "Divide numerador y denominador entre cos α: (tan α + 1)/(tan α − 1).\nCon tan α = 2: (2 + 1)/(2 − 1) = 3.\nComprueba con α = arctan 2: sen ≈ 0,894 y cos ≈ 0,447 → 1,342/0,447 = 3 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "trig",
+  "task": "Trigonometry",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Solve 2cos²x − 3cos x + 1 = 0 on the interval [0, 2π]. Find the sum of all solutions.",
+    "o": [
+     "3π",
+     "4π",
+     "2π",
+     "5π"
+    ],
+    "a": 1,
+    "e": "Sea t = cos x: 2t² − 3t + 1 = 0 → t = 1 o t = 1/2.\ncos x = 1 → x = 0 y x = 2π (ambos están en el intervalo cerrado).\ncos x = 1/2 → x = π/3 y x = 5π/3.\nSuma: 0 + 2π + π/3 + 5π/3 = 4π.\nComprueba: cos(π/3) = 1/2 → 2·1/4 − 3/2 + 1 = 0 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "trig",
+  "task": "Trigonometry",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Solve cos 2x + 3 sin x = 2 on the interval [0, 2π]. Find the sum of all solutions.",
+    "o": [
+     "π",
+     "2π",
+     "3π/2",
+     "5π/2"
+    ],
+    "a": 2,
+    "e": "Usa cos 2x = 1 − 2sen²x: 1 − 2s² + 3s = 2 → 2s² − 3s + 1 = 0, con s = sen x → s = 1 o s = 1/2.\nsen x = 1 → x = π/2. sen x = 1/2 → x = π/6 y x = 5π/6.\nSuma: π/2 + π/6 + 5π/6 = π/2 + π = 3π/2.\nComprueba x = π/6: cos(π/3) + 3·1/2 = 1/2 + 3/2 = 2 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "trig",
+  "task": "Trigonometry",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Compute sin 15° · cos 15°.",
+    "o": [
+     "1/2",
+     "√3/4",
+     "√2/4",
+     "1/4"
+    ],
+    "a": 3,
+    "e": "Fórmula del ángulo doble: sen 2α = 2 sen α cos α → sen α cos α = sen(2α)/2.\nCon α = 15°: sen 30°/2 = (1/2)/2 = 1/4.\nComprueba: 0,2588 · 0,9659 ≈ 0,25 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "trig",
+  "task": "Trigonometry",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "How many solutions does the equation sin x = x/10 have?",
+    "o": [
+     "7",
+     "5",
+     "6",
+     "9"
+    ],
+    "a": 0,
+    "e": "Dibuja y = sen x y la recta y = x/10. Solo hay cortes con |x| ≤ 10 (porque |sen x| ≤ 1).\nx = 0 es solución. Para x > 0: un corte en (π/2, π) y dos cortes en la joroba (2π, 3π), donde la senoide llega a 1 y la recta vale ≈ 0,63-0,94. La joroba 4π ≈ 12,6 ya queda fuera.\nPor simetría (ambas funciones son impares) hay otras 3 con x < 0. Total: 1 + 3 + 3 = 7.\nComprueba numéricamente: raíces ≈ 0; ±2,85; ±7,07; ±8,42."
+   }
+  ]
+ },
+ {
+  "sec": "geom",
+  "task": "Plane geometry",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The sides of a triangle are 7, 8 and 9. Find its area.",
+    "o": [
+     "12√10",
+     "12√5",
+     "18√5",
+     "36"
+    ],
+    "a": 1,
+    "e": "Herón: semiperímetro p = (7 + 8 + 9)/2 = 12.\nÁrea = √(12·5·4·3) = √720 = √(144·5) = 12√5.\nComprueba: ≈ 26,83. Con el teorema del coseno: cos A (ángulo entre 7 y 8) = (49 + 64 − 81)/(2·56) = 2/7, sen A = √45/7 y ½·7·8·sen A = 4√45 = 12√5 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "geom",
+  "task": "Plane geometry",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "In triangle ABC, AB = 5, AC = 7 and ∠A = 60°. Find the radius of the circumscribed circle.",
+    "o": [
+     "√39",
+     "2√13",
+     "√13",
+     "13"
+    ],
+    "a": 2,
+    "e": "Teorema del coseno: BC² = 25 + 49 − 2·5·7·cos 60° = 74 − 35 = 39 → BC = √39.\nTeorema del seno: BC / sen A = 2R → R = √39 / (2·(√3/2)) = √39/√3 = √13.\nComprueba: 2R = 2√13 ≈ 7,21 = √39/(√3/2) ≈ 6,245/0,866 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "geom",
+  "task": "Plane geometry",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Chords AB and CD of a circle intersect at point P. AP = 4, PB = 9 and CP = 3. Find PD.",
+    "o": [
+     "7",
+     "27/4",
+     "6",
+     "12"
+    ],
+    "a": 3,
+    "e": "Potencia del punto (teorema de las cuerdas): AP·PB = CP·PD.\n4·9 = 3·PD → PD = 36/3 = 12.\nComprueba: 3·12 = 36 = 4·9 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "geom",
+  "task": "Plane geometry",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "A circle is inscribed in an isosceles trapezoid whose bases are 4 and 16. Find the radius of the circle.",
+    "o": [
+     "4",
+     "5",
+     "6",
+     "8"
+    ],
+    "a": 0,
+    "e": "Si un trapecio tiene circunferencia inscrita, suma de bases = suma de lados no paralelos: 4 + 16 = 2·lado → lado = 10.\nAltura: h² = 10² − ((16 − 4)/2)² = 100 − 36 = 64 → h = 8. El diámetro es la altura, así que r = 4.\nComprueba: r = √(ab)/2 = √64/2 = 4 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "geom",
+  "task": "Plane geometry",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "In triangle ABC, AB = 6, AC = 3 and ∠A = 120°. Find the length of the bisector of angle A.",
+    "o": [
+     "3",
+     "2",
+     "4",
+     "√3"
+    ],
+    "a": 1,
+    "e": "Área del triángulo total = suma de las áreas de los dos triángulos que forma la bisectriz (cada uno con ángulo 60°):\n½·6·3·sen 120° = ½·6·L·sen 60° + ½·3·L·sen 60°.\nComo sen 120° = sen 60°: 18 = 6L + 3L = 9L → L = 2.\nComprueba con la fórmula 2bc·cos(A/2)/(b + c) = 2·18·(1/2)/9 = 2 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "prob",
+  "task": "Combinatorics and probability",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "How many four-digit numbers with all digits different are even?",
+    "o": [
+     "2240",
+     "2520",
+     "2296",
+     "2160"
+    ],
+    "a": 2,
+    "e": "Cuenta por la última cifra.\nTermina en 0: las otras tres cifras (de 9 restantes, sin repetir) → 9·8·7 = 504.\nTermina en 2, 4, 6 u 8 (4 opciones): la primera cifra no puede ser 0 ni la última → 8 opciones; luego 8 y 7 para las demás → 4·8·8·7 = 1792.\nTotal: 504 + 1792 = 2296.\nComprueba: hay 4536 números de cuatro cifras distintas, y 2296 es algo más de la mitad, razonable (el 0 final se suma)."
+   }
+  ]
+ },
+ {
+  "sec": "prob",
+  "task": "Combinatorics and probability",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "A box contains 5 white and 3 black balls. Two balls are drawn one after the other without replacement. What is the probability that both are black?",
+    "o": [
+     "9/64",
+     "3/8",
+     "1/4",
+     "3/28"
+    ],
+    "a": 3,
+    "e": "Sin reposición: P = 3/8 · 2/7 = 6/56 = 3/28.\nTruco: con reposición sería (3/8)² = 9/64, trampa habitual.\nComprueba con combinaciones: C(3,2)/C(8,2) = 3/28 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "prob",
+  "task": "Combinatorics and probability",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Two fair dice are rolled and the sum is 8. What is the probability that at least one die shows 6?",
+    "o": [
+     "2/5",
+     "1/3",
+     "11/36",
+     "1/2"
+    ],
+    "a": 0,
+    "e": "Probabilidad condicionada: los casos con suma 8 son (2,6), (3,5), (4,4), (5,3), (6,2) → 5 casos igual de probables.\nCon algún 6: (2,6) y (6,2) → 2 casos.\nP = 2/5. Trampa: 11/36 es la probabilidad sin condicionar.\nComprueba: 2 de 5 = 0,4."
+   }
+  ]
+ },
+ {
+  "sec": "prob",
+  "task": "Combinatorics and probability",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "A committee of 4 people is chosen from 5 men and 4 women. In how many ways can it include at least 2 women?",
+    "o": [
+     "75",
+     "81",
+     "60",
+     "86"
+    ],
+    "a": 1,
+    "e": "Más fácil por el complemento: total C(9,4) = 126.\nNinguna mujer: C(5,4) = 5. Una mujer: 4·C(5,3) = 40.\nAl menos 2 mujeres: 126 − 5 − 40 = 81.\nComprueba sumando directamente: 2 mujeres C(4,2)·C(5,2) = 60, 3 mujeres 4·5 = 20, 4 mujeres 1 → 81 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "prob",
+  "task": "Combinatorics and probability",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "A fair coin is tossed 5 times. Given that at least one head appeared, what is the probability of exactly 3 heads?",
+    "o": [
+     "5/16",
+     "3/5",
+     "10/31",
+     "1/3"
+    ],
+    "a": 2,
+    "e": "Condicionada: P(A | B) = P(A y B)/P(B).\nExactamente 3 caras: C(5,3)/32 = 10/32 (ya implica al menos una cara).\nAl menos una cara: 1 − 1/32 = 31/32.\nP = (10/32)/(31/32) = 10/31. Trampa: 5/16 es sin condicionar.\nComprueba: 31 secuencias válidas, 10 con 3 caras."
+   }
+  ]
+ },
+ {
+  "sec": "words",
+  "task": "Word problems",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Pipe A fills a pool in 12 hours, pipe B fills it in 8 hours, and drain C empties the full pool in 24 hours. All three are open at once and the pool is empty. How many hours to fill it?",
+    "o": [
+     "5",
+     "8",
+     "10",
+     "6"
+    ],
+    "a": 3,
+    "e": "Velocidades (parte de la piscina por hora): A = 1/12, B = 1/8, C = −1/24.\nSuma: (2 + 3 − 1)/24 = 4/24 = 1/6 por hora → 6 horas.\nComprueba: en 6 h entran 6/12 + 6/8 = 1,25 de piscina y salen 6/24 = 0,25 → queda 1 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "words",
+  "task": "Word problems",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "A jacket costs 2500 rubles. In a sale its price is cut by 20%, and then the new price is cut by a further 10%. What is the final price in rubles?",
+    "o": [
+     "1800",
+     "1750",
+     "1875",
+     "2000"
+    ],
+    "a": 0,
+    "e": "Los descuentos se encadenan, no se suman: 2500·0,8 = 2000; luego 2000·0,9 = 1800.\nTrampa: 20% + 10% = 30% daría 1750, que es falso.\nComprueba: 0,8·0,9 = 0,72 → 2500·0,72 = 1800 ✓ (descuento total del 28%)."
+   }
+  ]
+ },
+ {
+  "sec": "words",
+  "task": "Word problems",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "A boat travels 36 km downstream and then 36 km back upstream in a total of 5 hours. The speed of the river current is 3 km/h. Find the speed of the boat in still water (km/h).",
+    "o": [
+     "12",
+     "15",
+     "18",
+     "9"
+    ],
+    "a": 1,
+    "e": "Sea v la velocidad del bote: 36/(v + 3) + 36/(v − 3) = 5.\nCon denominador común: 36·2v = 5(v² − 9) → 5v² − 72v − 45 = 0.\nD = 5184 + 900 = 6084 = 78² → v = (72 + 78)/10 = 15 (la otra raíz es negativa).\nComprueba: 36/18 + 36/12 = 2 + 3 = 5 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "words",
+  "task": "Word problems",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Two workers together finish a job in 12 days. The first worker alone would need 10 days less than the second. In how many days would the second worker finish the job alone?",
+    "o": [
+     "20",
+     "24",
+     "30",
+     "40"
+    ],
+    "a": 2,
+    "e": "Sea x los días del segundo: 1/x + 1/(x − 10) = 1/12.\nMultiplica por 12x(x − 10): 12(2x − 10) = x² − 10x → x² − 34x + 120 = 0 → x = 30 o x = 4.\nx debe ser mayor que 10 (si no el primero tendría días negativos), así que x = 30.\nComprueba: 1/30 + 1/20 = 2/60 + 3/60 = 5/60 = 1/12 ✓."
+   }
+  ]
+ },
+ {
+  "sec": "words",
+  "task": "Word problems",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "An alloy containing 40% copper is mixed with 6 kg of another alloy containing 70% copper. How many kilograms of the first alloy are needed to obtain an alloy with 50% copper?",
+    "o": [
+     "9",
+     "18",
+     "8",
+     "12"
+    ],
+    "a": 3,
+    "e": "Sea x los kg de la primera aleación. Cobre: 0,4x + 0,7·6 = 0,5(x + 6).\n0,4x + 4,2 = 0,5x + 3 → 1,2 = 0,1x → x = 12.\nComprueba: cobre = 4,8 + 4,2 = 9 kg de 18 kg totales = 50% ✓."
+   }
+  ]
+ }
+]

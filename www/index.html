@@ -789,6 +789,19 @@ body:has(.lc-card) .mnav{display:none}
 .ru27 .prio{position:static;justify-self:start;transform:none;margin:0}
 .ru27-f{font:600 13.5px/1.45 var(--f-body);color:var(--ink-2)}
 .ru27-nota{font-size:14px;margin:0 0 24px}
+/* Rusia 2027: por partes y temario */
+.parte-g{margin:28px 0}.parte-g h2{margin:4px 0 6px}.parte-g>p{margin-top:0}
+.parte{border-top:1px solid var(--line);padding:16px 0}
+.parte-h{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline;margin-bottom:10px}.parte-h .muted{font-size:14px;flex-basis:100%}
+.partes-intro p{margin:0 0 10px}
+.temario{display:grid;gap:12px}
+.tema summary{cursor:pointer;display:flex;gap:12px;align-items:baseline;font-size:18px;list-style:none}
+.tema summary::-webkit-details-marker{display:none}
+.tema-n{color:var(--accent);font-weight:700}
+.tec{border-left:3px solid var(--accent);padding:2px 0 2px 14px;margin:16px 0}.tec h4{margin:0 0 6px}
+.ej{background:var(--paper,rgba(0,0,0,.03));border-radius:12px;padding:12px 14px;margin-top:10px;display:grid;gap:8px}
+.ej .sol{margin:0;padding-left:20px}.tema-kv{display:grid;gap:2px}
+.tec-mini{margin-top:6px;border-top:1px dashed var(--line);padding-top:8px}.tec-mini summary{cursor:pointer}.tec-mini .tec{margin:10px 0}
 </style>
 
 <div id="app"></div>
@@ -979,7 +992,7 @@ const EX = {
     blurb:"Gramática, phrasal verbs, preposiciones, expresiones, formación de palabras, lectura y escucha de verdadero o falso, como en el test de la Financiera.",
     secs:["grammar","vocab","reading","listening"],
     blueprint:[["Grammar",6],["Phrasal verbs and prepositions",3],["Idioms and collocations",2],["Word formation",2],["Reading comprehension",1],["Listening: true or false",1]],
-    full:[["Grammar",15],["Phrasal verbs and prepositions",8],["Idioms and collocations",7],["Reading comprehension",2],["Listening: true or false",2]],fullTxt:"48 preguntas · 80 min",
+    full:[["Grammar",15],["Phrasal verbs and prepositions",8],["Idioms and collocations",7],["Reading comprehension",2],["Listening: true or false",1],["Listening: who says it",1]],fullTxt:"48 preguntas · 80 min",
     easy:[["Grammar",4],["Phrasal verbs and prepositions",2],["Idioms and collocations",2],["Word formation",2],["Listening: true or false",1]],
     fmtHead:["Sección","Qué entra","Preguntas","Truco"],
     format:[["Listening","5 de verdadero o falso y 5 de relacionar cada frase con quien la dice","10","Apunta números y nombres"],["Reading","Un texto de tema general con preguntas de opción múltiple","10","Lee primero las preguntas"],["Vocabulary","Phrasal verbs, preposiciones y expresiones (idioms)","15","Aprende las partículas"],["Grammar","Artículos, pronombres, tiempos verbales y formas no personales, modales y condicionales","15","Busca la palabra clave"]],
@@ -1024,6 +1037,133 @@ const EX = {
       ["Lectura A1","Lee primero las preguntas y busca en el texto nombres, números y días de la semana: en el A1 casi todo está escrito tal cual."]
     ]}
 };
+/* ============ Rusia 2027: exámenes por partes con el formato real ============ */
+// Cada parte es un trozo del examen real (mismo tipo de pregunta y mismos temas) con MODELOS versiones.
+// mezcla: [tareas separadas por |, nº de sets, niveles permitidos, mínimo de preguntas por set].
+// Los modelos recorren el banco por ventanas: los temas se repiten y las preguntas cambian.
+const PARTES=[
+  {id:"hse",titulo:"HSE · Matemáticas (test 1)",cuando:"Desde el 25-01-2027 · online con cámara",real:"El examen real: 10 problemas en 180 min. Del 1 al 6 solo la respuesta (7 puntos cada uno), el 7 y el 8 respuesta con el esquema (13) y el 9 y el 10 solución completa (16).",
+   partes:[
+    {id:"hse-a",x:"mat",titulo:"Problemas 1-3 · solo la respuesta",que:"Ecuaciones, logaritmos y sucesiones o funciones",min:25,real:true,mezcla:[["Algebra: equations and inequalities",1,[1,2]],["Exponents and logarithms",1,[1,2]],["Sequences|Functions and graphs",1,[1,2]]]},
+    {id:"hse-b",x:"mat",titulo:"Problemas 4-6 · solo la respuesta",que:"Trigonometría, geometría y probabilidad o problemas de texto",min:25,real:true,mezcla:[["Trigonometry",1,[1,2]],["Plane geometry",1,[1,2]],["Combinatorics and probability|Word problems",1,[1,2]]]},
+    {id:"hse-c",x:"mat",titulo:"Problemas 7-8 · respuesta con el esquema",que:"Dos problemas difíciles: escribe en papel los pasos clave",min:30,real:true,mezcla:[["Algebra: equations and inequalities|Exponents and logarithms|Functions and graphs",1,[3]],["Plane geometry|Trigonometry|Combinatorics and probability",1,[3]]]},
+    {id:"hse-d",x:"mat",titulo:"Problemas 9-10 · solución completa",que:"Los dos más difíciles: solución entera y justificada, como si la corrigiera un profesor",min:35,real:true,mezcla:[["Word problems|Sequences|Combinatorics and probability",1,[3]],["Plane geometry|Exponents and logarithms|Trigonometry",1,[3]]]}]},
+  {id:"fin",titulo:"Financiera · Economics",cuando:"Hasta el 1-03-2027 · online con cámara",real:"Dos pruebas: matemáticas (8 problemas con la solución escrita, 90 min, 100 puntos) e inglés B2 (90 min, 100 puntos; cada fallo resta 2).",
+   partes:[
+    {id:"fin-m1",x:"mat",bloque:"Matemáticas",titulo:"Problemas 1-3 · 9 puntos cada uno",que:"Porcentajes o problemas, ecuaciones y combinatoria",min:25,real:true,mezcla:[["Word problems",1,[1,2]],["Algebra: equations and inequalities",1,[1,2]],["Combinatorics and probability",1,[1,2]]]},
+    {id:"fin-m2",x:"mat",bloque:"Matemáticas",titulo:"Problemas 4-6 · 13 puntos cada uno",que:"Sucesiones, trigonometría y funciones o logaritmos",min:35,real:true,mezcla:[["Sequences",1,[2,3]],["Trigonometry",1,[2,3]],["Functions and graphs|Exponents and logarithms",1,[2,3]]]},
+    {id:"fin-m3",x:"mat",bloque:"Matemáticas",titulo:"Problemas 7-8 · 17 puntos cada uno",que:"Geometría y probabilidad o problemas, los más largos",min:30,real:true,mezcla:[["Plane geometry",1,[2,3]],["Combinatorics and probability|Word problems",1,[2,3]]]},
+    {id:"fin-l",x:"ingb2",bloque:"Inglés B2",titulo:"Listening · 10 preguntas",que:"5 de verdadero o falso y 5 de quién lo dice",min:15,mezcla:[["Listening: true or false",1],["Listening: who says it",1]]},
+    {id:"fin-r",x:"ingb2",bloque:"Inglés B2",titulo:"Reading · 10 preguntas",que:"Un texto de tema general con preguntas de 4 opciones",min:25,mezcla:[["Reading comprehension",1,null,8]]},
+    {id:"fin-v",x:"ingb2",bloque:"Inglés B2",titulo:"Vocabulary · 15 preguntas",que:"Phrasal verbs, preposiciones, expresiones y formación de palabras",min:15,mezcla:[["Phrasal verbs and prepositions",7],["Idioms and collocations",5],["Word formation",3]]},
+    {id:"fin-g",x:"ingb2",bloque:"Inglés B2",titulo:"Grammar · 15 preguntas",que:"Tiempos verbales, condicionales, modales, pasiva, inversión y artículos",min:15,mezcla:[["Grammar",15]]}]},
+  {id:"spbu",titulo:"SPbU · Management (in English)",cuando:"Del 27-01 al 15-03-2027 · online con cámara",real:"Prueba de ruso como lengua extranjera (A1, se aprueba con el 66 %) y prueba de inglés (B1). El formato exacto lo verás en la demo de tu cuenta de SPbU.",
+   partes:[
+    {id:"spbu-r1",x:"rusa1",bloque:"Ruso A1",titulo:"Лексика · vocabulario",que:"Palabras del día a día: tienda, ciudad, estudios, comida y tiempo",min:10,mezcla:[["Лексика (vocabulario)",10]]},
+    {id:"spbu-r2",x:"rusa1",bloque:"Ruso A1",titulo:"Грамматика · los casos",que:"Los seis casos con sus preguntas y preposiciones",min:14,mezcla:[["Грамматика: падежи (casos)",12]]},
+    {id:"spbu-r3",x:"rusa1",bloque:"Ruso A1",titulo:"Глаголы и числа · verbos y números",que:"Presente, pasado, ir a pie o en transporte; horas, edad y precios",min:12,mezcla:[["Грамматика: глаголы (verbos)",6],["Числа и время (números y horas)",4]]},
+    {id:"spbu-r4",x:"rusa1",bloque:"Ruso A1",titulo:"Чтение · lectura",que:"Dos textos cortos con sus preguntas",min:15,mezcla:[["Чтение (lectura)",2]]},
+    {id:"spbu-e1",x:"ingb2",bloque:"Inglés B1",titulo:"Gramática y vocabulario B1",que:"Preguntas fáciles y medias del banco de B2: si aquí aciertas el 70 %, vas sobrado",min:20,mezcla:[["Grammar",10,[1,2]],["Phrasal verbs and prepositions",5,[1,2]],["Idioms and collocations",3,[1,2]],["Word formation",2,[1,2]]]},
+    {id:"spbu-e2",x:"ingb2",bloque:"Inglés B1",titulo:"Lectura y escucha B1",que:"Un texto y un audio de nivel medio",min:25,mezcla:[["Reading comprehension",1,[1,2]],["Listening: true or false|Listening: who says it",1,[1,2]]]}]}
+];
+const MODELOS=10;
+const PARTE_BY_ID=Object.fromEntries(PARTES.flatMap(g=>g.partes.map(p=>[p.id,{...p,grupo:g}])));
+const PARTES_X=new Set(["mat","ingb2","rusa1"]);
+const tabDe=x=>PARTES_X.has(x)?"partes":"sims";
+// Cuántos modelos da el banco sin repetir casi todo (mínimo 3: repetir temas también sirve)
+function modelosDe(p){const b=BANK[p.x];if(!b)return MODELOS;let cap=Infinity;
+  for(const [spec,count,lvls,minQs] of p.mezcla){const ts=spec.split("|").filter(t=>b.byTask[t]?.length);if(!ts.length)continue;
+    const okL=s=>!lvls||lvls.includes(s.lvl);
+    const n=ts.reduce((a,t)=>{const pool=b.byTask[t],f=pool.filter(s=>okL(s)&&(!minQs||s.qs.length>=minQs));return a+(f.length>=count?f.length:pool.filter(okL).length)},0);
+    cap=Math.min(cap,Math.floor(n/count))}
+  return Math.max(3,Math.min(MODELOS,cap===Infinity?MODELOS:cap))}
+function buildParte(p,k){
+  const b=BANK[p.x],r=rng(hashStr(p.id+":"+k)),items=[];
+  for(const [spec,count,lvls,minQs] of p.mezcla){
+    const task=pickTask(b,spec,r);if(!task)continue;
+    let pool=b.byTask[task];
+    const okL=s=>!lvls||lvls.includes(s.lvl);
+    const f=pool.filter(s=>okL(s)&&(!minQs||s.qs.length>=minQs));
+    if(f.length>=count)pool=f;else{const f2=pool.filter(okL);if(f2.length>=count)pool=f2}
+    const order=shuffle(pool,rng(hashStr(p.id+task)));
+    for(let i=0;i<count;i++)items.push(...expand(order[(k*count+i)%order.length]));
+  }
+  return items;
+}
+// Formato real de matemáticas: sin opciones. Se escribe el resultado y se compara con la solución paso a paso.
+function aReal(it){const q=it.q;if(q.t!=="mcq")return it;return {...it,q:{t:"real",q:q.q,a:q.o[q.a],e:q.e}}}
+function normMat(s){
+  let t=String(s??"").toLowerCase().replace(/[−–—]/g,"-").replace(/sqrt/g,"√").replace(/pi/g,"π").replace(/√\((\d+)\)/g,"√$1").replace(/\s+(or|and|y|o)\s+/g,",").replace(/\s+/g,"").replace(/;/g,",");
+  t=t.replace(/(^|,)[^,=\d.\-][^,=]*=/g,"$1").replace(/[·×]/g,"*").replace(/\.$/,"").replace(/^\{|\}$/g,"");
+  return t.split(",").filter(Boolean).sort().join(",");
+}
+function numMat(e){if(/^-?\d+(\.\d+)?$/.test(e))return parseFloat(e);const m=e.match(/^(-?\d+)\/(\d+)$/);return m&&+m[2]?+m[1]/+m[2]:null}
+function autoOk(txt,sol){
+  const a=normMat(txt),b=normMat(sol);if(!a)return false;if(a===b)return true;
+  const A=a.split(","),B=b.split(",");if(A.length!==B.length)return false;
+  const nA=A.map(numMat).sort((x,y)=>x-y),nB=B.map(numMat).sort((x,y)=>x-y);
+  return nA.every(v=>v!=null)&&nB.every(v=>v!=null)&&nA.every((v,i)=>Math.abs(v-nB[i])<1e-9);
+}
+async function startParte(id,k,mode){
+  const p=PARTE_BY_ID[id];if(!p)return;
+  try{await loadBank(p.x)}catch(e){toast(e.message);return}
+  loadTemario();
+  let items=buildParte(p,k);if(p.real&&S.realMat!==false)items=items.map(aReal);
+  startRun(p.x,"p:"+id+":"+k,mode||route.mode||"study",items,`${p.grupo.titulo} · ${p.titulo} · modelo ${k+1}`,{min:p.min,part:id});
+}
+function partesVista(x){
+  const done=S.exams[x]||{},mode=route.mode||"study",real=S.realMat!==false;
+  if(!BANK[x])loadBank(x).then(()=>{if(route.v==="exam"&&route.tab==="partes"&&route.x===x)render()}).catch(()=>{});
+  const grupos=PARTES.map(g=>({g,ps:g.partes.filter(p=>p.x===x)})).filter(o=>o.ps.length);
+  const fila=p=>{const nm=modelosDe(p);const tiles=Array.from({length:nm},(_,k)=>{const r=done["p:"+p.id+":"+k];
+      return `<button class="tile ${r?"done":""}" data-part="${p.id}" data-k="${k}" aria-label="${h(p.titulo)}, modelo ${k+1}"><span class="b">${r?Math.round(r.best*100):""}</span><span class="n">${k+1}</span><small>${r?h(r.s):p.min+" min"}</small></button>`}).join("");
+    const hechos=Array.from({length:nm},(_,k)=>done["p:"+p.id+":"+k]).filter(Boolean),media=hechos.length?Math.round(hechos.reduce((a,r)=>a+r.best,0)/hechos.length*100):null;
+    return `<div class="parte"><div class="parte-h">${p.bloque?`<span class="pill">${h(p.bloque)}</span>`:""}<b>${h(p.titulo)}</b><span class="muted">${h(p.que)} · ${p.min} min${p.real&&real?" · sin opciones":""}${media!=null?` · tu media: ${media} %`:""}</span></div><div class="board">${tiles}</div></div>`};
+  return `<div class="mode-pick"><span class="eyebrow">Modo</span><div class="seg" role="group"><button data-mode="study" aria-pressed="${mode==="study"}">Práctica · te corrige cada pregunta al momento</button><button data-mode="exam" aria-pressed="${mode==="exam"}">Examen · con reloj, corrección al final</button></div></div>
+    ${x==="mat"?`<div class="mode-pick"><span class="eyebrow">Formato</span><div class="seg" role="group"><button data-real-fmt="1" aria-pressed="${real}">Como el real · sin opciones</button><button data-real-fmt="0" aria-pressed="${!real}">Test · con 4 opciones</button></div></div>`:""}
+    <div class="card partes-intro"><p><b>Cómo funciona.</b> Cada parte es un trozo del examen real, con el mismo tipo de preguntas y los mismos temas. Cada una tiene varios modelos (hasta ${MODELOS}): los temas se repiten y las preguntas cambian.</p>
+    <p><b>Si fallas</b>, te dice qué pusiste, cuál era lo correcto, cómo se resuelve paso a paso y la técnica del temario para no volver a fallar. Los fallos van solos a tus tarjetas. Empieza en Práctica; cuando aciertes el 70 %, pasa a Examen con reloj.</p>
+    ${x==="mat"?`<p><b>Sin opciones, como el examen.</b> Resuelve en papel, escribe el resultado y pulsa Comprobar: si coincide, se corrige solo; si no, ves la solución paso a paso y marcas tú si la tenías bien.</p>`:""}
+    <p class="muted" style="margin-bottom:0">Antes de una parte, repasa su tema en la pestaña <b>Temario</b>: técnicas, ejemplos resueltos y errores típicos.</p></div>
+    ${grupos.map(({g,ps})=>`<section class="parte-g"><div class="eyebrow">${h(g.cuando)}</div><h2>${h(g.titulo)}</h2><p class="muted">${h(g.real)}</p>${ps.map(fila).join("")}</section>`).join("")}`;
+}
+/* El tema del temario que explica una pregunta: por sección y, si hay varios (gramática), por palabras de la explicación */
+function temaDe(x,it){
+  const ts=((TEMARIO&&TEMARIO[x])||[]).filter(t=>t.sec===it.set.sec);
+  if(ts.length<=1)return ts[0]||null;
+  const txt=((it.q.e||"")+" "+(it.q.q||"")+" "+it.set.task).toLowerCase();
+  let best=null,bs=0;
+  for(const t of ts){const ws=(t.titulo+" "+String(t.id||"").replace(/-/g," ")).toLowerCase().split(/[^a-záéíóúñüа-яё]+/).filter(w=>w.length>4);
+    const sc=ws.filter(w=>txt.includes(w.slice(0,6))).length;if(sc>bs){bs=sc;best=t}}
+  return best;
+}
+function tecnicaHTML(x,it,boton){
+  const t=temaDe(x,it);if(!t)return "";
+  return `<details class="tec-mini"><summary>Repasa la técnica: <b>${h(t.titulo)}</b></summary>${(t.tecnicas||[]).map(tc=>`<div class="tec"><h4>${h(tc.nombre)}</h4>${(tc.pasos||[]).length?`<ol>${tc.pasos.map(p=>`<li>${h(p)}</li>`).join("")}</ol>`:""}</div>`).join("")}${(t.errores||[]).length?`<p class="muted"><b>Error típico:</b> ${h(t.errores[0])}</p>`:""}${boton?`<button class="btn ghost" data-tema="${h(t.id)}" data-tx="${x}">Abrir el tema entero, con ejemplos</button>`:""}</details>`;
+}
+/* ============ Temario: las técnicas de cada tipo de pregunta, con ejemplos resueltos ============ */
+let TEMARIO=null,temarioCargando=false;
+async function loadTemario(){
+  if(TEMARIO||temarioCargando)return;temarioCargando=true;
+  try{const r=await fetch("temario.json");if(!r.ok)throw new Error();TEMARIO=await r.json()}catch(e){TEMARIO={};toast("No se pudo cargar el temario")}
+  temarioCargando=false;if(route.v==="exam"&&route.tab==="temario")render();
+}
+function temarioVista(x){
+  if(!TEMARIO){loadTemario();return `<p class="muted">Cargando el temario…</p>`}
+  const ts=TEMARIO[x]||[],lg=x==="rusa1"?"ru":"en";
+  if(!ts.length)return `<p class="muted">El temario de este examen está en preparación.</p>`;
+  const kv=(t,arr)=>arr&&arr.length?`<h4>${t}</h4><div class="tema-kv">${arr.map(([k,v])=>`<div class="kv"><span>${h(k)}</span><b>${h(v)}</b></div>`).join("")}</div>`:"";
+  return `<p class="muted">Lee la técnica, mira el ejemplo resuelto y luego practica ese tema. ${ts.length} temas.</p>
+    <div class="temario">${ts.map((t,i)=>`<details class="card tema" id="tema-${h(t.id)}" ${(route.tema?route.tema===t.id:i===0)?"open":""}><summary><span class="tema-n mono">${String(i+1).padStart(2,"0")}</span><b>${h(t.titulo)}</b></summary>
+      ${t.idea?`<p>${h(t.idea)}</p>`:""}
+      ${(t.tecnicas||[]).map(tc=>`<div class="tec"><h4>${h(tc.nombre)}</h4>${tc.cuando?`<p class="muted"><b>Cuándo:</b> ${h(tc.cuando)}</p>`:""}
+        ${(tc.pasos||[]).length?`<ol>${tc.pasos.map(p=>`<li>${h(p)}</li>`).join("")}</ol>`:""}
+        ${tc.ejemplo?`<div class="ej"><div class="eyebrow">Ejemplo resuelto</div><div class="passage" lang="${lg}">${h(tc.ejemplo.enunciado)}</div>${(tc.ejemplo.solucion||[]).length?`<ol class="sol">${tc.ejemplo.solucion.map(s=>`<li>${h(s)}</li>`).join("")}</ol>`:""}${tc.ejemplo.respuesta?`<span class="pill ok">Respuesta: ${h(tc.ejemplo.respuesta)}</span>`:""}</div>`:""}</div>`).join("")}
+      ${kv("Fórmulas y tablas",t.formulas)}${kv("Palabras del examen",t.vocab)}
+      ${(t.errores||[]).length?`<h4>Errores típicos</h4><ul>${t.errores.map(e=>`<li>${h(e)}</li>`).join("")}</ul>`:""}
+      ${t.sec&&EX[x].secs.includes(t.sec)?`<button class="btn acc" data-drill="${t.sec}">Practicar este tema · 12 preguntas</button>`:""}
+    </details>`).join("")}</div>`;
+}
 const SEC_LABEL={algebra:"Álgebra",funcs:"Funciones",logs:"Exponentes y logaritmos",seqs:"Sucesiones",trig:"Trigonometría",geom:"Geometría",prob:"Combinatoria y probabilidad",words:"Problemas de texto",numbers:"Números y horas",azcloud:"Conceptos de nube",azarch:"Arquitectura y servicios",azgov:"Gestión y gobierno",theory:"Teoría y valores",team:"Equipo Scrum",events:"Eventos",artifacts:"Artefactos",secure:"Seguridad",resilient:"Resiliencia",performance:"Rendimiento",cost:"Costes",reading:"Lectura",listening:"Escucha",vocab:"Vocabulario",grammar:"Gramática",writing:"Escritura",speaking:"Expresión oral"};
 const N5_LISTEN=new Set(["listening"]);
 const PLAN=[
@@ -1245,7 +1385,7 @@ function bindCerts(){chIndicador(true);
     const rx=gsap.quickTo(c,"rotationX",{duration:.5,ease:"power3"}),ry=gsap.quickTo(c,"rotationY",{duration:.5,ease:"power3"});
     c.onpointermove=e=>{const r=c.getBoundingClientRect();ry(((e.clientX-r.left)/r.width-.5)*10);rx(-((e.clientY-r.top)/r.height-.5)*10)};
     c.onpointerleave=()=>{rx(0);ry(0)}});
-  document.querySelectorAll("[data-cir]").forEach(b=>b.onclick=()=>{const r=JSON.parse(b.dataset.cir);if(r.v==="exam"){go({...r,tab:"sims"});loadBank(r.x).catch(e=>toast(e.message))}else go(r)})}
+  document.querySelectorAll("[data-cir]").forEach(b=>b.onclick=()=>{const r=JSON.parse(b.dataset.cir);if(r.v==="exam"){go({...r,tab:r.tab&&r.tab!=="sims"?r.tab:tabDe(r.x)});loadBank(r.x).catch(e=>toast(e.message))}else go(r)})}
 function certsHome(){return `<button class="certs-home reveal" data-go="teclas"><span class="eyebrow">Nuevo · juego</span><b>⌨ Mecanografía en 5 idiomas</b><span class="muted">Escribe sin mirar en español, inglés, portugués, ruso y japonés · lluvia de palabras y carrera</span><span aria-hidden="true">→</span></button>`+`<button class="certs-home reveal" data-go="certs"><span class="eyebrow">Nuevo</span><b>Certificados que abren puertas</b><span class="muted">Trabajo rápido, universidad y los gratis · IELTS, CIPLE, ТРКИ, AWS…</span><span aria-hidden="true">→</span></button>`}
 
 /* ============ Plan de 12 semanas: objetivo semanal, misiones de cada día, jefe y medallas ============ */
@@ -1667,7 +1807,7 @@ const CAMINO={
     ["Frases y gramática","Pronombres, verbos en presente y los primeros casos.",{v:"ru",k:"rugram"},()=>lecHechas("rugram"),()=>lecTotal("rugram")],
     ["Leer y escuchar","Historias cortas con voz: café, metro, tienda, Kazán.",{v:"leer",lang:"ru"},()=>leidas("ru"),4],
     ["La universidad","Подфак, ТРКИ, residencia: lo que vas a vivir allí.",{v:"ru",k:"ruuni"},()=>lecHechas("ruuni"),()=>lecTotal("ruuni")],
-    ["Olimpiada SPbU · A1","Simulacros de la prueba escrita de ruso: casos, verbos, números y lectura.",{v:"exam",x:"rusa1",tab:"sims"},()=>hechos("rusa1"),3]]},
+    ["Olimpiada SPbU · A1","Simulacros de la prueba escrita de ruso: casos, verbos, números y lectura.",{v:"exam",x:"rusa1",tab:"partes"},()=>hechos("rusa1"),3]]},
   pt:{n:"Portugués",w:"Olá!",l:"pt-PT",c:"pt",niv:[
     ["Para sobrevivir","Lo de cada día en Portugal: saludar, comprar, moverte.",{v:"pt",k:"pt"},()=>lecHechas("pt"),()=>lecTotal("pt")],
     ["Los verbos","Ser, estar, ir, tener… y el «estou a fazer».",{v:"pt",k:"ptverbos"},()=>lecHechas("ptverbos"),()=>lecTotal("ptverbos")],
@@ -1756,7 +1896,7 @@ function topBar(){
 
 /* ============ Portada ============ */
 function ringSvg(p,size=84,stroke=9){const r=(size-stroke)/2,c=2*Math.PI*r;return `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" aria-hidden="true"><circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="var(--bubble)" stroke-width="${stroke}"/><circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="var(--accent)" stroke-width="${stroke}" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c*(1-Math.min(1,p))}" transform="rotate(-90 ${size/2} ${size/2})"/></svg>`}
-function examDone(x){return Object.keys(S.exams[x]).length}
+function examDone(x){return Object.keys(S.exams[x]).filter(k=>!k.startsWith("p:")).length}
 const EX_GLYPH={aws:"雲",toefl:"英",ielts:"語",n5:"日",det:"話",az900:"蒼",psm:"回",mat:"数",ingb2:"英",rusa1:"露"};
 // Olimpiadas de Rusia 2027: qué prueba prepara cada banco y cuándo es (las teclas 1-3 abren cada uno)
 const RU27=[["mat","2027-01-25","Faltan {d} días para HSE","HSE · test 1 Mathematics: desde el 25-01-2027 · Financiera · Economics: hasta el 1-03-2027"],
@@ -1770,7 +1910,7 @@ function ru27Home(){
         <span class="muted" style="font-size:14.5px">${h(E.blurb)}</span>
         <span class="ru27-f">📅 ${h(cuando).replace(/(\d)-(\d)/g,"$1&#8209;$2")}</span>
         <span class="meta"><span>${examDone(x)}/33 hechos</span><span>${best?"Última: "+h(best):"Sin empezar"}</span></span></button>`}).join("")}</div>
-    <p class="muted ru27-nota reveal">Empieza por un calentamiento en modo Estudio: ves la solución de cada pregunta al momento. Los fallos pasan solos a tus tarjetas.</p></section>`}
+    <p class="muted ru27-nota reveal">Entra en cada examen y empieza por «Por partes»: el examen real dividido en trozos de 10 a 35 minutos, con 10 modelos cada uno. En «Temario» tienes las técnicas de cada tipo de pregunta con ejemplos resueltos.</p></section>`}
 function viewHome(){
   const L=level(), dn=S.daily.d===today()?S.daily.n:0, p=dn/S.goal;
   const due=dueCards().length;
@@ -1823,10 +1963,12 @@ function lastScore(x){const l=[...S.hist].reverse().find(r=>r.x===x);return l?l.
 
 /* ============ Vista de un examen ============ */
 function viewExam(){
-  const x=route.x,E=EX[x],tab=route.tab||"sims",mode=route.mode||"exam";
-  const tabs=[["sims","Simulacros"],["learn","Aprende"],["drill","Por secciones"],["tricks","Trucos"],["format","Formato"],["progress","Progreso"]];
+  const x=route.x,E=EX[x],tab=route.tab||(route.tab=tabDe(x)),mode=route.mode||"exam";
+  const tabs=[...(PARTES_X.has(x)?[["partes","Por partes"],["temario","Temario"]]:[]),["sims","Simulacros"],["learn","Aprende"],["drill","Por secciones"],["tricks","Trucos"],["format","Formato"],["progress","Progreso"]];
   let body="";
-  if(tab==="sims"){
+  if(tab==="partes"&&PARTES_X.has(x)){body=partesVista(x)}
+  else if(tab==="temario"&&PARTES_X.has(x)){body=temarioVista(x)}
+  else if(tab==="sims"){
     const tile=(key,label,sub,easy)=>{const r=S.exams[x][key];return `<button class="tile ${r?"done":""} ${easy?"easy":""}" data-start="${key}"><span class="b">${r?Math.round(r.best*100):""}</span><span class="n">${label}</span><small>${r?h(r.s):sub}</small></button>`};
     body=`<div class="mode-pick"><span class="eyebrow">Modo</span><div class="seg" role="group">
       <button data-mode="exam" aria-pressed="${mode==="exam"}">Examen · con reloj</button><button data-mode="study" aria-pressed="${mode==="study"}">Estudio · ves la solución al momento</button></div></div>
@@ -1869,13 +2011,14 @@ function lineChart(hs){
 }
 
 /* ============ Corredor de preguntas ============ */
-async function startRun(x,key,mode,items,title){
+async function startRun(x,key,mode,items,title,opts={}){
   try{await loadBank(x)}catch(e){toast(e.message);return}
   if(!items){if(key==="full")items=buildExam(x,0,false,true);else items=buildExam(x,+key.slice(1),key[0]==="c")}
   if(!items.length){toast("Este examen aún no tiene preguntas cargadas");return}
   const per=EX[x].per||(x==="aws"?{mcq:120,multi:120}:{mcq:50,fill:45,order:60,multi:60,open:0});
   let secs=items.reduce((a,it)=>a+(per[it.q.t]??50)+(it.q.t==="open"?(it.set.sec==="writing"?(/Task 2|Discussion/.test(it.set.task)?600:420):90):0),0);
-  run={x,key,mode,items,i:0,ans:{},title,start:Date.now(),limit:mode==="exam"?secs:0,plays:{},checked:{},rub:{}};
+  if(opts.min)secs=opts.min*60;
+  run={x,key,mode,items,i:0,ans:{},title,start:Date.now(),limit:mode==="exam"?secs:0,plays:{},checked:{},rub:{},part:opts.part||null};
   route={v:"run",x};document.body.dataset.x=x;render();
 }
 function viewRun(){
@@ -1887,7 +2030,7 @@ function viewRun(){
       <button class="x-btn" id="quit" data-key="Esc">Salir</button>
       <div class="progress" aria-label="Pregunta ${run.i+1} de ${n}"><i style="width:${(run.i)/n*100}%"></i></div>
       <span class="mono" style="font-weight:700">${run.i+1}/${n}</span>
-      ${run.limit?`<span class="timer" id="timer">${fmtTime(run.limit)}</span>`:`<span class="pill">Estudio</span>`}
+      ${run.limit?`<span class="timer" id="timer">${fmtTime(run.limit)}</span>`:`<span class="pill">${run.part?"Práctica":"Estudio"}</span>`}
     </div></div>
     <div class="stage ${showCtx?"":"solo"}">${ctx}<section class="qbox" ${x==="n5"?'lang="ja"':x==="rusa1"?'lang="ru"':""}>
       <div class="qtask"><span class="pill">${h(SEC_LABEL[s.sec]||s.sec)}</span><span class="eyebrow">${h(s.task)}</span></div>
@@ -1898,8 +2041,8 @@ function viewRun(){
     </section></div>
     <div class="dock"><div class="dock-in">
       <button class="btn ghost" id="prev" data-key="Q" ${run.i?"":"disabled"}>← Anterior</button>
-      <span class="kbd">${q.t==="mcq"||q.t==="multi"?KB_OPC.slice(0,q.o.length).toUpperCase().split("").join(" ")+": elegir · ":""}Espacio: ${run.mode==="study"&&q.t!=="open"&&!run.checked[run.i]?"comprobar":"siguiente"} · Q: atrás${it.set.audio?" · E: oír":""}</span>
-      ${run.mode==="study"&&q.t!=="open"&&!run.checked[run.i]?`<button class="btn acc" id="check" data-key="Espacio">Comprobar</button>`:`<button class="btn acc" id="next" data-key="Espacio">${run.i===n-1?"Terminar":"Siguiente →"}</button>`}
+      <span class="kbd">${q.t==="mcq"||q.t==="multi"?KB_OPC.slice(0,q.o.length).toUpperCase().split("").join(" ")+": elegir · ":""}${q.t==="real"&&!run.checked[run.i]?"Intro: comprobar":"Espacio: "+((run.mode==="study"||q.t==="real")&&q.t!=="open"&&!run.checked[run.i]?"comprobar":"siguiente")} · Q: atrás${it.set.audio?" · E: oír":""}</span>
+      ${(run.mode==="study"||q.t==="real")&&q.t!=="open"&&!run.checked[run.i]?`<button class="btn acc" id="check" data-key="Espacio">Comprobar</button>`:`<button class="btn acc" id="next" data-key="Espacio">${run.i===n-1?"Terminar":"Siguiente →"}</button>`}
     </div></div></div>`;
 }
 function audioBox(it){
@@ -1923,6 +2066,9 @@ function answerUI(it){
     return `<p class="pill warn" style="margin:0 0 10px">Elige ${need===2?"DOS":need===3?"TRES":need}: marca y desmarca</p><div class="opts">${ord.map((oi,k)=>{let c=sel.includes(oi)?"sel":"";if(chk){if(q.a.includes(oi))c="right";else if(sel.includes(oi))c="wrong"}
       return `<button class="opt multi ${c}" data-m="${oi}" ${chk?"disabled":""}><span class="bub">${kbL(k)}</span><span>${h(q.o[oi])}</span></button>`}).join("")}</div>`;
   }
+  if(q.t==="real"){const st=a||{};
+    if(!chk)return `<p class="muted" style="margin:0 0 8px">Como en el examen: sin opciones. Resuélvelo en papel y escribe solo el resultado.</p><input class="fill-in" id="realIn" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Tu resultado (p. ej. 8, -2, 1/3 o x = 2, x = 5)" value="${h(st.txt||"")}">`;
+    return `<span class="pill">Tu resultado: ${h(st.txt||"(en blanco)")}</span>`}
   if(q.t==="fill")return `<input class="fill-in" id="fill" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Escribe la palabra" value="${h(a||"")}" ${chk?"disabled":""}>`;
   if(q.t==="order"){
     const picked=a||[];const pool=shuffle(q.w.map((_,i)=>i),rng(hashStr("o"+it.set.id))).filter(i=>!picked.includes(i));
@@ -1937,18 +2083,23 @@ function isRight(it,a){
   if(q.t==="multi")return Array.isArray(a)&&a.length===q.a.length&&q.a.every(i=>a.includes(i));
   if(q.t==="fill")return a!=null&&q.a.some(v=>norm(v)===norm(a));
   if(q.t==="order")return Array.isArray(a)&&a.map(i=>q.w[i]).join(" ")===q.a;
+  if(q.t==="real")return a!=null&&a.ok===true;
   return null;
 }
-function solText(q){return q.t==="fill"?q.a[0]:q.t==="order"?q.a:q.t==="multi"?q.a.map(i=>q.o[i]).join(" + "):q.o[q.a]}
-function mineText(q,a){if(a==null||(Array.isArray(a)&&!a.length))return "(sin responder)";return q.t==="mcq"?q.o[a]:q.t==="multi"?a.map(i=>q.o[i]).join(" + "):q.t==="order"?a.map(k=>q.w[k]).join(" "):a}
+function solText(q){return q.t==="real"?q.a:q.t==="fill"?q.a[0]:q.t==="order"?q.a:q.t==="multi"?q.a.map(i=>q.o[i]).join(" + "):q.o[q.a]}
+function mineText(q,a){if(a==null||(Array.isArray(a)&&!a.length))return "(sin responder)";if(q.t==="real")return a.txt||"(sin responder)";return q.t==="mcq"?q.o[a]:q.t==="multi"?a.map(i=>q.o[i]).join(" + "):q.t==="order"?a.map(k=>q.w[k]).join(" "):a}
 /* Resalta las frases que deciden la respuesta en AWS: aprender a verlas es medio examen */
 const AWS_KEYS=/(LEAST operational overhead|LEAST amount of operational effort|MOST cost-effective|most cost-effective|cheapest|lowest cost|MOST secure|most secure|highly available|minimal downtime|lowest possible network latency|lowest latency|fastest|in real time|near real time|without managing servers|automatically|exactly once|in the order|millisecond|microsecond|RTO|RPO|must not|without|any second|simplest|Choose TWO)/g;
 function hl(text,x){const s=h(text);return x==="aws"?s.replace(AWS_KEYS,"<mark>$1</mark>"):s}
 function feedbackHTML(it){
   if(!run.checked[run.i]||it.q.t==="open")return "";
+  if(it.q.t==="real"){const q=it.q,st=run.ans[run.i]||{};
+    const marca=st.ok===true?`<b>${st.auto?"¡Correcto! Coincide con la solución.":"Marcada como bien."}</b>`:st.ok===false?`<b>Fallo apuntado: volverá en tus tarjetas hasta que te salga.</b>`:`<b>¿Tu resultado es el mismo, aunque esté escrito de otra forma?</b><div class="row"><button class="btn acc" data-real="1">Sí, la tenía bien</button><button class="btn ghost" data-real="0">No, la tenía mal</button></div>`;
+    return `<div class="feedback ${st.ok===false?"bad":st.ok?"ok":""}"><div>Tu resultado: <b>${h(st.txt||"(en blanco)")}</b> · Lo correcto: <b>${h(q.a)}</b></div><span lang="es"><b>Cómo se resuelve:</b>\n${h(q.e||"")}</span>${marca}${st.ok===false?tecnicaHTML(run.x,it):""}</div>`}
   const ok=isRight(it,run.ans[run.i]);const q=it.q;
   const sol=solText(q);
-  return `<div class="feedback ${ok?"ok":"bad"}"><b>${ok?"¡Correcto!":"Respuesta: "+h(sol)}</b><span lang="es">${h(q.e||"")}</span></div>`;
+  if(ok)return `<div class="feedback ok"><b>¡Correcto!</b><span lang="es">${h(q.e||"")}</span></div>`;
+  return `<div class="feedback bad"><div>Tu respuesta: <b>${h(mineText(q,run.ans[run.i]))}</b></div><div>Lo correcto: <b>${h(sol)}</b></div><span lang="es"><b>Por qué:</b> ${h(q.e||"")}</span>${tecnicaHTML(run.x,it)}</div>`;
 }
 function openTask(it){
   const s=it.set,isW=s.sec==="writing",rep=s.task==="Listen and Repeat";
@@ -1978,11 +2129,13 @@ function openTask(it){
 let timerInt=null,talkInt=null;
 function bindRun(){
   const it=run.items[run.i],q=it.q;
-  $("#quit").onclick=()=>{clearInterval(timerInt);go({v:"exam",x:run.x,tab:"sims"})};
+  $("#quit").onclick=()=>{clearInterval(timerInt);go({v:"exam",x:run.x,tab:run.part?"partes":"sims"})};
   $("#prev").onclick=()=>{run.i--;rerun()};
   const nx=$("#next"),ck=$("#check");
   if(nx)nx.onclick=()=>{collect();if(run.i===run.items.length-1)finish();else{run.i++;rerun()}};
-  if(ck)ck.onclick=()=>{collect();run.checked[run.i]=true;const ok=isRight(it,run.ans[run.i]);sfx(ok);if(!ok)addCard(qid(run.x,it));rerun()};
+  if(ck)ck.onclick=()=>{collect();run.checked[run.i]=true;if(q.t==="real"){const st=(run.ans[run.i]??={});if(autoOk(st.txt,q.a)){st.ok=true;st.auto=true;sfx(true)}rerun(true);return}const ok=isRight(it,run.ans[run.i]);sfx(ok);if(!ok)addCard(qid(run.x,it));rerun()};
+  document.querySelectorAll("[data-real]").forEach(b=>b.onclick=()=>{const st=(run.ans[run.i]??={});st.ok=b.dataset.real==="1";st.auto=false;sfx(st.ok);rerun(true)});
+  const ri=$("#realIn");if(ri){ri.oninput=()=>{(run.ans[run.i]??={}).txt=ri.value};ri.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();(ck||nx).click()}};ri.focus()}
   document.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{run.ans[run.i]=+b.dataset.o;rerun(true)});
   document.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{const v=+b.dataset.m,cur=run.ans[run.i]||[];run.ans[run.i]=cur.includes(v)?cur.filter(i=>i!==v):[...cur,v];rerun(true)});
   document.querySelectorAll("[data-pick]").forEach(b=>b.onclick=()=>{run.ans[run.i]=[...(run.ans[run.i]||[]),+b.dataset.pick];rerun(true)});
@@ -2495,6 +2648,7 @@ document.addEventListener("keydown",e=>{
   if(e.shiftKey&&(k==="ArrowUp"||k==="ArrowDown")&&(v==="kana"||v==="pt"||v==="ru")){const ss=[...document.querySelectorAll("[data-kset]")];if(ss.length){e.preventDefault();const i=Math.max(0,ss.findIndex(b=>b.classList.contains("on")));ss[(i+(k==="ArrowDown"?1:-1)+ss.length)%ss.length].click()}return}
   if(e.shiftKey&&(k==="ArrowLeft"||k==="ArrowRight")){const ts=[...document.querySelectorAll('#app [role="tab"]')];if(ts.length){e.preventDefault();const i=Math.max(0,ts.findIndex(t=>t.getAttribute("aria-selected")==="true"));ts[(i+(k==="ArrowRight"?1:-1)+ts.length)%ts.length].click()}return}
   if(v==="home"&&/^[1-9]$/.test(k)){act(document.querySelectorAll(".exam-card[data-exam]")[+k-1]);return}
+  if(v==="exam"&&route.tab==="partes"&&k==="Enter"){act(document.querySelector("[data-part]:not(.done)")||document.querySelector("[data-part]"));return}
   if(v==="exam"&&(route.tab||"sims")==="sims"){
     if(k==="Enter"){const done=S.exams[route.x]||{},keys=[...document.querySelectorAll("[data-start]")].map(b=>b.dataset.start).filter(x=>x!=="full");act($(`[data-start="${keys.find(x=>!done[x])||keys[0]}"]`));return}
     if(lk==="m"){act($(`[data-mode="${(route.mode||"exam")==="exam"?"study":"exam"}"]`));return}}
@@ -2586,12 +2740,15 @@ function viewResult(){
     <div><h1 style="font-size:clamp(28px,4vw,40px)">${h(r.band.s)} ${r.band.pass?'<span class="pill ok">Objetivo conseguido</span>':'<span class="pill warn">Sigue así</span>'}</h1><p class="muted">${h(r.band.sub)}</p>
     <div class="secbars">${Object.entries(r.per).map(([sec,v])=>`<div class="secbar"><span>${SEC_LABEL[sec]}</span><span class="t"><i style="width:${v[0]/v[1]*100}%"></i></span><span class="mono">${Math.round(v[0]/v[1]*100)}%</span></div>`).join("")}</div>
     <div class="row" style="margin-top:16px"><span class="pill ok">+${r.gained} XP</span><span class="pill">${wrong.length} fallos guardados en tus tarjetas</span></div></div></section>
-    <div class="row" style="margin-bottom:24px">${r.reto?`<button class="btn acc" data-go="social">⚡ ${cuenta?"Ver cómo van tus amigos":"Crea tu cuenta y compite con amigos"}</button>`:""}<button class="btn ${r.reto?"ghost":"acc"}" data-exam="${x}">Volver a ${EX[x].short}</button>${wrong.length?`<button class="btn ghost" data-go="cards">Repasar los fallos ahora</button>`:""}</div>
-    <div class="sec-title"><h2>Repaso de fallos</h2><span class="muted">Lee el truco de cada uno: aquí se aprende</span></div>
+    <div class="row" style="margin-bottom:24px">${r.reto?`<button class="btn acc" data-go="social">⚡ ${cuenta?"Ver cómo van tus amigos":"Crea tu cuenta y compite con amigos"}</button>`:""}<button class="btn ${r.reto?"ghost":"acc"}" data-exam="${x}">Volver a ${EX[x].short}</button>${r.key&&r.key.startsWith("p:")?`<button class="btn ghost" data-next-part="${h(r.key)}" data-pm="${h(r.mode||"exam")}">Siguiente modelo de esta parte →</button>`:""}${wrong.length?`<button class="btn ghost" data-go="cards">Repasar los fallos ahora</button>`:""}</div>
+    ${PARTES_X.has(x)&&wrong.length?(()=>{const c={};wrong.forEach(({it})=>{const t=temaDe(x,it);const k=t?t.id:"";(c[k]??={t,task:it.set.task,n:0}).n++});
+      const top=Object.values(c).sort((a,b)=>b.n-a.n).slice(0,3);
+      return `<div class="card"><h3 style="margin-top:0">Para mejorar más rápido</h3><p class="muted" style="margin-top:0">Lo que más has fallado en esta parte. Repasa la técnica y repite la parte con el siguiente modelo.</p>${top.map(o=>`<div class="kv"><span>${h(o.t?o.t.titulo:o.task)} · ${o.n} ${o.n===1?"fallo":"fallos"}</span>${o.t?`<button class="btn ghost" data-tema="${h(o.t.id)}" data-tx="${x}">Ver la técnica</button>`:""}</div>`).join("")}</div>`})():""}
+    <div class="sec-title"><h2>Repaso de fallos</h2><span class="muted">Qué pusiste, lo correcto y cómo se resuelve</span></div>
     <div class="review" ${x==="n5"?'lang="ja"':x==="rusa1"?'lang="ru"':""}>${wrong.length?wrong.map(({it,i})=>{const q=it.q;const sol=solText(q);const mine=mineText(q,r.ans[i]);
-      return `<div class="rv"><span class="eyebrow">${h(it.set.task)}</span><div class="q">${hl(q.q,x)}</div><div><span class="pill bad">Tú: ${h(mine)}</span> <span class="pill ok">Bien: ${h(sol)}</span></div><div class="muted" lang="es">${h(q.e||"")}</div>${aiOn?`<button class="btn ghost" style="justify-self:start;padding:8px 14px" data-explain="${i}">Explícamelo mejor</button><div id="ex${i}"></div>`:""}</div>`}).join(""):'<p class="muted">Ni un fallo. Prueba el siguiente simulacro o sube a modo examen.</p>'}</div>`;
+      return `<div class="rv"><span class="eyebrow">${h(it.set.task)}</span><div class="q">${hl(q.q,x)}</div><div><span class="pill bad">Tú: ${h(mine)}</span> <span class="pill ok">Bien: ${h(sol)}</span></div><div class="muted" lang="es" style="white-space:pre-line">${h(q.e||"")}</div>${PARTES_X.has(x)?tecnicaHTML(x,it,true):""}${aiOn?`<button class="btn ghost" style="justify-self:start;padding:8px 14px" data-explain="${i}">Explícamelo mejor</button><div id="ex${i}"></div>`:""}</div>`}).join(""):'<p class="muted">Ni un fallo. Prueba el siguiente simulacro o sube a modo examen.</p>'}</div>`;
 }
-function isRightAns(it,a){const q=it.q;if(q.t==="mcq")return a===q.a;if(q.t==="multi")return Array.isArray(a)&&a.length===q.a.length&&q.a.every(i=>a.includes(i));if(q.t==="fill")return a!=null&&q.a.some(v=>norm(v)===norm(a));if(q.t==="order")return Array.isArray(a)&&a.map(i=>q.w[i]).join(" ")===q.a;return true}
+function isRightAns(it,a){const q=it.q;if(q.t==="real")return a!=null&&a.ok===true;if(q.t==="mcq")return a===q.a;if(q.t==="multi")return Array.isArray(a)&&a.length===q.a.length&&q.a.every(i=>a.includes(i));if(q.t==="fill")return a!=null&&q.a.some(v=>norm(v)===norm(a));if(q.t==="order")return Array.isArray(a)&&a.map(i=>q.w[i]).join(" ")===q.a;return true}
 
 /* ============ Tarjetas con repetición espaciada (desliza: derecha = la sé, izquierda = otra vez) ============ */
 const BOX_DAYS=[0,1,3,7,16,35];
@@ -3011,10 +3168,15 @@ function dojoFx(v){
 /* ============ Enlaces comunes ============ */
 function bindCommon(){
   document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{if(b.dataset.go==="cards")deck=null;go({v:b.dataset.go})});
-  document.querySelectorAll("[data-exam]").forEach(b=>b.onclick=()=>{go({v:"exam",x:b.dataset.exam,tab:"sims"});loadBank(b.dataset.exam).catch(e=>toast(e.message))});
+  document.querySelectorAll("[data-exam]").forEach(b=>b.onclick=()=>{go({v:"exam",x:b.dataset.exam,tab:tabDe(b.dataset.exam)});loadBank(b.dataset.exam).catch(e=>toast(e.message))});
   document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{route.tab=b.dataset.tab;render()});
   document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{route.mode=b.dataset.mode;render()});
   document.querySelectorAll("[data-start]").forEach(b=>b.onclick=()=>{const k=b.dataset.start;startRun(route.x,k,route.mode||"exam",null,EX[route.x].short+" · "+(k[0]==="c"?"Calentamiento "+k.slice(1):"Simulacro "+k.slice(1)))});
+  document.querySelectorAll("[data-part]").forEach(b=>b.onclick=()=>startParte(b.dataset.part,+b.dataset.k));
+  document.querySelectorAll("[data-tema]").forEach(b=>b.onclick=()=>go({v:"exam",x:b.dataset.tx,tab:"temario",tema:b.dataset.tema}));
+  if(route.v==="exam"&&route.tab==="temario"&&route.tema){const el=document.getElementById("tema-"+route.tema);if(el){el.open=true;setTimeout(()=>el.scrollIntoView({block:"start",behavior:"smooth"}),60)}}
+  document.querySelectorAll("[data-real-fmt]").forEach(b=>b.onclick=()=>{S.realMat=b.dataset.realFmt==="1";save();render()});
+  document.querySelectorAll("[data-next-part]").forEach(b=>b.onclick=()=>{const [,id,k]=b.dataset.nextPart.split(":");startParte(id,(+k+1)%modelosDe(PARTE_BY_ID[id]),b.dataset.pm)});
   document.querySelectorAll("[data-drill]").forEach(b=>b.onclick=async()=>{const x=route.x;await loadBank(x);startRun(x,null,"study",buildDrill(x,b.dataset.drill),EX[x].short+" · "+SEC_LABEL[b.dataset.drill])});
   document.querySelectorAll("[data-rayo]").forEach(b=>b.onclick=()=>{rayo=null;go({v:"rayo",x:route.x})});
   document.querySelectorAll("[data-explain]").forEach(b=>b.onclick=()=>{const r=route.res,it=r.items[+b.dataset.explain];const q=it.q;

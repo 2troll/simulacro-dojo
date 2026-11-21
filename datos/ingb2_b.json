@@ -1,0 +1,1338 @@
+[
+ {
+  "sec": "listening",
+  "task": "Listening: true or false",
+  "lvl": 1,
+  "audio": "M: Welcome to Science Today. My guest is Dr Helen Brooks, a marine biologist who studies coral reefs. Helen, why are reefs so important?\nW: Well, they cover less than one percent of the ocean floor, but around a quarter of all sea species depend on them at some point in their lives.\nM: And I understand the water temperature is a big problem.\nW: Yes. If the sea becomes only one or two degrees warmer for a few weeks, corals lose their colour and may die. We call that bleaching.\nM: Can reefs recover?\nW: Sometimes, yes. If the water cools down quickly, the coral can survive. Our team has also been growing young corals in tanks and then attaching them to damaged reefs. It takes about two years before they are ready.\nM: Can ordinary people help?\nW: Definitely. Tourists can choose boat companies that do not drop anchors on the reef, and everyone can use less plastic. Last year over three hundred volunteers helped us clean one beach, and that made a real difference to the water quality nearby.\nM: Thank you, Helen.\nW: My pleasure.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Coral reefs cover about a quarter of the ocean floor.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "e": "Falso: cubren «menos del uno por ciento» del fondo; lo que es una cuarta parte son las especies marinas que dependen de ellos."
+   },
+   {
+    "t": "mcq",
+    "q": "A small rise in water temperature can make corals lose their colour.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "e": "Verdadero: «one or two degrees warmer for a few weeks» y los corales pierden el color (bleaching)."
+   },
+   {
+    "t": "mcq",
+    "q": "Corals grown in tanks are ready to be moved after about two years.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "e": "Verdadero: «It takes about two years before they are ready»."
+   },
+   {
+    "t": "mcq",
+    "q": "Dr Brooks says tourists have no way to help the reefs.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "e": "Falso: dice «Definitely» y da ejemplos: elegir barcos que no echen ancla y usar menos plástico."
+   },
+   {
+    "t": "mcq",
+    "q": "Volunteers cleaned a beach last year.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "e": "Verdadero: «over three hundred volunteers helped us clean one beach»."
+   }
+  ]
+ },
+ {
+  "sec": "listening",
+  "task": "Listening: true or false",
+  "lvl": 2,
+  "audio": "M: Did you read the email about the new working arrangements?\nW: Yes, I did. From next month we only have to come to the office three days a week.\nM: I'm happy about that. My journey takes an hour and a half each way, so I'll save a lot of time.\nW: I'm not sure it's good news for me. I live in a small flat and it's quite noisy at home, so I get more done in the office.\nM: Couldn't you work in the library near your house?\nW: I suppose so, but I'd have to carry my laptop and papers every day. Anyway, the manager says we can choose which days we come in, as long as the whole team meets on Wednesdays.\nM: That seems fair. And I heard the company will pay for a better chair and a screen for home.\nW: Only for people who ask before the end of the month, so I'll fill in the form tomorrow just in case.\nM: Good idea. I think I'll ask for a second screen, because I do a lot of design work.\nW: Me too, actually. Shall we have lunch together on Wednesday to talk about it?\nM: Sure. See you then.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "From next month, employees will go to the office three days a week.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "e": "Verdadero: «we only have to come to the office three days a week»."
+   },
+   {
+    "t": "mcq",
+    "q": "The man's journey to work takes less than an hour.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "e": "Falso: dice «an hour and a half each way», es decir, más de una hora."
+   },
+   {
+    "t": "mcq",
+    "q": "The woman finds it easier to concentrate at home.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "e": "Falso: en casa hay ruido y ella hace más cosas en la oficina («I get more done in the office»)."
+   },
+   {
+    "t": "mcq",
+    "q": "The whole team has to meet on Wednesdays.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "e": "Verdadero: pueden elegir los días «as long as the whole team meets on Wednesdays»."
+   },
+   {
+    "t": "mcq",
+    "q": "The company will pay for equipment for everybody automatically.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "e": "Falso: solo para quienes lo pidan antes de fin de mes («Only for people who ask»)."
+   }
+  ]
+ },
+ {
+  "sec": "listening",
+  "task": "Listening: true or false",
+  "lvl": 2,
+  "audio": "M: Today in the studio I have Laura Chen, who has just cycled from Lisbon to Istanbul. Laura, how long did it take?\nW: Seventy-four days, though I'd planned for sixty. I had to wait a week in Serbia because of a broken wheel and another few days because of heavy storms.\nM: Did you travel alone?\nW: For the first two weeks, yes. Then I met a Dutch cyclist called Pieter at a campsite and we continued together until Bulgaria.\nM: What was the hardest part?\nW: Surprisingly, not the mountains. It was the heat in southern Spain, where it reached forty degrees by noon. I started riding at five in the morning and rested in the afternoon.\nM: And the best moment?\nW: Probably the people. In a small Croatian village, a family let me sleep in their garden and gave me breakfast without asking for anything.\nM: Would you do it again?\nW: Yes, but next time I'll carry less. I started with twenty kilograms of luggage and posted six kilograms home from Italy.\nM: What's your next project?\nW: A shorter trip, through Scotland, with a group of students. We leave in June.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The journey took longer than Laura had planned.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "e": "Verdadero: tardó 74 días y había planeado 60."
+   },
+   {
+    "t": "mcq",
+    "q": "Laura travelled with Pieter for the whole trip.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "e": "Falso: viajó sola las dos primeras semanas y con Pieter solo hasta Bulgaria."
+   },
+   {
+    "t": "mcq",
+    "q": "Laura thought the mountains were the most difficult part.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "e": "Falso: «Surprisingly, not the mountains»; lo más duro fue el calor del sur de España."
+   },
+   {
+    "t": "mcq",
+    "q": "In Spain, Laura avoided cycling in the hottest hours.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "e": "Verdadero: empezaba a las cinco de la mañana y descansaba por la tarde."
+   },
+   {
+    "t": "mcq",
+    "q": "Laura sent some of her luggage home from Italy.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "e": "Verdadero: «posted six kilograms home from Italy»."
+   }
+  ]
+ },
+ {
+  "sec": "listening",
+  "task": "Listening: true or false",
+  "lvl": 1,
+  "audio": "M: Excuse me, I've heard the library has a new app. Can you tell me how it works?\nW: Of course. You download it for free and scan your library card with your phone camera. After that you can search for books, renew them and reserve them without coming in.\nM: Can I read e-books on it as well?\nW: Yes, we have about eight thousand titles, and you can borrow up to five at a time. They disappear automatically after twenty-one days, so you never have to pay a late fee.\nM: That's useful. What about audiobooks?\nW: Those are on a different app, called Listen Local, but you can use the same card number.\nM: And is there anything for children?\nW: Yes, there's a section with picture books and short stories. On Saturday mornings we also have a reading hour for children between four and seven, and parents are welcome to stay.\nM: Great. One more thing: do I need to be a resident of the city to join?\nW: No, anybody can join. Students only need to show a letter from their university.\nM: Thank you so much. I'll download it tonight.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The library app is free to download.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "e": "Verdadero: «You download it for free»."
+   },
+   {
+    "t": "mcq",
+    "q": "E-books can be kept for as long as the reader wants.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "e": "Falso: desaparecen automáticamente a los 21 días."
+   },
+   {
+    "t": "mcq",
+    "q": "Audiobooks are available in the same app as the e-books.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "e": "Falso: están en otra aplicación, Listen Local (con el mismo número de carnet)."
+   },
+   {
+    "t": "mcq",
+    "q": "The Saturday reading hour is for children aged four to seven.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "e": "Verdadero: «children between four and seven»."
+   },
+   {
+    "t": "mcq",
+    "q": "Students must live in the city to join the library.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "e": "Falso: «anybody can join»; los estudiantes solo muestran una carta de su universidad."
+   }
+  ]
+ },
+ {
+  "sec": "listening",
+  "task": "Listening: true or false",
+  "lvl": 2,
+  "audio": "M: Good morning, Riverside Science Museum. How can I help?\nW: Hello, I'm a teacher at Oakfield School. I'd like to book a visit for thirty students aged twelve and thirteen.\nM: Certainly. Which days are you thinking of?\nW: Either the fourth or the eleventh of March, if possible.\nM: The fourth is full, I'm afraid, but we have space on the eleventh. A guided tour takes ninety minutes and costs six pounds per student. Teachers go in free.\nW: That sounds fine. Is there somewhere for the students to eat lunch?\nM: Yes, we have a picnic room on the ground floor, but we recommend booking it in advance. It's free of charge.\nW: Could you reserve it for twelve thirty?\nM: No problem. There's also a workshop on robots at two o'clock. It's an extra two pounds each.\nW: I think we'll skip that, because the coach picks us up at one forty-five.\nM: Understood. I'll send a confirmation email today. Please reply to it within a week to keep the booking.\nW: Thank you very much.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The museum has no space on the fourth of March.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "e": "Verdadero: «The fourth is full, I'm afraid»."
+   },
+   {
+    "t": "mcq",
+    "q": "Teachers pay the same price as students.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "e": "Falso: «Teachers go in free»."
+   },
+   {
+    "t": "mcq",
+    "q": "Students can use the picnic room without paying.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "e": "Verdadero: «It's free of charge», aunque conviene reservarla."
+   },
+   {
+    "t": "mcq",
+    "q": "The school will take part in the robot workshop.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "e": "Falso: la profesora dice «we'll skip that» porque el autobús los recoge a las 13:45, antes de las 14:00."
+   },
+   {
+    "t": "mcq",
+    "q": "The teacher has to answer the confirmation email within a week.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "e": "Verdadero: «reply to it within a week to keep the booking»."
+   }
+  ]
+ },
+ {
+  "sec": "listening",
+  "task": "Listening: true or false",
+  "lvl": 1,
+  "audio": "M: I'm here with Amira Hassan, a chef who has opened a restaurant that grows its own vegetables. Amira, where do you grow them?\nW: On the roof. We have around forty boxes of herbs, tomatoes and salad leaves. Everything is watered with rainwater that we collect.\nM: Is it enough for the whole restaurant?\nW: In summer we produce nearly all the vegetables we need, but in winter only about a third. For the rest we buy from two farms less than fifty kilometres away.\nM: Do customers like it?\nW: They love it. Some even ask to visit the roof, so we now offer a short tour before dinner on Fridays.\nM: Is the food expensive?\nW: Not especially. Because we grow our own ingredients, the main dishes cost about the same as in a normal restaurant. What we have changed is the menu: it changes every week, depending on what is ready to pick.\nM: Is this idea only for professionals?\nW: Not at all. Even in a small flat you can grow herbs on a window sill. Basil and mint are the easiest.\nM: Thank you, Amira.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The restaurant's vegetables are grown on its roof.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "e": "Verdadero: «On the roof. We have around forty boxes…»."
+   },
+   {
+    "t": "mcq",
+    "q": "In winter the restaurant produces most of the vegetables it needs.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "e": "Falso: en invierno solo «about a third»; en verano casi todas."
+   },
+   {
+    "t": "mcq",
+    "q": "The restaurant offers a roof tour on Fridays.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "e": "Verdadero: «a short tour before dinner on Fridays»."
+   },
+   {
+    "t": "mcq",
+    "q": "The main dishes are much more expensive than in other restaurants.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "e": "Falso: cuestan «about the same as in a normal restaurant»."
+   },
+   {
+    "t": "mcq",
+    "q": "Amira thinks only professionals can grow herbs.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "e": "Falso: «Not at all»; incluso en un piso pequeño se pueden cultivar hierbas en el alféizar."
+   }
+  ]
+ },
+ {
+  "sec": "listening",
+  "task": "Listening: who says it",
+  "lvl": 2,
+  "audio": "M: Hi, I'm Daniel. You're in my chemistry class, aren't you?\nW: That's right, I'm Sara. Are you ready for the exam?\nM: Not really. I always study late at night, usually after ten, and that's probably a mistake.\nW: I'm the opposite. I get up at six and study before breakfast, because my mind is fresh.\nM: I couldn't do that! I'd fall asleep. But I do use flashcards, and I find they help a lot.\nW: I prefer making diagrams. When I draw a process, I remember it for weeks.\nM: Do you study in the library?\nW: Never. It's too quiet and I get nervous. I like a little noise, so I work in the café on campus.\nM: Funny, I need complete silence, so the library is perfect for me. I also always turn off my phone.\nW: I can't do that, I use mine as a timer. Twenty-five minutes of work, then five minutes' rest.\nM: Interesting. Maybe I should try that.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Who says that studying very late in the evening may be a mistake?",
+    "o": [
+     "Daniel",
+     "Sara"
+    ],
+    "a": 0,
+    "e": "Daniel dice «I always study late at night… that's probably a mistake»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that their mind works best early in the morning?",
+    "o": [
+     "Daniel",
+     "Sara"
+    ],
+    "a": 1,
+    "e": "Sara: «I get up at six and study before breakfast, because my mind is fresh»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that cards with questions or notes help them learn?",
+    "o": [
+     "Sara",
+     "Daniel"
+    ],
+    "a": 1,
+    "e": "Daniel usa flashcards; Sara prefiere hacer diagramas."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they use a phone to organise work and rest periods?",
+    "o": [
+     "Sara",
+     "Daniel"
+    ],
+    "a": 0,
+    "e": "Sara: «I use mine as a timer. Twenty-five minutes of work, then five minutes' rest»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they need total silence to concentrate?",
+    "o": [
+     "Sara",
+     "Daniel"
+    ],
+    "a": 1,
+    "e": "Daniel: «I need complete silence, so the library is perfect for me»."
+   }
+  ]
+ },
+ {
+  "sec": "listening",
+  "task": "Listening: who says it",
+  "lvl": 1,
+  "audio": "M: Morning! I'm Peter, I've just joined the marketing team.\nW: Welcome, Peter. I'm Hannah. We're a friendly group, so just ask if you need anything. How did you get here today?\nM: By train. It takes forty minutes and I use the time to read. What about you?\nW: I cycle. It's only six kilometres, and it's faster than the bus during rush hour.\nM: Even in the rain?\nW: I have a good waterproof coat. Honestly, the only thing I don't like is winter, when it's dark at five.\nM: I used to drive, but parking cost a fortune, so I sold my car last year.\nW: I've never owned one. I borrow my brother's when I need to move furniture.\nM: Do you ever work from home?\nW: Twice a week. I'm more productive there, because there are fewer interruptions.\nM: I prefer the office. At home I always end up cleaning the kitchen instead of working.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Who says that they read during the journey to work?",
+    "o": [
+     "Peter",
+     "Hannah"
+    ],
+    "a": 0,
+    "e": "Peter: «It takes forty minutes and I use the time to read»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they get to work on two wheels?",
+    "o": [
+     "Hannah",
+     "Peter"
+    ],
+    "a": 0,
+    "e": "Hannah: «I cycle»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they got rid of their vehicle because parking was too expensive?",
+    "o": [
+     "Hannah",
+     "Peter"
+    ],
+    "a": 1,
+    "e": "Peter: «parking cost a fortune, so I sold my car»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they have never owned a vehicle?",
+    "o": [
+     "Hannah",
+     "Peter"
+    ],
+    "a": 0,
+    "e": "Hannah: «I've never owned one»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they work at home two days a week?",
+    "o": [
+     "Peter",
+     "Hannah"
+    ],
+    "a": 1,
+    "e": "Hannah: «Twice a week». Peter prefiere la oficina."
+   }
+  ]
+ },
+ {
+  "sec": "listening",
+  "task": "Listening: who says it",
+  "lvl": 3,
+  "audio": "M: Hello, I'm Omar. I think we're on the same flight to Vienna.\nW: Oh yes, I'm Julia. Is it a holiday or a business trip?\nM: A holiday. I'm visiting museums for a week. I love history, so I've made a list of twelve places.\nW: Twelve in a week? I could never plan that much. I'm going to walk in the mountains, and I'll decide what to do each morning depending on the weather.\nM: Aren't you afraid of getting lost?\nW: Not at all, I always carry a paper map as well as my phone.\nM: I rely only on my phone, and I have a power bank with me just in case.\nW: Are you travelling alone?\nM: Yes, my wife is staying home to look after her mother. I'll call her every evening. And you?\nW: I'm with two friends. One of them speaks German, which is lucky because I only know a few words.\nM: I've been learning for six months, so I might be able to help you.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Who says that they have prepared a long list of places to see?",
+    "o": [
+     "Omar",
+     "Julia"
+    ],
+    "a": 0,
+    "e": "Omar: «I've made a list of twelve places»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they will choose each day's activity according to the weather?",
+    "o": [
+     "Omar",
+     "Julia"
+    ],
+    "a": 1,
+    "e": "Julia: «I'll decide what to do each morning depending on the weather»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they always take a map on paper?",
+    "o": [
+     "Omar",
+     "Julia"
+    ],
+    "a": 1,
+    "e": "Julia: «I always carry a paper map as well as my phone»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they carry an extra battery for their phone?",
+    "o": [
+     "Omar",
+     "Julia"
+    ],
+    "a": 0,
+    "e": "Omar: «I have a power bank with me just in case»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they have studied German for half a year?",
+    "o": [
+     "Julia",
+     "Omar"
+    ],
+    "a": 1,
+    "e": "Omar: «I've been learning for six months». Julia solo sabe unas pocas palabras."
+   }
+  ]
+ },
+ {
+  "sec": "listening",
+  "task": "Listening: who says it",
+  "lvl": 2,
+  "audio": "M: I'm Karim, by the way. I've seen you at the sports centre on Tuesdays.\nW: Yes, I'm Elena. I go to the swimming class.\nM: I prefer running. I do ten kilometres every Sunday and I'm training for a half marathon in April.\nW: That sounds hard. I started swimming after a problem with my knee, because it's gentler on the joints.\nM: Did you play any sport as a child?\nW: Basketball. I was in the school team until I was sixteen. And you?\nM: Football, but I stopped when I moved here for work. I miss being part of a team.\nW: You could join the club at the centre. They need players on Thursday evenings.\nM: Maybe. I'm a bit slow now, though.\nW: Nobody minds. Honestly, I joined the swimming class thinking I would be the worst, and now I'm teaching the beginners.\nM: Really? That's impressive.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Who says that they are getting ready for a long race?",
+    "o": [
+     "Karim",
+     "Elena"
+    ],
+    "a": 0,
+    "e": "Karim: «I'm training for a half marathon in April»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they chose their sport because of a knee problem?",
+    "o": [
+     "Elena",
+     "Karim"
+    ],
+    "a": 0,
+    "e": "Elena empezó a nadar por un problema de rodilla."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they played basketball at school?",
+    "o": [
+     "Karim",
+     "Elena"
+    ],
+    "a": 1,
+    "e": "Elena: «Basketball. I was in the school team until I was sixteen». Karim jugaba al fútbol."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they miss playing in a group?",
+    "o": [
+     "Karim",
+     "Elena"
+    ],
+    "a": 0,
+    "e": "Karim: «I miss being part of a team»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they now give lessons to people who are new to the sport?",
+    "o": [
+     "Karim",
+     "Elena"
+    ],
+    "a": 1,
+    "e": "Elena: «now I'm teaching the beginners»."
+   }
+  ]
+ },
+ {
+  "sec": "listening",
+  "task": "Listening: who says it",
+  "lvl": 1,
+  "audio": "M: Hi, I'm Adam. I think we met at the book fair last year.\nW: Of course, I'm Nadia. Did you buy anything this year?\nM: Three novels, all in paper. I can't read on a screen. It makes my eyes tired.\nW: I switched to an e-reader two years ago. I travel a lot, and it holds hundreds of books.\nM: Do you borrow from the library as well?\nW: Only e-books. And you?\nM: I go every week. I've been a member since I was ten.\nW: I mostly read science books, but recently my sister gave me a detective novel and I loved it.\nM: I'm the other way round. I read stories and history, and I'd like to read more about science.\nW: I can lend you a book about the oceans, if you like.\nM: That would be great. I'll lend you my favourite detective story in exchange.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Who says that reading on a screen is bad for their eyes?",
+    "o": [
+     "Adam",
+     "Nadia"
+    ],
+    "a": 0,
+    "e": "Adam: «I can't read on a screen. It makes my eyes tired»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they can carry hundreds of books in one device?",
+    "o": [
+     "Adam",
+     "Nadia"
+    ],
+    "a": 1,
+    "e": "Nadia: «it holds hundreds of books»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they visit the library every week?",
+    "o": [
+     "Nadia",
+     "Adam"
+    ],
+    "a": 1,
+    "e": "Adam: «I go every week»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they usually read about science?",
+    "o": [
+     "Nadia",
+     "Adam"
+    ],
+    "a": 0,
+    "e": "Nadia: «I mostly read science books»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they will lend a book about the sea?",
+    "o": [
+     "Adam",
+     "Nadia"
+    ],
+    "a": 1,
+    "e": "Nadia: «I can lend you a book about the oceans»."
+   }
+  ]
+ },
+ {
+  "sec": "listening",
+  "task": "Listening: who says it",
+  "lvl": 3,
+  "audio": "M: Hello, you must be my new neighbour. I'm Tariq, from number twelve.\nW: Nice to meet you, I'm Chloe. We moved in on Saturday.\nM: How are you finding the area?\nW: Very quiet, which I love. But I'm still looking for a good place to buy fresh vegetables.\nM: There's a market every Thursday in the square. I always go early, because the best fruit sells out by ten.\nW: Thanks. I like cooking from scratch. Last night I made a lentil soup.\nM: I'm not much of a cook, but I'm learning. My mother sends me recipes and I try one a week.\nW: Do you have a garden?\nM: A tiny one. I grow tomatoes and mint. You're welcome to pick some.\nW: That's kind. We're planning to get a dog, so we'll need to build a fence.\nM: My cousin is a builder. I could give you his number.\nW: Perfect, thank you.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Who says that it is a good idea to go to the market early?",
+    "o": [
+     "Tariq",
+     "Chloe"
+    ],
+    "a": 0,
+    "e": "Tariq: «I always go early, because the best fruit sells out by ten»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they cooked a lentil dish the day before?",
+    "o": [
+     "Chloe",
+     "Tariq"
+    ],
+    "a": 0,
+    "e": "Chloe: «Last night I made a lentil soup»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that a relative sends them recipes?",
+    "o": [
+     "Chloe",
+     "Tariq"
+    ],
+    "a": 1,
+    "e": "Tariq: «My mother sends me recipes»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they intend to get a pet?",
+    "o": [
+     "Chloe",
+     "Tariq"
+    ],
+    "a": 0,
+    "e": "Chloe: «We're planning to get a dog»."
+   },
+   {
+    "t": "mcq",
+    "q": "Who says that they grow some plants in a small garden?",
+    "o": [
+     "Chloe",
+     "Tariq"
+    ],
+    "a": 1,
+    "e": "Tariq: «A tiny one. I grow tomatoes and mint»."
+   }
+  ]
+ },
+ {
+  "sec": "reading",
+  "task": "Reading comprehension",
+  "lvl": 1,
+  "passage": "The School Day and the Teenage Brain\n\nIn many countries, the school day begins at about eight o'clock, and some schools start even earlier. For adults this may seem normal, but sleep scientists have been asking for years whether it is right for teenagers. During adolescence the body clock changes: young people tend to feel sleepy later in the evening and wake up later in the morning, a pattern that has little to do with laziness.\n\nSeveral studies have tested the idea. In one American city, schools moved the start of lessons from 7:35 to 8:55. Researchers followed more than nine thousand students for two years. Attendance rose, fewer students arrived late, and a number of teachers reported that pupils were more active in the first lesson. Test results improved slightly in some subjects, though the scientists admitted that other factors could also have played a part.\n\nNot everyone is convinced. Some parents worry that later finishing times would clash with sports practice and part-time jobs. Bus companies complain that they would need to change their timetables, which could cost money. In one rural district, the experiment was stopped after a year because families could not organise their mornings and afternoons around the new schedule. Some schools have chosen a middle path, keeping the same day but starting with a free period for reading or quiet study.\n\nSleep experts suggest that schools do not have to make dramatic changes. A start time of about half past eight, they say, is already a clear improvement on seven thirty. Students can help themselves too. Going to bed at a regular hour, avoiding screens for an hour before sleep, and not drinking strong tea or coffee in the evening can all make a difference. \"The aim is not to let teenagers sleep all day,\" says Dr Maria Lopez, a researcher who has studied the question for ten years. \"It is to match school life to the way their bodies actually work.\" Whatever the final decision, it is clear that this debate will continue, and that schools around the world are watching the results closely. Teachers are divided as well. Some say that students would simply stay up later, while others point out that the results are encouraging and would like longer trials before any national rule is introduced.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "According to the text, why do teenagers wake up later than adults?",
+    "o": [
+     "They are lazier than adults",
+     "They go to school later",
+     "Their body clock changes during adolescence",
+     "They do more homework"
+    ],
+    "a": 2,
+    "e": "El texto dice que en la adolescencia «the body clock changes» y que eso «has little to do with laziness»."
+   },
+   {
+    "t": "mcq",
+    "q": "What happened in the American city when lessons started later?",
+    "o": [
+     "Fewer students arrived late",
+     "Test scores fell sharply",
+     "Teachers left their jobs",
+     "Fewer students attended school"
+    ],
+    "a": 0,
+    "e": "«Attendance rose, fewer students arrived late»: lo contrario de las opciones falsas."
+   },
+   {
+    "t": "mcq",
+    "q": "Which piece of advice for students is NOT mentioned in the text?",
+    "o": [
+     "Go to bed at a regular time",
+     "Avoid screens before sleeping",
+     "Do not drink strong tea or coffee in the evening",
+     "Do some exercise every morning"
+    ],
+    "a": 3,
+    "e": "Las otras tres aparecen en el último párrafo; el ejercicio matinal no se menciona."
+   },
+   {
+    "t": "mcq",
+    "q": "What do the scientists say about the improvement in test results?",
+    "o": [
+     "It was caused only by the later start",
+     "Other factors may also have contributed",
+     "It was the same in every subject",
+     "It was not real"
+    ],
+    "a": 1,
+    "e": "«the scientists admitted that other factors could also have played a part»: no se atreven a atribuirlo solo al horario."
+   },
+   {
+    "t": "mcq",
+    "q": "Why did the rural district stop the experiment?",
+    "o": [
+     "Students stopped attending",
+     "Families could not adapt their daily routines",
+     "The buses were too expensive",
+     "The teachers refused to cooperate"
+    ],
+    "a": 1,
+    "e": "«families could not organise their mornings and afternoons around the new schedule»."
+   },
+   {
+    "t": "mcq",
+    "q": "Why do bus companies complain?",
+    "o": [
+     "They would lose passengers",
+     "The roads would be busier",
+     "They do not work in the afternoon",
+     "They would have to change timetables, which costs money"
+    ],
+    "a": 3,
+    "e": "«they would need to change their timetables, which could cost money»."
+   },
+   {
+    "t": "mcq",
+    "q": "In the text, «clash with» means …",
+    "o": [
+     "happen at the same time as",
+     "be better than",
+     "be cheaper than",
+     "replace"
+    ],
+    "a": 0,
+    "e": "Si los horarios «clash with» el deporte, coinciden en el tiempo y no se pueden hacer los dos."
+   },
+   {
+    "t": "mcq",
+    "q": "According to the experts, what is already a clear improvement?",
+    "o": [
+     "Ending school at noon",
+     "Having no lessons on Mondays",
+     "Starting at about 8:30 instead of 7:30",
+     "Giving less homework"
+    ],
+    "a": 2,
+    "e": "«A start time of about half past eight … is already a clear improvement on seven thirty»."
+   },
+   {
+    "t": "mcq",
+    "q": "What does Dr Lopez say is the aim of later start times?",
+    "o": [
+     "To let teenagers sleep all day",
+     "To shorten the school year",
+     "To reduce the number of lessons",
+     "To adapt school life to how bodies work"
+    ],
+    "a": 3,
+    "e": "Lo dice con sus palabras: «to match school life to the way their bodies actually work»; y aclara que no es dejar dormir todo el día."
+   },
+   {
+    "t": "mcq",
+    "q": "Which is the best title for the text?",
+    "o": [
+     "Should school start later for teenagers?",
+     "How to pass exams easily",
+     "The history of school buses",
+     "Why teachers need more sleep"
+    ],
+    "a": 0,
+    "e": "El texto presenta estudios, objeciones y consejos sobre empezar más tarde: la mejor opción abarca todo el debate."
+   }
+  ]
+ },
+ {
+  "sec": "reading",
+  "task": "Reading comprehension",
+  "lvl": 2,
+  "passage": "The Return of the Night Train\n\nTen years ago, many experts believed that night trains in Europe were finished. Cheap flights had taken most of their passengers, and several countries closed their sleeper services because they were losing money. Today the picture is changing. Austria, Sweden and France have all introduced new or extended night routes, and tickets are often sold out weeks in advance.\n\nOne reason is concern about the environment. A train journey of 1,000 kilometres produces far less carbon dioxide per passenger than a flight over the same distance. A growing number of travellers, especially young people, say they would rather spend a night on the rails than add to pollution. Another reason is convenience. Passengers go to sleep in the evening, wake up in a new city and save the cost of a hotel for one night. There is no waiting in long queues at the airport, either, and stations are usually in the centre of the city. Some stations have even opened lounges for sleeper passengers, with showers and lockers.\n\nYet night trains are not perfect. Building new carriages is expensive, and a modern sleeper carriage can cost more than three million euros. Tickets are also not always cheap: a private compartment can cost more than a budget flight, and rail companies in different countries sell tickets in different ways, which makes it hard to book a long international journey on one website. Delays at borders can also be a problem, because every country uses its own signals and safety rules.\n\nEven so, supporters are hopeful. The European Union has promised money for cross-border rail projects, and several new companies have been set up to run sleepers on routes that big operators ignored. One of them, run by a team of former railway workers, plans to connect Brussels with Prague by 2028. Its founder says the aim is \"not to replace aeroplanes but to give people a real choice\". Passengers who tried the first test journeys were generally positive, though some complained about narrow beds and limited food. If the new routes succeed, the night train may become not a souvenir from the past but a normal way to cross a continent. Travel writers have noticed the change too, and guidebooks now include chapters on sleeper routes, with advice on choosing a compartment.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "What happened to night trains about ten years ago?",
+    "o": [
+     "They became the cheapest way to travel",
+     "Several countries closed sleeper services",
+     "New companies replaced the old ones",
+     "They were used only by tourists"
+    ],
+    "a": 1,
+    "e": "«several countries closed their sleeper services because they were losing money»."
+   },
+   {
+    "t": "mcq",
+    "q": "Why do many young travellers choose night trains?",
+    "o": [
+     "They are afraid of flying",
+     "They want to see the countryside",
+     "Tickets are always cheaper",
+     "They are worried about the environment"
+    ],
+    "a": 3,
+    "e": "El segundo párrafo: muchos jóvenes prefieren pasar la noche en tren «than add to pollution»."
+   },
+   {
+    "t": "mcq",
+    "q": "Which advantage of night trains is mentioned?",
+    "o": [
+     "Travellers do not need to pay for a hotel that night",
+     "Food is included in every ticket",
+     "They are faster than planes",
+     "They stop in small villages"
+    ],
+    "a": 0,
+    "e": "«save the cost of a hotel for one night»."
+   },
+   {
+    "t": "mcq",
+    "q": "What does the text say about modern sleeper carriages?",
+    "o": [
+     "They are older than expected",
+     "They have no private rooms",
+     "They are very expensive to build",
+     "They are built only in Austria"
+    ],
+    "a": 2,
+    "e": "«a modern sleeper carriage can cost more than three million euros»."
+   },
+   {
+    "t": "mcq",
+    "q": "Why is it hard to book a long international journey?",
+    "o": [
+     "Companies in different countries sell tickets in different ways",
+     "There are too few trains",
+     "Tickets can only be bought at stations",
+     "Night trains do not cross borders"
+    ],
+    "a": 0,
+    "e": "«rail companies in different countries sell tickets in different ways, which makes it hard to book…»."
+   },
+   {
+    "t": "mcq",
+    "q": "What causes delays at borders?",
+    "o": [
+     "Passengers lose their tickets",
+     "Drivers go on strike",
+     "Each country has its own signals and safety rules",
+     "Stations are too small"
+    ],
+    "a": 2,
+    "e": "«every country uses its own signals and safety rules»."
+   },
+   {
+    "t": "mcq",
+    "q": "What is the aim of the new company, according to its founder?",
+    "o": [
+     "To close airports",
+     "To make trains faster than planes",
+     "To sell cheaper hotel rooms",
+     "To offer people a real choice"
+    ],
+    "a": 3,
+    "e": "Cita directa: «not to replace aeroplanes but to give people a real choice»."
+   },
+   {
+    "t": "mcq",
+    "q": "In the text, «ignored» means …",
+    "o": [
+     "tried to improve",
+     "did not pay attention to",
+     "wanted to copy",
+     "planned to close"
+    ],
+    "a": 1,
+    "e": "Las rutas que las grandes empresas «ignored» son las que no atendían, a las que no prestaban atención."
+   },
+   {
+    "t": "mcq",
+    "q": "What did some passengers complain about on the test journeys?",
+    "o": [
+     "Narrow beds and a limited choice of food",
+     "High ticket prices",
+     "Long delays",
+     "Noisy passengers"
+    ],
+    "a": 0,
+    "e": "«some complained about narrow beds and limited food»."
+   },
+   {
+    "t": "mcq",
+    "q": "What is the writer's overall attitude?",
+    "o": [
+     "Completely negative",
+     "Not interested",
+     "Sure that night trains will fail",
+     "Hopeful but aware of the problems"
+    ],
+    "a": 3,
+    "e": "Expone ventajas y dificultades y termina con optimismo condicionado («If the new routes succeed…»)."
+   }
+  ]
+ },
+ {
+  "sec": "reading",
+  "task": "Reading comprehension",
+  "lvl": 3,
+  "passage": "Bees in the City\n\nWhen people think of honey bees, they usually imagine green fields and wild flowers. Yet in recent years, beekeepers have noticed something surprising: bees in cities often do better than bees in the countryside. In London, Paris and Tokyo, hives on the roofs of hotels, museums and offices produce more honey per hive than many farms.\n\nThere are several explanations. First, modern farming often means huge fields with only one crop, which flowers for only a few weeks. In a city, parks, balconies and gardens offer a wide variety of plants, so bees can find food from early spring until late autumn. Second, farmers use strong chemicals to protect their crops, and these can harm insects. City gardeners, in contrast, tend to use fewer sprays. Finally, cities are a little warmer than the countryside, which allows bees to start their work earlier in the year. Rooftop hives also have a practical advantage: they are easy to reach, and beekeepers can check them on their way to work.\n\nHowever, urban beekeeping has its own difficulties. If too many hives are placed in one area, the bees may not find enough food, and wild bees, which are essential for pollination, may lose out. Some scientists therefore warn that keeping honey bees in a city does not automatically help nature. \"It is like putting a thousand extra visitors in a small restaurant,\" says biologist Dr Ahmed Salim. \"Somebody will go hungry.\" He recommends planting more flowers instead of installing more hives.\n\nSeveral cities have taken this advice. In one project in Germany, schools have created small meadows in their playgrounds and counted the insects they find. Children learn to recognise different kinds of bees, and the results are sent to local researchers. After three years, the number of species recorded in the area had risen by nearly twenty percent. For ordinary residents, the lesson is simple: even a pot of herbs on a window sill can provide food. Beekeepers say that the most helpful thing is to plant flowers which open at different times of the year, so that the insects always find something to eat. Small actions, repeated in thousands of homes, can make a big difference. Local councils have started to offer small grants to people who plant flowers on balconies or in front gardens.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "What surprising fact have beekeepers noticed?",
+    "o": [
+     "Bees refuse to live near people",
+     "City honey is always sweeter",
+     "Wild bees disappear from farms",
+     "Bees often do better in cities than in the countryside"
+    ],
+    "a": 3,
+    "e": "El primer párrafo: «bees in cities often do better than bees in the countryside»."
+   },
+   {
+    "t": "mcq",
+    "q": "Why can city bees find food for a longer period?",
+    "o": [
+     "Cities have more rain",
+     "Gardens and parks have plants that flower at different times",
+     "There are fewer insects",
+     "People feed them"
+    ],
+    "a": 1,
+    "e": "«parks, balconies and gardens offer a wide variety of plants, so bees can find food from early spring until late autumn»."
+   },
+   {
+    "t": "mcq",
+    "q": "What does the text say about chemicals on farms?",
+    "o": [
+     "They help flowers to grow",
+     "They are never used",
+     "They can harm insects",
+     "They are used more in cities"
+    ],
+    "a": 2,
+    "e": "«farmers use strong chemicals … and these can harm insects»."
+   },
+   {
+    "t": "mcq",
+    "q": "Why can bees begin working earlier in a city?",
+    "o": [
+     "Cities are slightly warmer",
+     "There is less traffic",
+     "Flowers open earlier on rooftops",
+     "Beekeepers wake them up"
+    ],
+    "a": 0,
+    "e": "«cities are a little warmer than the countryside, which allows bees to start their work earlier»."
+   },
+   {
+    "t": "mcq",
+    "q": "What is the danger of placing too many hives in one area?",
+    "o": [
+     "The honey will taste bad",
+     "The hives will fall",
+     "There may not be enough food for all the bees",
+     "People will complain about the noise"
+    ],
+    "a": 2,
+    "e": "«the bees may not find enough food, and wild bees … may lose out»."
+   },
+   {
+    "t": "mcq",
+    "q": "What does Dr Salim's comparison with a restaurant show?",
+    "o": [
+     "Too many bees compete for the same food",
+     "Bees like to eat in restaurants",
+     "City visitors are dangerous",
+     "Beekeeping is expensive"
+    ],
+    "a": 0,
+    "e": "Mil clientes extra en un restaurante pequeño: alguien se queda sin comer, igual que las abejas con poco alimento."
+   },
+   {
+    "t": "mcq",
+    "q": "What does Dr Salim recommend?",
+    "o": [
+     "Closing the city hives",
+     "Planting more flowers",
+     "Importing bees from the countryside",
+     "Using more sprays"
+    ],
+    "a": 1,
+    "e": "«He recommends planting more flowers instead of installing more hives»."
+   },
+   {
+    "t": "mcq",
+    "q": "In the German project, what did the children do?",
+    "o": [
+     "They sold honey at school",
+     "They built hives on the roof",
+     "They moved bees to farms",
+     "They counted insects and sent the results to researchers"
+    ],
+    "a": 3,
+    "e": "«counted the insects they find … the results are sent to local researchers»."
+   },
+   {
+    "t": "mcq",
+    "q": "In the text, «lose out» means …",
+    "o": [
+     "become more numerous",
+     "be at a disadvantage",
+     "fly away",
+     "start producing honey"
+    ],
+    "a": 1,
+    "e": "Si hay demasiadas colmenas, las abejas silvestres salen perdiendo: «lose out» = quedar en desventaja."
+   },
+   {
+    "t": "mcq",
+    "q": "What is the message of the final paragraph?",
+    "o": [
+     "Only experts can protect bees",
+     "Schools should keep hives",
+     "Everybody can help with simple actions like planting flowers",
+     "Window sills are too small for plants"
+    ],
+    "a": 2,
+    "e": "«even a pot of herbs on a window sill can provide food … Small actions … can make a big difference»."
+   }
+  ]
+ },
+ {
+  "sec": "reading",
+  "task": "Reading comprehension",
+  "lvl": 2,
+  "passage": "Learning a Language as an Adult\n\nMany adults believe that learning a new language is something only children can do well. After all, young children seem to pick up words and sounds effortlessly, and they rarely seem embarrassed about making mistakes. However, recent research suggests that this belief is only partly true, and that adults have important advantages which they often ignore.\n\nIt is true that children usually reach a more natural pronunciation, especially if they start before the age of ten. Their brains are flexible, and they spend many hours each day surrounded by the new language at school and at play. Adults, on the other hand, usually study for only a few hours a week and are often tired after work. Yet in controlled experiments with beginners, adults learned grammar rules and new vocabulary faster than children during the first few months. They can read about how a language works, compare it with their own, and plan their study.\n\nResearchers have also found that the way adults study matters a great deal. Those who only memorise lists of words tend to forget most of them within a month. People who use the new words in real situations, even simple ones such as ordering a meal or asking for directions, remember much more. Short daily sessions of fifteen or twenty minutes work better than a single long lesson at the weekend, because the brain needs time to store what it has learned. Listening to podcasts or songs in the new language while cooking or walking to work adds extra practice at no cost.\n\nMotivation is another key factor. Adults who have a clear reason, such as moving abroad, working with international colleagues or reading a favourite author in the original language, are far more likely to continue. Experts also recommend accepting mistakes as a normal part of progress. \"Adults are often their own harshest critics,\" says language teacher Julia Weber. \"Children speak badly and happily; adults want to speak perfectly, and so they stay silent.\" Her advice is to start talking from the first week, even if sentences are short and imperfect. In the long term, those who keep going tend to reach a good level, and many say that the effort has also improved their memory and confidence.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "What do many adults believe about language learning?",
+    "o": [
+     "Only children can learn a language well",
+     "Adults learn faster in every way",
+     "Grammar is not important",
+     "It is impossible after thirty"
+    ],
+    "a": 0,
+    "e": "Primera frase: muchos creen que aprender idiomas «is something only children can do well»."
+   },
+   {
+    "t": "mcq",
+    "q": "What advantage do children usually have?",
+    "o": [
+     "Better grammar",
+     "More motivation",
+     "A more natural pronunciation",
+     "Better study plans"
+    ],
+    "a": 2,
+    "e": "«children usually reach a more natural pronunciation, especially if they start before the age of ten»."
+   },
+   {
+    "t": "mcq",
+    "q": "Why do adults often have less contact with the new language?",
+    "o": [
+     "They dislike speaking",
+     "They study only a few hours a week",
+     "They live abroad",
+     "They avoid classes"
+    ],
+    "a": 1,
+    "e": "«Adults … usually study for only a few hours a week»."
+   },
+   {
+    "t": "mcq",
+    "q": "What did experiments with beginners show?",
+    "o": [
+     "Children always learned faster",
+     "There was no difference",
+     "Adults learned only pronunciation",
+     "Adults learned grammar and vocabulary faster at first"
+    ],
+    "a": 3,
+    "e": "«adults learned grammar rules and new vocabulary faster than children during the first few months»."
+   },
+   {
+    "t": "mcq",
+    "q": "Which study pattern works best, according to the text?",
+    "o": [
+     "One long lesson at the weekend",
+     "Studying only before exams",
+     "Reading without speaking",
+     "Short sessions every day"
+    ],
+    "a": 3,
+    "e": "«Short daily sessions of fifteen or twenty minutes work better than a single long lesson»."
+   },
+   {
+    "t": "mcq",
+    "q": "What happens to people who only memorise word lists?",
+    "o": [
+     "They speak fluently",
+     "They forget most of the words within a month",
+     "They remember everything",
+     "They learn grammar faster"
+    ],
+    "a": 1,
+    "e": "«tend to forget most of them within a month»."
+   },
+   {
+    "t": "mcq",
+    "q": "Which factor is described as another key one?",
+    "o": [
+     "Having a famous teacher",
+     "Buying expensive books",
+     "Having a clear reason to learn",
+     "Living near the sea"
+    ],
+    "a": 2,
+    "e": "«Motivation is another key factor. Adults who have a clear reason … are far more likely to continue»."
+   },
+   {
+    "t": "mcq",
+    "q": "What does Julia Weber mean by «their own harshest critics»?",
+    "o": [
+     "Adults judge themselves too severely",
+     "Adults criticise teachers",
+     "Adults dislike language classes",
+     "Adults never make mistakes"
+    ],
+    "a": 0,
+    "e": "Explica que los adultos quieren hablar perfectamente y por eso se quedan callados: son muy duros consigo mismos."
+   },
+   {
+    "t": "mcq",
+    "q": "What is Julia Weber's advice?",
+    "o": [
+     "Wait until grammar is perfect",
+     "Only listen at first",
+     "Begin speaking in the first week, even with mistakes",
+     "Avoid speaking with natives"
+    ],
+    "a": 2,
+    "e": "«start talking from the first week, even if sentences are short and imperfect»."
+   },
+   {
+    "t": "mcq",
+    "q": "What do many people say about the effort of learning?",
+    "o": [
+     "It wastes time",
+     "It also improves their memory and confidence",
+     "It is easier than expected",
+     "It makes them tired"
+    ],
+    "a": 1,
+    "e": "Última frase: «the effort has also improved their memory and confidence»."
+   }
+  ]
+ },
+ {
+  "sec": "reading",
+  "task": "Reading comprehension",
+  "lvl": 3,
+  "passage": "Cycling Cities\n\nCopenhagen is often described as the best city in the world for cyclists. More than half of its residents ride to work or school every day, even in winter, and the city has more bicycles than people. Yet it was not always like this. In the 1960s, planners expected cars to take over, and many old streets were widened to make room for traffic.\n\nEverything changed in the 1970s, when an oil crisis made fuel expensive and a series of serious accidents involving children led to public protests. Citizens demanded safer roads, and the city government began to build protected bicycle lanes, separated from traffic by a kerb. Over the following decades, it added bridges only for bicycles, traffic lights timed for riders, and special bins that can be reached without stopping. The city also counts its cyclists with sensors in the pavement, so planners know which routes need to be widened.\n\nThe benefits are clear. Cycling keeps people healthy, reduces noise and pollution, and costs far less than building new roads. Economists who have compared the two ways of travelling found that every kilometre by bike brings a small net gain to society, while every kilometre by car represents a net cost. Shops also report that cyclists visit more often than drivers, even though they spend less each time.\n\nOther cities are trying to follow this example, but results vary. Planners say that painting a line on the road is not enough; riders will only use lanes if they feel safe. In some places, protests from drivers who lost parking spaces have slowed the work down. Experts also point out that Copenhagen is flat and relatively small, which helps. Visitors are often surprised by the good manners of local riders, who signal with their hands before turning and wait patiently at red lights. But hills are not an obstacle for everyone: in some cities, electric bicycles are making it possible to ride up steep streets without effort, and sales have grown rapidly. \"People do not need to become athletes,\" says transport engineer Lars Nielsen. \"They need a safe route and a good reason to leave the car at home.\" If cities can offer both, he believes, the bicycle could become the main way of moving around town within a generation.",
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "What is said about Copenhagen at the start of the text?",
+    "o": [
+     "It has fewer bicycles than people",
+     "Cycling is forbidden in winter",
+     "More than half of its residents cycle every day",
+     "It has the biggest roads in Europe"
+    ],
+    "a": 2,
+    "e": "Primer párrafo: «More than half of its residents ride to work or school every day»."
+   },
+   {
+    "t": "mcq",
+    "q": "What did city planners expect in the 1960s?",
+    "o": [
+     "Bicycles would become popular",
+     "Traffic would disappear",
+     "Fuel would be free",
+     "Cars would dominate the streets"
+    ],
+    "a": 3,
+    "e": "«planners expected cars to take over»."
+   },
+   {
+    "t": "mcq",
+    "q": "What led to change in the 1970s?",
+    "o": [
+     "An oil crisis and accidents involving children",
+     "A new mayor",
+     "Cheap bicycles",
+     "A ban on cars"
+    ],
+    "a": 0,
+    "e": "«an oil crisis made fuel expensive and a series of serious accidents involving children led to public protests»."
+   },
+   {
+    "t": "mcq",
+    "q": "How are the protected bicycle lanes separated from traffic?",
+    "o": [
+     "By a line of paint",
+     "By a kerb",
+     "By a fence of trees",
+     "By a wall"
+    ],
+    "a": 1,
+    "e": "«protected bicycle lanes, separated from traffic by a kerb»."
+   },
+   {
+    "t": "mcq",
+    "q": "Which improvement is NOT mentioned in the text?",
+    "o": [
+     "Bridges only for bicycles",
+     "Traffic lights timed for riders",
+     "Bins reachable without stopping",
+     "Free repair shops for bicycles"
+    ],
+    "a": 3,
+    "e": "Las otras tres aparecen en el segundo párrafo; los talleres gratuitos no se mencionan."
+   },
+   {
+    "t": "mcq",
+    "q": "What did economists find about travel by bike and by car?",
+    "o": [
+     "Bike travel gives society a net gain, car travel a net cost",
+     "Cars are cheaper for everyone",
+     "Both cost the same",
+     "Bicycles cost more to maintain"
+    ],
+    "a": 0,
+    "e": "«every kilometre by bike brings a small net gain to society, while every kilometre by car represents a net cost»."
+   },
+   {
+    "t": "mcq",
+    "q": "What do shops say about cyclists?",
+    "o": [
+     "They never buy anything",
+     "They come more often but spend less each time",
+     "They spend more than drivers",
+     "They come only at weekends"
+    ],
+    "a": 1,
+    "e": "«cyclists visit more often than drivers, even though they spend less each time»."
+   },
+   {
+    "t": "mcq",
+    "q": "Why has the work slowed down in some places?",
+    "o": [
+     "Bicycles are too expensive",
+     "There are not enough planners",
+     "Drivers have protested about losing parking spaces",
+     "Cyclists refuse to use lanes"
+    ],
+    "a": 2,
+    "e": "«protests from drivers who lost parking spaces have slowed the work down»."
+   },
+   {
+    "t": "mcq",
+    "q": "In the text, «obstacle» means …",
+    "o": [
+     "something that makes progress difficult",
+     "a type of bicycle",
+     "a traffic light",
+     "a short cut"
+    ],
+    "a": 0,
+    "e": "Las colinas no son un «obstacle» para todos: no son algo que impida avanzar, gracias a las bicis eléctricas."
+   },
+   {
+    "t": "mcq",
+    "q": "What is Lars Nielsen's opinion?",
+    "o": [
+     "Only athletes can use bicycles",
+     "Cars will disappear next year",
+     "Cities should copy Copenhagen exactly",
+     "People need safe routes and a good reason to cycle"
+    ],
+    "a": 3,
+    "e": "«They need a safe route and a good reason to leave the car at home»."
+   }
+  ]
+ }
+]

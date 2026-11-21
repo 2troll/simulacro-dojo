@@ -47,7 +47,7 @@ const CACHE = "dojo-%s";
 const VOZ = "dojo-voz-1", EXT = "dojo-ext-1";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png",
   "bank-aws.json", "bank-toefl.json", "bank-ielts.json", "bank-n5.json", "bank-det.json", "bank-az900.json", "bank-psm.json",
-  "bank-mat.json", "bank-ingb2.json", "bank-rusa1.json", "kana.json"];
+  "bank-mat.json", "bank-ingb2.json", "bank-rusa1.json", "kana.json", "temario.json"];
 const EXT_HOSTS = /^(cdn\\.jsdelivr\\.net|unpkg\\.com|cdnjs\\.cloudflare\\.com|fonts\\.googleapis\\.com|fonts\\.gstatic\\.com)$/;
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE && k !== VOZ && k !== EXT).map(k => caches.delete(k)))).then(() => self.clients.claim())));
@@ -128,13 +128,13 @@ def main():
     bancos = sorted(n for n in os.listdir(WWW) if n.startswith("bank-"))
     if len(bancos) != 10:
         raise SystemExit(f"Faltan bancos en www/: {bancos}. Ejecuta antes build.py")
-    for n in bancos + ["kana.json"]:
+    for n in bancos + ["kana.json"] + (["temario.json"] if os.path.exists(os.path.join(WWW, "temario.json")) else []):
         shutil.copy(os.path.join(WWW, n), DOCS)
     # Audios de AivisSpeech y Kokoro (datos/grabar_voces.py); sin ellos la web usa la voz del sistema
     shutil.rmtree(os.path.join(DOCS, "voz"), ignore_errors=True)
     if os.path.isdir(os.path.join(WWW, "voz")):
         shutil.copytree(os.path.join(WWW, "voz"), os.path.join(DOCS, "voz"))
-    version = str(abs(hash(tuple(os.path.getmtime(os.path.join(WWW, n)) for n in bancos + ["index.html", "kana.json"]))))[:10]
+    version = str(abs(hash(tuple(os.path.getmtime(os.path.join(WWW, n)) for n in bancos + ["index.html", "kana.json"] + (["temario.json"] if os.path.exists(os.path.join(WWW, "temario.json")) else [])))))[:10]
     open(os.path.join(DOCS, "sw.js"), "w").write(SW % version)
     json.dump({"name": "Dojo · simulacros y kana", "short_name": "Dojo", "lang": "es", "start_url": "./", "scope": "./",
                "display": "standalone", "background_color": "#f2ede3", "theme_color": "#c8361d",

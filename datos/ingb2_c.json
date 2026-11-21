@@ -1,0 +1,2282 @@
+[
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "If I ___ you, I would apologise to her at once.",
+    "o": [
+     "were",
+     "was being",
+     "am",
+     "would be"
+    ],
+    "a": 0,
+    "e": "En condicional 2 con «I» se usa «were» (subjuntivo): If I were you… Nunca «would» en la cláusula if."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "If she had taken the earlier train, she ___ late for the interview now.",
+    "o": [
+     "wouldn't have been",
+     "wouldn't be",
+     "won't be",
+     "didn't be"
+    ],
+    "a": 1,
+    "e": "Condicional mixto: condición pasada (had taken) con resultado presente (now) → would + infinitivo: wouldn't be."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "By the time we arrived, the film ___.",
+    "o": [
+     "has already started",
+     "already started was",
+     "had already started",
+     "was already starting"
+    ],
+    "a": 2,
+    "e": "«By the time + pasado simple» pide pasado perfecto en la otra parte: la película empezó antes de que llegáramos."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "I ___ for this company for six years, and I still enjoy it.",
+    "o": [
+     "am working",
+     "was working",
+     "had worked",
+     "have been working"
+    ],
+    "a": 3,
+    "e": "Acción que empezó en el pasado y sigue ahora, con «for six years»: present perfect continuous."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The keys aren't in my bag. I must ___ them at the office.",
+    "o": [
+     "have left",
+     "leave",
+     "be leaving",
+     "had left"
+    ],
+    "a": 0,
+    "e": "Deducción sobre el pasado: must have + participio (debo de haberlas dejado)."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "You ___ wear a seat belt in the car; it's the law.",
+    "o": [
+     "can",
+     "have to",
+     "might",
+     "needn't"
+    ],
+    "a": 1,
+    "e": "Obligación legal: have to / must. «Might» y «can» no expresan obligación; «needn't» es lo contrario."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Yesterday was a holiday, so we ___ go to work.",
+    "o": [
+     "mustn't",
+     "couldn't to",
+     "didn't have to",
+     "hadn't to"
+    ],
+    "a": 2,
+    "e": "Ausencia de obligación en pasado: didn't have to. «Mustn't» significa prohibido y no se usa en pasado así."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The new bridge ___ next year.",
+    "o": [
+     "will open by",
+     "is opening by",
+     "opens by",
+     "will be opened"
+    ],
+    "a": 3,
+    "e": "El puente no se abre solo, lo abren otros: pasiva de futuro will be + participio. Truco: sujeto que recibe la acción → pasiva."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The report is said ___ by an independent expert last month.",
+    "o": [
+     "to have been written",
+     "to write",
+     "to be writing",
+     "having written"
+    ],
+    "a": 0,
+    "e": "Pasiva impersonal con acción pasada: is said to have been written (se dice que fue escrito)."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "I need to ___ my laptop repaired before the exam.",
+    "o": [
+     "make",
+     "have",
+     "do",
+     "let"
+    ],
+    "a": 1,
+    "e": "Causativa: have + objeto + participio (have sth done) = encargar que otro lo haga."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "She ___ her hair cut every two months.",
+    "o": [
+     "is",
+     "makes",
+     "has",
+     "gets to"
+    ],
+    "a": 2,
+    "e": "«Has her hair cut» = se lo cortan (otro lo hace). Present simple por la rutina «every two months»."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Not only ___ the exam, but she also got the highest mark.",
+    "o": [
+     "she passed",
+     "she did pass",
+     "passed she",
+     "did she pass"
+    ],
+    "a": 3,
+    "e": "Tras «Not only» al inicio hay inversión sujeto-auxiliar: did she pass."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Hardly ___ the house when it started to rain.",
+    "o": [
+     "had we left",
+     "we had left",
+     "did we leave",
+     "we left"
+    ],
+    "a": 0,
+    "e": "«Hardly… when» exige inversión y pasado perfecto: Hardly had we left… when…"
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Never before ___ such a beautiful sunset.",
+    "o": [
+     "I have seen",
+     "have I seen",
+     "I saw",
+     "did I seen"
+    ],
+    "a": 1,
+    "e": "Adverbio negativo al principio → inversión: Never before have I seen…"
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 1,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "There isn't ___ milk left in the fridge.",
+    "o": [
+     "some",
+     "a",
+     "any",
+     "many"
+    ],
+    "a": 2,
+    "e": "En negativas con incontables se usa «any»: any milk. «Many» es solo para contables."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 1,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "How ___ students are there in your class?",
+    "o": [
+     "much",
+     "a lot",
+     "few of",
+     "many"
+    ],
+    "a": 3,
+    "e": "«Students» es contable → how many. «How much» va con incontables."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "She gave me ___ useful information about the course.",
+    "o": [
+     "some",
+     "an",
+     "a few",
+     "many"
+    ],
+    "a": 0,
+    "e": "«Information» es incontable: some information. No admite «an» ni plural."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "___ Nile is the longest river in Africa.",
+    "o": [
+     "A",
+     "The",
+     "An",
+     "—"
+    ],
+    "a": 1,
+    "e": "Los ríos llevan «the»: the Nile, the Danube. Es único, así que artículo definido."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "My brother is studying at ___ university in Moscow.",
+    "o": [
+     "an",
+     "the",
+     "a",
+     "—"
+    ],
+    "a": 2,
+    "e": "«University» empieza con sonido /j/ (consonante) → a university, no «an»."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "I look forward to ___ you at the conference.",
+    "o": [
+     "see",
+     "saw",
+     "to see",
+     "seeing"
+    ],
+    "a": 3,
+    "e": "«Look forward to» lleva «to» preposición, así que va con -ing: look forward to seeing."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "He decided ___ a new language this year.",
+    "o": [
+     "to learn",
+     "learning",
+     "learn",
+     "to learning"
+    ],
+    "a": 0,
+    "e": "«Decide» va seguido de infinitivo con to: decide to learn."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "I remember ___ this book when I was a child; it was fascinating.",
+    "o": [
+     "to read",
+     "reading",
+     "to reading",
+     "read"
+    ],
+    "a": 1,
+    "e": "Remember + -ing = recordar algo que ya hiciste; remember + to = acordarse de hacer algo."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Please don't forget ___ the lights when you leave.",
+    "o": [
+     "turning off",
+     "turn off",
+     "to turn off",
+     "having turned off"
+    ],
+    "a": 2,
+    "e": "Forget to + infinitivo = olvidarse de hacer algo (todavía por hacer)."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The woman ___ lives next door is a doctor.",
+    "o": [
+     "which",
+     "whose",
+     "whom",
+     "who"
+    ],
+    "a": 3,
+    "e": "Para personas como sujeto de la relativa: who (o that). «Which» es para cosas."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The book ___ cover is red belongs to Ann.",
+    "o": [
+     "whose",
+     "who's",
+     "which",
+     "that"
+    ],
+    "a": 0,
+    "e": "Posesivo en relativas: whose + sustantivo (el libro cuya portada…)."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "My sister, ___ lives in Kazan, is a pilot.",
+    "o": [
+     "that",
+     "who",
+     "which",
+     "whom"
+    ],
+    "a": 1,
+    "e": "En relativa explicativa (entre comas) no se usa «that». Para persona sujeto: who."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "He said that he ___ the report the day before.",
+    "o": [
+     "finishes",
+     "has finished",
+     "had finished",
+     "will finish"
+    ],
+    "a": 2,
+    "e": "Estilo indirecto: el pasado simple retrocede a pasado perfecto (had finished)."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "She asked me ___ I wanted to join the team.",
+    "o": [
+     "that",
+     "what",
+     "do",
+     "whether"
+    ],
+    "a": 3,
+    "e": "Pregunta de sí/no en indirecto: whether o if, sin inversión."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The teacher told us ___ late for the lesson.",
+    "o": [
+     "not to be",
+     "don't be",
+     "to not been",
+     "not being"
+    ],
+    "a": 0,
+    "e": "Orden en indirecto: told + objeto + (not) to + infinitivo: not to be."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "I wish I ___ more free time to read.",
+    "o": [
+     "have",
+     "had",
+     "would have",
+     "will have"
+    ],
+    "a": 1,
+    "e": "Wish + pasado simple para deseos sobre el presente (I wish I had…)."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "If only I ___ to the lecture yesterday!",
+    "o": [
+     "went",
+     "would go",
+     "had gone",
+     "have gone"
+    ],
+    "a": 2,
+    "e": "If only/wish sobre el pasado → pasado perfecto: had gone."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "I wish you ___ making that noise; I'm trying to study.",
+    "o": [
+     "will stop",
+     "are stopping",
+     "stops",
+     "would stop"
+    ],
+    "a": 3,
+    "e": "Wish + would para quejarse de algo molesto que alguien o algo hace: I wish it would stop."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "It was ___ a difficult test that nobody finished it.",
+    "o": [
+     "such",
+     "so",
+     "very",
+     "too"
+    ],
+    "a": 0,
+    "e": "«Such a + adjetivo + sustantivo»; «so» va con adjetivo solo (so difficult)."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The test was ___ difficult that nobody finished it.",
+    "o": [
+     "such",
+     "so",
+     "such a",
+     "very"
+    ],
+    "a": 1,
+    "e": "«So + adjetivo» + that: so difficult that… Sin sustantivo detrás usamos so."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 1,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "This phone is ___ than my old one.",
+    "o": [
+     "more cheap",
+     "cheapest",
+     "cheaper",
+     "the cheaper"
+    ],
+    "a": 2,
+    "e": "Adjetivo corto: -er (cheaper). «More cheap» no existe."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The more you practise, ___ you become.",
+    "o": [
+     "better",
+     "the best",
+     "the good",
+     "the better"
+    ],
+    "a": 3,
+    "e": "Estructura «the + comparativo, the + comparativo»: the more…, the better…"
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "This is ___ film I have ever seen.",
+    "o": [
+     "the most boring",
+     "more boring",
+     "most boring",
+     "the boringest"
+    ],
+    "a": 0,
+    "e": "Superlativo de adjetivo largo: the most + adjetivo. Con «ever» y present perfect."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "He is not as tall ___ his brother.",
+    "o": [
+     "than",
+     "as",
+     "like",
+     "that"
+    ],
+    "a": 1,
+    "e": "Igualdad negativa: not as… as."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Look! The sky is dark. It ___ rain.",
+    "o": [
+     "will to",
+     "shall to",
+     "is going to",
+     "is going"
+    ],
+    "a": 2,
+    "e": "Predicción con evidencia presente (cielo oscuro): be going to."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "This time tomorrow, I ___ on a beach in Turkey.",
+    "o": [
+     "will lie",
+     "am lying",
+     "have lain",
+     "will be lying"
+    ],
+    "a": 3,
+    "e": "Acción en curso en un momento futuro: future continuous (will be lying)."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "By next June, she ___ at this school for ten years.",
+    "o": [
+     "will have taught",
+     "will teach",
+     "is teaching",
+     "would teach"
+    ],
+    "a": 0,
+    "e": "«By + fecha futura» con duración: future perfect (will have taught)."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Unless you ___ harder, you won't pass the exam.",
+    "o": [
+     "will study",
+     "study",
+     "studied",
+     "don't study"
+    ],
+    "a": 1,
+    "e": "«Unless» ya es negativo y no admite will: Unless you study (= if you don't study)."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "I'd rather you ___ smoke here, please.",
+    "o": [
+     "don't",
+     "won't",
+     "didn't",
+     "hadn't"
+    ],
+    "a": 2,
+    "e": "Would rather + sujeto distinto + pasado simple para pedir algo en presente: I'd rather you didn't."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Neither of the answers ___ correct.",
+    "o": [
+     "are",
+     "were being",
+     "have",
+     "is"
+    ],
+    "a": 3,
+    "e": "«Neither of» se usa en formal con verbo singular: Neither of the answers is correct."
+   }
+  ]
+ },
+ {
+  "sec": "grammar",
+  "task": "Grammar",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Had I known about the problem, I ___ you earlier.",
+    "o": [
+     "would have told",
+     "would tell",
+     "will tell",
+     "had told"
+    ],
+    "a": 0,
+    "e": "Inversión de condicional 3 (Had I known = If I had known) → would have + participio."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The meeting has been ___ until next Monday because the manager is ill.",
+    "o": [
+     "put out",
+     "put off",
+     "put up",
+     "put down"
+    ],
+    "a": 1,
+    "e": "Put off = aplazar. Put out = apagar, put up = alojar/levantar, put down = dejar/anotar."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "I can't ___ what he is saying; he speaks too quietly.",
+    "o": [
+     "make up",
+     "make for",
+     "make out",
+     "make off"
+    ],
+    "a": 2,
+    "e": "Make out = distinguir, entender (algo difícil de oír o ver). Make up = inventar."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Scientists have ___ a new way of storing solar energy.",
+    "o": [
+     "come across",
+     "come round",
+     "come down with",
+     "come up with"
+    ],
+    "a": 3,
+    "e": "Come up with = idear. Come across = encontrar por casualidad."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 1,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Please ___ your shoes before you enter the mosque or the house.",
+    "o": [
+     "take off",
+     "take up",
+     "take in",
+     "take over"
+    ],
+    "a": 0,
+    "e": "Take off = quitarse (ropa, zapatos). Take up = empezar una afición."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "We've ___ of coffee, so I'll go to the shop.",
+    "o": [
+     "run over",
+     "run out",
+     "run into",
+     "run away"
+    ],
+    "a": 1,
+    "e": "Run out of = quedarse sin. Run over = atropellar; run into = toparse con."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "She takes ___ her mother; they both have the same smile.",
+    "o": [
+     "over",
+     "up",
+     "after",
+     "on"
+    ],
+    "a": 2,
+    "e": "Take after = parecerse a un familiar. Take over = asumir el control."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The plane ___ at 7:30 and landed at 10:00.",
+    "o": [
+     "took out",
+     "took away",
+     "took up",
+     "took off"
+    ],
+    "a": 3,
+    "e": "Take off = despegar (avión). Land es lo contrario."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "I'm trying to ___ smoking, but it's very hard.",
+    "o": [
+     "give up",
+     "give in",
+     "give out",
+     "give away"
+    ],
+    "a": 0,
+    "e": "Give up = dejar un hábito. Give in = rendirse; give out = repartir."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Could you ___ the radio? It's too loud.",
+    "o": [
+     "turn up",
+     "turn down",
+     "turn out",
+     "turn into"
+    ],
+    "a": 1,
+    "e": "Turn down = bajar el volumen (o rechazar una oferta). Turn up lo sube."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The company decided to ___ a new branch in Kazan.",
+    "o": [
+     "set off",
+     "set out",
+     "set up",
+     "set in"
+    ],
+    "a": 2,
+    "e": "Set up = fundar, montar. Set off = salir de viaje/desencadenar."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Despite the bad weather, the team ___ with the project.",
+    "o": [
+     "carried out",
+     "carried away",
+     "carried off",
+     "carried on"
+    ],
+    "a": 3,
+    "e": "Carry on = continuar. Carry out = llevar a cabo (una tarea); carried away = dejarse llevar."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The experiment was ___ by a group of young researchers.",
+    "o": [
+     "carried out",
+     "carried on",
+     "carried off",
+     "carried over"
+    ],
+    "a": 0,
+    "e": "Carry out = realizar (experimento, plan). Con «by» la frase es pasiva."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "I look ___ to my grandfather; he taught me everything.",
+    "o": [
+     "after",
+     "up",
+     "into",
+     "over"
+    ],
+    "a": 1,
+    "e": "Look up to = admirar. Look after = cuidar; look into = investigar."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The police are ___ the causes of the accident.",
+    "o": [
+     "looking after",
+     "looking up",
+     "looking into",
+     "looking out"
+    ],
+    "a": 2,
+    "e": "Look into = investigar. Look after = cuidar; look out = tener cuidado."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Children should be ___ by their parents until they are mature.",
+    "o": [
+     "brought in",
+     "brought out",
+     "brought on",
+     "brought up"
+    ],
+    "a": 3,
+    "e": "Bring up = criar/educar. Bring about = causar."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "He is very good ___ solving logic puzzles.",
+    "o": [
+     "at",
+     "in",
+     "for",
+     "on"
+    ],
+    "a": 0,
+    "e": "Good at + -ing/sustantivo = bueno en una habilidad."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "She is afraid ___ flying, so she travels by train.",
+    "o": [
+     "from",
+     "of",
+     "about to",
+     "for"
+    ],
+    "a": 1,
+    "e": "Afraid of + -ing. Preposición fija."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Our school is famous ___ its science laboratories.",
+    "o": [
+     "of",
+     "by",
+     "for",
+     "with"
+    ],
+    "a": 2,
+    "e": "Famous for = famoso por (una cualidad)."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The decision depends ___ the weather.",
+    "o": [
+     "of",
+     "from",
+     "to",
+     "on"
+    ],
+    "a": 3,
+    "e": "Depend on = depender de. Siempre «on»."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "I am not interested ___ sports; I prefer reading.",
+    "o": [
+     "in",
+     "on",
+     "at",
+     "about"
+    ],
+    "a": 0,
+    "e": "Interested in = interesado en."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "He apologised ___ being late for the lesson.",
+    "o": [
+     "of",
+     "for",
+     "about",
+     "to"
+    ],
+    "a": 1,
+    "e": "Apologise for + -ing: disculparse por algo."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The manager is responsible ___ training new staff.",
+    "o": [
+     "of",
+     "to",
+     "for",
+     "about"
+    ],
+    "a": 2,
+    "e": "Responsible for = responsable de."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "She is married ___ an engineer from Samara.",
+    "o": [
+     "with",
+     "by",
+     "for",
+     "to"
+    ],
+    "a": 3,
+    "e": "Married to = casada con. Preposición fija."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Please don't be angry ___ me; it wasn't my fault.",
+    "o": [
+     "with",
+     "to",
+     "of",
+     "on"
+    ],
+    "a": 0,
+    "e": "Angry with someone / angry about something."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "We had to ___ the trip because of the snowstorm.",
+    "o": [
+     "call on",
+     "call off",
+     "call for",
+     "call in"
+    ],
+    "a": 1,
+    "e": "Call off = cancelar. Call on = visitar; call for = exigir/requerir."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "She ___ the old photos while cleaning the attic.",
+    "o": [
+     "came over",
+     "came up",
+     "came across",
+     "came out"
+    ],
+    "a": 2,
+    "e": "Come across = encontrar por casualidad. Come over = venir de visita."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "I'm sorry, I can't ___ with the noise any longer.",
+    "o": [
+     "put on",
+     "put off",
+     "put out",
+     "put up"
+    ],
+    "a": 3,
+    "e": "Put up with = soportar, aguantar."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Hurry up! We're ___ time, and the train leaves in ten minutes.",
+    "o": [
+     "running out of",
+     "running away from",
+     "running up to",
+     "running over"
+    ],
+    "a": 0,
+    "e": "Run out of time = quedarse sin tiempo."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "She was so tired that she ___ asleep on the sofa.",
+    "o": [
+     "dropped in",
+     "dropped off",
+     "dropped out",
+     "dropped by"
+    ],
+    "a": 1,
+    "e": "Drop off = dormirse (sin querer). Drop out = abandonar los estudios."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Phrasal verbs and prepositions",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "He decided to ___ of university and start his own business.",
+    "o": [
+     "drop off",
+     "drop in",
+     "drop out",
+     "drop down"
+    ],
+    "a": 2,
+    "e": "Drop out of = abandonar los estudios."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The exam was a piece of ___; I finished it in twenty minutes.",
+    "o": [
+     "bread",
+     "fruit",
+     "pie chart",
+     "cake"
+    ],
+    "a": 3,
+    "e": "A piece of cake = algo facilísimo."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Don't worry about the mistake. It's not the end of the ___.",
+    "o": [
+     "world",
+     "road",
+     "line",
+     "day"
+    ],
+    "a": 0,
+    "e": "It's not the end of the world = no es para tanto."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "I'm feeling a bit under the ___ today, so I'll stay at home.",
+    "o": [
+     "sky",
+     "weather",
+     "rain",
+     "cloud"
+    ],
+    "a": 1,
+    "e": "Under the weather = encontrarse mal, pachucho."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Learning to drive was hard at first, but now I've got the ___ of it.",
+    "o": [
+     "hold",
+     "grip",
+     "hang",
+     "catch"
+    ],
+    "a": 2,
+    "e": "Get the hang of something = cogerle el truco."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "We need to ___ the ice before the presentation, so let's start with a joke.",
+    "o": [
+     "crack",
+     "melt",
+     "cut",
+     "break"
+    ],
+    "a": 3,
+    "e": "Break the ice = romper el hielo, empezar una conversación sin tensión."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "He has a ___ of gold; everybody in the village loves him.",
+    "o": [
+     "heart",
+     "head",
+     "hand",
+     "mind"
+    ],
+    "a": 0,
+    "e": "A heart of gold = muy buena persona, generoso."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Let's get ___ business: we have only an hour for this meeting.",
+    "o": [
+     "up to",
+     "down to",
+     "out of",
+     "back at"
+    ],
+    "a": 1,
+    "e": "Get down to business = ponerse manos a la obra."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "It's raining cats and ___, so take an umbrella.",
+    "o": [
+     "birds",
+     "horses",
+     "dogs",
+     "mice"
+    ],
+    "a": 2,
+    "e": "Raining cats and dogs = llover a cántaros."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Could you ___ me a favour and carry this bag?",
+    "o": [
+     "make",
+     "give",
+     "take",
+     "do"
+    ],
+    "a": 3,
+    "e": "Colocación fija: do someone a favour."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The students have to ___ an effort if they want to pass the exam.",
+    "o": [
+     "make",
+     "do",
+     "take",
+     "put"
+    ],
+    "a": 0,
+    "e": "Make an effort = esforzarse. Make: effort, mistake, decision; do: homework, favour."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The company has ___ great progress in the last year.",
+    "o": [
+     "done",
+     "made",
+     "taken",
+     "had"
+    ],
+    "a": 1,
+    "e": "Make progress = progresar. Es colocación fija."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Heavy ___ stopped the traffic in the city for hours.",
+    "o": [
+     "snows",
+     "snowing",
+     "snow",
+     "snowed"
+    ],
+    "a": 2,
+    "e": "Colocación: heavy rain/snow/traffic. Incontable, sin plural."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "We had a ___ chance of winning, so nobody expected the victory.",
+    "o": [
+     "thin",
+     "narrow",
+     "short",
+     "slim"
+    ],
+    "a": 3,
+    "e": "Slim chance = poca probabilidad. Thin no se usa con chance."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "He is a ___ sleeper; nothing can wake him up.",
+    "o": [
+     "heavy",
+     "strong",
+     "hard",
+     "big"
+    ],
+    "a": 0,
+    "e": "Heavy sleeper = de sueño profundo. Colocación fija."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "She was over the ___ when she heard she had won the scholarship.",
+    "o": [
+     "sky",
+     "moon",
+     "clouds",
+     "top"
+    ],
+    "a": 1,
+    "e": "Over the moon = loquísima de alegría."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "I'll keep my fingers ___ for you tomorrow.",
+    "o": [
+     "closed",
+     "tied",
+     "crossed",
+     "folded"
+    ],
+    "a": 2,
+    "e": "Keep your fingers crossed = desear suerte."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The two brothers don't see eye to ___ on money matters.",
+    "o": [
+     "face",
+     "head",
+     "hand",
+     "eye"
+    ],
+    "a": 3,
+    "e": "See eye to eye = estar de acuerdo. Es expresión fija: eye to eye."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Take his advice with a pinch of ___; he often exaggerates.",
+    "o": [
+     "salt",
+     "sugar",
+     "pepper",
+     "spice"
+    ],
+    "a": 0,
+    "e": "Take with a pinch of salt = no creérselo del todo."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "I'm sorry, I can't talk now. I'm ___ my eyes in work.",
+    "o": [
+     "over",
+     "up to",
+     "under",
+     "above"
+    ],
+    "a": 1,
+    "e": "Up to one's eyes in work = hasta arriba de trabajo."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The new manager really ___ the ball rolling by organising a meeting on day one.",
+    "o": [
+     "made",
+     "did",
+     "got",
+     "put"
+    ],
+    "a": 2,
+    "e": "Get the ball rolling = poner algo en marcha."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "I was ___ of my depth in the advanced maths class.",
+    "o": [
+     "off",
+     "away",
+     "far",
+     "out"
+    ],
+    "a": 3,
+    "e": "Out of one's depth = sin el nivel necesario, sobrepasado."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "After a long day, a hot shower is just what the doctor ___.",
+    "o": [
+     "ordered",
+     "said",
+     "told",
+     "gave"
+    ],
+    "a": 0,
+    "e": "Just what the doctor ordered = justo lo que hacía falta."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Her analysis hit the nail on the ___, so everyone agreed with her.",
+    "o": [
+     "hand",
+     "head",
+     "finger",
+     "wall"
+    ],
+    "a": 1,
+    "e": "Hit the nail on the head = dar en el clavo, acertar exactamente."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Applying for that job is a long ___, but I will try anyway.",
+    "o": [
+     "throw",
+     "jump",
+     "shot",
+     "walk"
+    ],
+    "a": 2,
+    "e": "A long shot = intento con pocas posibilidades de éxito."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Idioms and collocations",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "He doesn't visit us often, only once in a blue ___.",
+    "o": [
+     "sky",
+     "sea",
+     "star",
+     "moon"
+    ],
+    "a": 3,
+    "e": "Once in a blue moon = muy de vez en cuando."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 1,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "She was very ___ in her first attempt to start a business. (SUCCEED)",
+    "o": [
+     "successful",
+     "succeeding",
+     "successive",
+     "succession"
+    ],
+    "a": 0,
+    "e": "Tras «very» hace falta adjetivo: successful (con éxito). Successive = consecutivo."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The ___ of the new library surprised everyone. (OPEN)",
+    "o": [
+     "opener",
+     "opening",
+     "opened",
+     "openly"
+    ],
+    "a": 1,
+    "e": "Hueco tras «the» y antes de «of»: sustantivo. Opening = inauguración/apertura."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "He is a gentle and ___ person; he always helps others. (CARE)",
+    "o": [
+     "careless",
+     "carefully",
+     "caring",
+     "cared"
+    ],
+    "a": 2,
+    "e": "Caring = atento, que se preocupa por los demás. Careless = descuidado."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The ___ of the experiment were published last week. (RESULT)",
+    "o": [
+     "resulting",
+     "resultant",
+     "resultful",
+     "results"
+    ],
+    "a": 3,
+    "e": "Tras «the» y antes de «were»: sustantivo plural, results."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "It is ___ to travel without a valid passport. (LAW)",
+    "o": [
+     "illegal",
+     "unlegal",
+     "nonlegal",
+     "dislegal"
+    ],
+    "a": 0,
+    "e": "El prefijo negativo de «legal» es il-: illegal."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "She spoke so ___ that nobody could hear her. (QUIET)",
+    "o": [
+     "quiet",
+     "quietly",
+     "quieter",
+     "quietness"
+    ],
+    "a": 1,
+    "e": "Modifica un verbo (spoke): adverbio, quietly."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Our teacher gave us a lot of useful ___. (ADVISE)",
+    "o": [
+     "advices",
+     "advisor",
+     "advice",
+     "advisable"
+    ],
+    "a": 2,
+    "e": "El sustantivo de advise es advice (incontable)."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The ___ between the two cities is only 40 km. (DISTANT)",
+    "o": [
+     "distantly",
+     "distancing",
+     "distanced",
+     "distance"
+    ],
+    "a": 3,
+    "e": "Sustantivo tras «the»: distance. Distant es el adjetivo."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "His ___ to learn languages is amazing. (ABLE)",
+    "o": [
+     "ability",
+     "ably",
+     "ableness",
+     "enablement"
+    ],
+    "a": 0,
+    "e": "Sustantivo de able: ability (capacidad). Va después de «his»."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Many students find the entrance exam ___ difficult. (EXTREME)",
+    "o": [
+     "extreme",
+     "extremely",
+     "extremity",
+     "extremist"
+    ],
+    "a": 1,
+    "e": "Modifica el adjetivo difficult: adverbio extremely."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The ___ of the project was thanks to good teamwork. (COMPLETE)",
+    "o": [
+     "completeness",
+     "completely",
+     "completion",
+     "completing"
+    ],
+    "a": 2,
+    "e": "Completion = finalización (acción de terminar). Completeness = carácter completo."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The hotel staff were extremely ___ and helped us with all our bags. (HELP)",
+    "o": [
+     "helpless",
+     "helping",
+     "helped",
+     "helpful"
+    ],
+    "a": 3,
+    "e": "Helpful = servicial. Helpless = indefenso."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "We were ___ by the beauty of the mountains. (AMAZE)",
+    "o": [
+     "amazed",
+     "amazing",
+     "amazement",
+     "amazingly"
+    ],
+    "a": 0,
+    "e": "Participio -ed para cómo se siente la persona: we were amazed."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The film was so ___ that I almost fell asleep. (BORE)",
+    "o": [
+     "bored",
+     "boring",
+     "boredom",
+     "bores"
+    ],
+    "a": 1,
+    "e": "-ing describe lo que causa la sensación: the film was boring."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The ___ of the old castle began last year. (RESTORE)",
+    "o": [
+     "restorer",
+     "restored",
+     "restoration",
+     "restoring"
+    ],
+    "a": 2,
+    "e": "Sustantivo de la acción: restoration. Restorer es la persona que restaura."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "He answered all the questions ___ and got full marks. (CORRECT)",
+    "o": [
+     "correct",
+     "correction",
+     "correcting",
+     "correctly"
+    ],
+    "a": 3,
+    "e": "Adverbio tras verbo con complemento: correctly."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Her ___ to the team was very important for the victory. (CONTRIBUTE)",
+    "o": [
+     "contribution",
+     "contributor",
+     "contributing",
+     "contributive"
+    ],
+    "a": 0,
+    "e": "Sustantivo abstracto tras «her»: contribution (aportación). Contributor = persona."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "It is ___ to predict the weather in the mountains. (POSSIBLE)",
+    "o": [
+     "unpossible",
+     "impossible",
+     "dispossible",
+     "nonpossible"
+    ],
+    "a": 1,
+    "e": "Prefijo de possible: im- (impossible), por la «p»."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 3,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "The ___ of the new rules caused a lot of discussion. (INTRODUCE)",
+    "o": [
+     "introducing",
+     "introductory",
+     "introduction",
+     "introducer"
+    ],
+    "a": 2,
+    "e": "Sustantivo tras «the» + of: introduction."
+   }
+  ]
+ },
+ {
+  "sec": "vocab",
+  "task": "Word formation",
+  "lvl": 2,
+  "qs": [
+   {
+    "t": "mcq",
+    "q": "Scientists work to find a ___ to the water shortage. (SOLVE)",
+    "o": [
+     "solvent",
+     "solving",
+     "solvable",
+     "solution"
+    ],
+    "a": 3,
+    "e": "Sustantivo de solve: solution (solución). Solvent = disolvente."
+   }
+  ]
+ }
+]
