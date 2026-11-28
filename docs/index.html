@@ -18,13 +18,13 @@
 <title>Dojo · simulacros y kana</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Onest:wght@400..700&family=Lora:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;700&family=Yuji+Syuku&family=JetBrains+Mono:wght@400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Onest:wght@400..700&family=Lora:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;700&family=Yuji+Syuku&family=JetBrains+Mono:wght@400..700&family=Press+Start+2P&display=swap">
 <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.27/dist/lenis.css">
 <style>
 /* Identidad «dojo»: papel washi, tinta sumi y el sello rojo (hanko). Cada examen conserva su color para orientarse. */
 :root{
   --paper:#f2ede3; --sheet:#fbf8f2; --ink:#191612; --ink-2:#5a5248; --line:#ddd4c4; --bubble:#e9e2d4; --sumi:#191612; --on-sumi:#f2ede3;
-  --hanko:#c8361d; --pt:#0b7a4b; --ru:#2a52be; --aws:#b4560a; --toefl:#1f5f99; --ielts:#b02a38; --n5:#5a3e9e; --det:#3c8a18; --az900:#0f6cbd; --psm:#0b6e74; --mat:#8a5a00; --ingb2:#a3366e; --rusa1:#4a3fb5; --accent:var(--hanko);
+  --hanko:#c8361d; --pt:#0b7a4b; --ru:#2a52be; --aws:#b4560a; --toefl:#1f5f99; --ielts:#b02a38; --n5:#5a3e9e; --det:#3c8a18; --az900:#0f6cbd; --psm:#0b6e74; --mat:#8a5a00; --ingb2:#a3366e; --rusa1:#4a3fb5; --es:#c2410c; --esa2:#b45309; --accent:var(--hanko);
   --ok:#1f7a4c; --ok-bg:#dff0e3; --bad:#b8321f; --bad-bg:#f7e1db; --warn:#a96d12; --warn-bg:#f6ead0;
   --shadow:0 1px 0 rgba(25,22,18,.05),0 18px 40px -24px rgba(25,22,18,.45);
   --f-display:"Fraunces","Lora","Iowan Old Style",Georgia,serif;
@@ -35,19 +35,19 @@
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --paper:#13110e; --sheet:#1c1915; --ink:#efe8db; --ink-2:#b0a594; --line:#342e26; --bubble:#29241e; --sumi:#0b0a08; --on-sumi:#efe8db;
-  --hanko:#ef6a4c; --pt:#3fc58a; --ru:#7d9cf0; --aws:#f2a052; --toefl:#69a9e6; --ielts:#ee7a85; --n5:#ab94ee; --det:#8fd36a; --az900:#6cb4f2; --psm:#5fc9c7; --mat:#e6b54f; --ingb2:#f08bbd; --rusa1:#a49cf5;
+  --hanko:#ef6a4c; --pt:#3fc58a; --ru:#7d9cf0; --aws:#f2a052; --toefl:#69a9e6; --ielts:#ee7a85; --n5:#ab94ee; --det:#8fd36a; --az900:#6cb4f2; --psm:#5fc9c7; --mat:#e6b54f; --ingb2:#f08bbd; --rusa1:#a49cf5; --es:#fb923c; --esa2:#f5b041;
   --ok:#5cc88f; --ok-bg:#15301f; --bad:#f08470; --bad-bg:#3a1c16; --warn:#e5b45a; --warn-bg:#382b12;
   --shadow:0 1px 0 rgba(0,0,0,.3),0 18px 40px -20px rgba(0,0,0,.8); color-scheme:dark}}
 :root[data-theme="dark"]{
   --paper:#13110e; --sheet:#1c1915; --ink:#efe8db; --ink-2:#b0a594; --line:#342e26; --bubble:#29241e; --sumi:#0b0a08; --on-sumi:#efe8db;
-  --hanko:#ef6a4c; --pt:#3fc58a; --ru:#7d9cf0; --aws:#f2a052; --toefl:#69a9e6; --ielts:#ee7a85; --n5:#ab94ee; --det:#8fd36a; --az900:#6cb4f2; --psm:#5fc9c7; --mat:#e6b54f; --ingb2:#f08bbd; --rusa1:#a49cf5;
+  --hanko:#ef6a4c; --pt:#3fc58a; --ru:#7d9cf0; --aws:#f2a052; --toefl:#69a9e6; --ielts:#ee7a85; --n5:#ab94ee; --det:#8fd36a; --az900:#6cb4f2; --psm:#5fc9c7; --mat:#e6b54f; --ingb2:#f08bbd; --rusa1:#a49cf5; --es:#fb923c; --esa2:#f5b041;
   --ok:#5cc88f; --ok-bg:#15301f; --bad:#f08470; --bad-bg:#3a1c16; --warn:#e5b45a; --warn-bg:#382b12;
   --shadow:0 1px 0 rgba(0,0,0,.3),0 18px 40px -20px rgba(0,0,0,.8); color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--paper);color:var(--ink);font:16.5px/1.6 var(--f-body);margin:0;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;font-optical-sizing:auto}
 [lang="ru"],[lang="ru-RU"]{font-family:var(--f-body)}h1[lang^="ru"],h2[lang^="ru"],.kbig[lang^="ru"]{font-family:var(--f-body);font-weight:700;letter-spacing:-.01em}
 h1{letter-spacing:-.02em}h2,h3{letter-spacing:-.01em}p{text-wrap:pretty}
-body[data-x="kana"]{--accent:var(--n5)} body[data-x="pt"]{--accent:var(--pt)} body[data-x="ru"]{--accent:var(--ru)} body[data-x="aws"]{--accent:var(--aws)} body[data-x="toefl"]{--accent:var(--toefl)} body[data-x="ielts"]{--accent:var(--ielts)} body[data-x="n5"]{--accent:var(--n5)} body[data-x="det"]{--accent:var(--det)} body[data-x="az900"]{--accent:var(--az900)} body[data-x="psm"]{--accent:var(--psm)} body[data-x="mat"]{--accent:var(--mat)} body[data-x="ingb2"]{--accent:var(--ingb2)} body[data-x="rusa1"]{--accent:var(--rusa1)}
+body[data-x="kana"]{--accent:var(--n5)} body[data-x="es"]{--accent:var(--es)} body[data-x="esa2"]{--accent:var(--esa2)} body[data-x="pt"]{--accent:var(--pt)} body[data-x="ru"]{--accent:var(--ru)} body[data-x="aws"]{--accent:var(--aws)} body[data-x="toefl"]{--accent:var(--toefl)} body[data-x="ielts"]{--accent:var(--ielts)} body[data-x="n5"]{--accent:var(--n5)} body[data-x="det"]{--accent:var(--det)} body[data-x="az900"]{--accent:var(--az900)} body[data-x="psm"]{--accent:var(--psm)} body[data-x="mat"]{--accent:var(--mat)} body[data-x="ingb2"]{--accent:var(--ingb2)} body[data-x="rusa1"]{--accent:var(--rusa1)}
 .jp,[lang="ja"]{font-family:var(--f-jp)}
 h1,h2,h3{font-family:var(--f-display);line-height:1.15;text-wrap:balance;margin:0}
 button{font:inherit;color:inherit;cursor:pointer}
@@ -805,6 +805,56 @@ body:has(.lc-card) .mnav{display:none}
 .ru27 .prio{position:static;justify-self:start;transform:none;margin:0}
 .ru27-f{font:600 13.5px/1.45 var(--f-body);color:var(--ink-2)}
 .ru27-nota{font-size:14px;margin:0 0 24px}
+/* Rusia 2027: por partes y temario */
+.parte-g{margin:28px 0}.parte-g h2{margin:4px 0 6px}.parte-g>p{margin-top:0}
+.parte{border-top:1px solid var(--line);padding:16px 0}
+.parte-h{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline;margin-bottom:10px}.parte-h .muted{font-size:14px;flex-basis:100%}
+.partes-intro p{margin:0 0 10px}
+.temario{display:grid;gap:12px}
+.tema summary{cursor:pointer;display:flex;gap:12px;align-items:baseline;font-size:18px;list-style:none}
+.tema summary::-webkit-details-marker{display:none}
+.tema-n{color:var(--accent);font-weight:700}
+.tec{border-left:3px solid var(--accent);padding:2px 0 2px 14px;margin:16px 0}.tec h4{margin:0 0 6px}
+.ej{background:var(--paper,rgba(0,0,0,.03));border-radius:12px;padding:12px 14px;margin-top:10px;display:grid;gap:8px}
+.ej .sol{margin:0;padding-left:20px}.tema-kv{display:grid;gap:2px}
+.tec-mini{margin-top:6px;border-top:1px dashed var(--line);padding-top:8px}.tec-mini summary{cursor:pointer}.tec-mini .tec{margin:10px 0}
+/* ============ Español en modo juego + LEVEL UP (29-11-2026) ============ */
+.px{font-family:"Press Start 2P",ui-monospace,monospace;letter-spacing:0;text-transform:none}
+.eyebrow.px{font-size:10px;line-height:1.6}
+.ui-btn{font:700 12px/1 "JetBrains Mono",monospace;padding:7px 9px;border-radius:8px;border:1.5px solid var(--line);background:var(--sheet);color:var(--ink);cursor:pointer}
+.ui-btn:hover{border-color:var(--accent);color:var(--accent)}
+.lvl-stat{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.lvl-stat .px{font-size:9px;color:var(--accent)}
+.lvl-bar{width:38px;height:6px;background:var(--line);display:inline-block;position:relative;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 15%,transparent)}
+.lvl-bar i{position:absolute;inset:0 auto 0 0;background:var(--accent);image-rendering:pixelated}
+@media (max-width:720px){.lvl-bar{display:none}}
+/* Camino en bloques: cada mundo es una baldosa con sombra escalonada */
+.camino.pixel .cam-n button{border-radius:4px;border:3px solid color-mix(in srgb,var(--c) 55%,var(--line));box-shadow:4px 4px 0 color-mix(in srgb,var(--c) 35%,transparent);transition:transform .12s,box-shadow .12s}
+.camino.pixel .cam-n button:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 color-mix(in srgb,var(--c) 45%,transparent)}
+.camino.pixel .cam-n button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 color-mix(in srgb,var(--c) 45%,transparent)}
+.camino.pixel .cam-dot{border-radius:3px;font-size:20px;background:color-mix(in srgb,var(--c) 14%,var(--sheet));box-shadow:inset -3px -3px 0 color-mix(in srgb,var(--c) 30%,transparent)}
+.camino.pixel .cam-n.ok .cam-dot{background:var(--c);color:#fff;font-size:16px}
+.camino.pixel .cam-n.ahora .cam-dot{animation:pxSalta 1.2s steps(2) infinite}
+.camino.pixel .cam-bar{border-radius:0;height:8px}.camino.pixel .cam-bar i{border-radius:0;background:repeating-linear-gradient(90deg,var(--c) 0 8px,color-mix(in srgb,var(--c) 70%,#fff) 8px 10px)}
+.camino.pixel .eyebrow{font-family:"Press Start 2P",monospace;font-size:9px;letter-spacing:0}
+@keyframes pxSalta{50%{transform:translateY(-4px)}}
+body[data-x="es"] .k-tit .ptv{font-family:"Press Start 2P",monospace;font-size:.62em;color:var(--es);text-shadow:3px 3px 0 color-mix(in srgb,var(--es) 30%,transparent)}
+/* LEVEL UP */
+.lvlup{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:color-mix(in srgb,#0b0b10 72%,transparent);backdrop-filter:blur(3px);animation:luFondo .25s ease-out;cursor:pointer}
+.lvlup-in{position:relative;text-align:center;background:var(--sheet);color:var(--ink);padding:34px 30px 26px;border:4px solid var(--accent);box-shadow:8px 8px 0 color-mix(in srgb,var(--accent) 45%,#000);min-width:min(340px,88vw);animation:luEntra .55s cubic-bezier(.2,1.6,.4,1)}
+.lvlup-t{font-size:clamp(22px,6vw,34px);margin:0 0 14px;color:var(--accent);text-shadow:3px 3px 0 color-mix(in srgb,var(--accent) 30%,transparent);animation:luParpadea .9s steps(2) 3}
+.lvlup-n{display:flex;align-items:baseline;justify-content:center;gap:12px;margin:0 0 8px;font-weight:700}
+.lvlup-n b{font-size:44px;color:var(--ink)}
+.lvlup-sig{font-size:14px;margin:6px 0 18px}
+.lvlup-blocks{position:absolute;inset:0;pointer-events:none;overflow:visible}
+.lvlup-blocks i{position:absolute;left:50%;top:40%;width:12px;height:12px;background:var(--accent);box-shadow:inset -3px -3px 0 rgba(0,0,0,.25);animation:luBloque .9s ease-out forwards;animation-delay:calc(var(--i)*25ms);
+  --a:calc(var(--i)*25.7deg);transform:translate(-50%,-50%)}
+@keyframes luBloque{to{transform:translate(-50%,-50%) rotate(var(--a)) translateY(-170px) rotate(90deg);opacity:0}}
+@keyframes luEntra{from{transform:scale(.3) translateY(40px);opacity:0}}
+@keyframes luFondo{from{opacity:0}}
+@keyframes luParpadea{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.lvlup,.lvlup-in,.lvlup-t,.lvlup-blocks i,.camino.pixel .cam-n.ahora .cam-dot{animation:none}.lvlup-blocks{display:none}}
+
 </style>
 
 <div id="app"></div>
@@ -995,7 +1045,7 @@ const EX = {
     blurb:"Gramática, phrasal verbs, preposiciones, expresiones, formación de palabras, lectura y escucha de verdadero o falso, como en el test de la Financiera.",
     secs:["grammar","vocab","reading","listening"],
     blueprint:[["Grammar",6],["Phrasal verbs and prepositions",3],["Idioms and collocations",2],["Word formation",2],["Reading comprehension",1],["Listening: true or false",1]],
-    full:[["Grammar",15],["Phrasal verbs and prepositions",8],["Idioms and collocations",7],["Reading comprehension",2],["Listening: true or false",2]],fullTxt:"48 preguntas · 80 min",
+    full:[["Grammar",15],["Phrasal verbs and prepositions",8],["Idioms and collocations",7],["Reading comprehension",2],["Listening: true or false",1],["Listening: who says it",1]],fullTxt:"48 preguntas · 80 min",
     easy:[["Grammar",4],["Phrasal verbs and prepositions",2],["Idioms and collocations",2],["Word formation",2],["Listening: true or false",1]],
     fmtHead:["Sección","Qué entra","Preguntas","Truco"],
     format:[["Listening","5 de verdadero o falso y 5 de relacionar cada frase con quien la dice","10","Apunta números y nombres"],["Reading","Un texto de tema general con preguntas de opción múltiple","10","Lee primero las preguntas"],["Vocabulary","Phrasal verbs, preposiciones y expresiones (idioms)","15","Aprende las partículas"],["Grammar","Artículos, pronombres, tiempos verbales y formas no personales, modales y condicionales","15","Busca la palabra clave"]],
@@ -1014,6 +1064,18 @@ const EX = {
       ["Lectura: primero las preguntas","Lee las preguntas antes que el texto y busca la frase que dice lo mismo con otras palabras. Si una opción dice algo que el texto no menciona, es falsa."],
       ["True / False","Las frases falsas cambian un detalle: un número (three months → one month), more/less, always/never. Apunta números y nombres mientras escuchas."]
     ]},
+  esa2:{name:"Espagnol A1-A2 · DELE",short:"Español A2",lang:"es-ES",scale:"A1-A2 · objectif 60 %",casa:true,simMin:"~35 min",simTxt:"≈ 40 questions, environ 35 min",
+    pct:"Comme au DELE : il faut environ 60 % dans chaque épreuve.",kw:"espanol espagnol spanish dele a1 a2 iheb frances",
+    blurb:"Vocabulaire, grammaire, lecture et écoute au format du DELE, avec l'explication de chaque réponse en français.",
+    secs:["vocab","grammar","reading","listening"],
+    blueprint:[["Léxico",3],["Gramática",4],["Comprensión de lectura – Tarea 1|Comprensión de lectura – Tarea 2|Comprensión de lectura – Tarea 3",1],["Comprensión auditiva – Tarea 1|Comprensión auditiva – Tarea 2",1]],
+    easy:[["Léxico",2],["Gramática",2],["Comprensión de lectura – Tarea 1|Comprensión de lectura – Tarea 2|Comprensión de lectura – Tarea 3",1],["Comprensión auditiva – Tarea 1|Comprensión auditiva – Tarea 2",1]],
+    full:[["Léxico",6],["Gramática",6],["Comprensión de lectura – Tarea 1|Comprensión de lectura – Tarea 2|Comprensión de lectura – Tarea 3",3],["Comprensión auditiva – Tarea 1|Comprensión auditiva – Tarea 2",3],["Expresión e interacción escritas – Tarea 1",1],["Expresión e interacción orales – Tarea 2",1]],fullTxt:"≈ 75 questions · 75 min",
+    fmtHead:["Épreuve","Ce qui tombe","Ici","Astuce"],
+    format:[["Léxico","Mots du quotidien : ville, nourriture, transports, travail","50 questions","Lis toute la phrase avant de choisir"],["Gramática","Ser/estar, présent, passé, futur, por/para, subjonctif de base","50 questions","Cherche le mot qui commande le temps (ayer, hoy, mañana)"],["Lectura","Mails, annonces, petits articles","7 textes","Lis d'abord les questions"],["Audición","Dialogues et annonces","7 écoutes","Note les chiffres et les heures"]],
+    scoreNote:"Format inspiré du DELE A1-A2 (Instituto Cervantes). Le vrai DELE A2 dure environ 3 h et se réussit avec 60 % ; ici tu t'entraînes par petites séries.",
+    learn:[["Ser ou estar ?",[["Origine, métier, caractère","ser"],["Lieu, état du moment","estar"],["L'heure","ser"],["Il y a","hay"]]],["Quel passé ?",[["hoy, esta mañana, ya","he comido (perfecto)"],["ayer, el año pasado","comí (indefinido)"],["description, habitude","comía (imperfecto)"]]]],
+    tricks:[["Por ou para ?","para = but, destination, date limite (para ti, para mañana) ; por = cause, passage, moyen (por la calle, por teléfono, gracias por)."],["Gustar à l'envers","me gusta el té / me gustan los trenes : le verbe s'accorde avec la chose aimée."],["Faux amis","embarazada = enceinte, constipado = enrhumé, salir = sortir. En cas de doute, ce n'est pas le mot français."]]},
   rusa1:{name:"Ruso A1 · olimpiada",short:"Ruso A1",lang:"ru-RU",scale:"A1 · aprobado 66 %",casa:true,per:{mcq:60},simMin:"~18 min",simTxt:"18 preguntas, unos 18 min",
     pct:"Como en el ТРКИ: se aprueba con el 66 %.",kw:"ruso russian a1 trki rusia olimpiada spbu",
     ru27:"SPbU · ruso como lengua extranjera (A1)",
@@ -1040,6 +1102,133 @@ const EX = {
       ["Lectura A1","Lee primero las preguntas y busca en el texto nombres, números y días de la semana: en el A1 casi todo está escrito tal cual."]
     ]}
 };
+/* ============ Rusia 2027: exámenes por partes con el formato real ============ */
+// Cada parte es un trozo del examen real (mismo tipo de pregunta y mismos temas) con MODELOS versiones.
+// mezcla: [tareas separadas por |, nº de sets, niveles permitidos, mínimo de preguntas por set].
+// Los modelos recorren el banco por ventanas: los temas se repiten y las preguntas cambian.
+const PARTES=[
+  {id:"hse",titulo:"HSE · Matemáticas (test 1)",cuando:"Desde el 25-01-2027 · online con cámara",real:"El examen real: 10 problemas en 180 min. Del 1 al 6 solo la respuesta (7 puntos cada uno), el 7 y el 8 respuesta con el esquema (13) y el 9 y el 10 solución completa (16).",
+   partes:[
+    {id:"hse-a",x:"mat",titulo:"Problemas 1-3 · solo la respuesta",que:"Ecuaciones, logaritmos y sucesiones o funciones",min:25,real:true,mezcla:[["Algebra: equations and inequalities",1,[1,2]],["Exponents and logarithms",1,[1,2]],["Sequences|Functions and graphs",1,[1,2]]]},
+    {id:"hse-b",x:"mat",titulo:"Problemas 4-6 · solo la respuesta",que:"Trigonometría, geometría y probabilidad o problemas de texto",min:25,real:true,mezcla:[["Trigonometry",1,[1,2]],["Plane geometry",1,[1,2]],["Combinatorics and probability|Word problems",1,[1,2]]]},
+    {id:"hse-c",x:"mat",titulo:"Problemas 7-8 · respuesta con el esquema",que:"Dos problemas difíciles: escribe en papel los pasos clave",min:30,real:true,mezcla:[["Algebra: equations and inequalities|Exponents and logarithms|Functions and graphs",1,[3]],["Plane geometry|Trigonometry|Combinatorics and probability",1,[3]]]},
+    {id:"hse-d",x:"mat",titulo:"Problemas 9-10 · solución completa",que:"Los dos más difíciles: solución entera y justificada, como si la corrigiera un profesor",min:35,real:true,mezcla:[["Word problems|Sequences|Combinatorics and probability",1,[3]],["Plane geometry|Exponents and logarithms|Trigonometry",1,[3]]]}]},
+  {id:"fin",titulo:"Financiera · Economics",cuando:"Hasta el 1-03-2027 · online con cámara",real:"Dos pruebas: matemáticas (8 problemas con la solución escrita, 90 min, 100 puntos) e inglés B2 (90 min, 100 puntos; cada fallo resta 2).",
+   partes:[
+    {id:"fin-m1",x:"mat",bloque:"Matemáticas",titulo:"Problemas 1-3 · 9 puntos cada uno",que:"Porcentajes o problemas, ecuaciones y combinatoria",min:25,real:true,mezcla:[["Word problems",1,[1,2]],["Algebra: equations and inequalities",1,[1,2]],["Combinatorics and probability",1,[1,2]]]},
+    {id:"fin-m2",x:"mat",bloque:"Matemáticas",titulo:"Problemas 4-6 · 13 puntos cada uno",que:"Sucesiones, trigonometría y funciones o logaritmos",min:35,real:true,mezcla:[["Sequences",1,[2,3]],["Trigonometry",1,[2,3]],["Functions and graphs|Exponents and logarithms",1,[2,3]]]},
+    {id:"fin-m3",x:"mat",bloque:"Matemáticas",titulo:"Problemas 7-8 · 17 puntos cada uno",que:"Geometría y probabilidad o problemas, los más largos",min:30,real:true,mezcla:[["Plane geometry",1,[2,3]],["Combinatorics and probability|Word problems",1,[2,3]]]},
+    {id:"fin-l",x:"ingb2",bloque:"Inglés B2",titulo:"Listening · 10 preguntas",que:"5 de verdadero o falso y 5 de quién lo dice",min:15,mezcla:[["Listening: true or false",1],["Listening: who says it",1]]},
+    {id:"fin-r",x:"ingb2",bloque:"Inglés B2",titulo:"Reading · 10 preguntas",que:"Un texto de tema general con preguntas de 4 opciones",min:25,mezcla:[["Reading comprehension",1,null,8]]},
+    {id:"fin-v",x:"ingb2",bloque:"Inglés B2",titulo:"Vocabulary · 15 preguntas",que:"Phrasal verbs, preposiciones, expresiones y formación de palabras",min:15,mezcla:[["Phrasal verbs and prepositions",7],["Idioms and collocations",5],["Word formation",3]]},
+    {id:"fin-g",x:"ingb2",bloque:"Inglés B2",titulo:"Grammar · 15 preguntas",que:"Tiempos verbales, condicionales, modales, pasiva, inversión y artículos",min:15,mezcla:[["Grammar",15]]}]},
+  {id:"spbu",titulo:"SPbU · Management (in English)",cuando:"Del 27-01 al 15-03-2027 · online con cámara",real:"Prueba de ruso como lengua extranjera (A1, se aprueba con el 66 %) y prueba de inglés (B1). El formato exacto lo verás en la demo de tu cuenta de SPbU.",
+   partes:[
+    {id:"spbu-r1",x:"rusa1",bloque:"Ruso A1",titulo:"Лексика · vocabulario",que:"Palabras del día a día: tienda, ciudad, estudios, comida y tiempo",min:10,mezcla:[["Лексика (vocabulario)",10]]},
+    {id:"spbu-r2",x:"rusa1",bloque:"Ruso A1",titulo:"Грамматика · los casos",que:"Los seis casos con sus preguntas y preposiciones",min:14,mezcla:[["Грамматика: падежи (casos)",12]]},
+    {id:"spbu-r3",x:"rusa1",bloque:"Ruso A1",titulo:"Глаголы и числа · verbos y números",que:"Presente, pasado, ir a pie o en transporte; horas, edad y precios",min:12,mezcla:[["Грамматика: глаголы (verbos)",6],["Числа и время (números y horas)",4]]},
+    {id:"spbu-r4",x:"rusa1",bloque:"Ruso A1",titulo:"Чтение · lectura",que:"Dos textos cortos con sus preguntas",min:15,mezcla:[["Чтение (lectura)",2]]},
+    {id:"spbu-e1",x:"ingb2",bloque:"Inglés B1",titulo:"Gramática y vocabulario B1",que:"Preguntas fáciles y medias del banco de B2: si aquí aciertas el 70 %, vas sobrado",min:20,mezcla:[["Grammar",10,[1,2]],["Phrasal verbs and prepositions",5,[1,2]],["Idioms and collocations",3,[1,2]],["Word formation",2,[1,2]]]},
+    {id:"spbu-e2",x:"ingb2",bloque:"Inglés B1",titulo:"Lectura y escucha B1",que:"Un texto y un audio de nivel medio",min:25,mezcla:[["Reading comprehension",1,[1,2]],["Listening: true or false|Listening: who says it",1,[1,2]]]}]}
+];
+const MODELOS=10;
+const PARTE_BY_ID=Object.fromEntries(PARTES.flatMap(g=>g.partes.map(p=>[p.id,{...p,grupo:g}])));
+const PARTES_X=new Set(["mat","ingb2","rusa1"]);
+const tabDe=x=>PARTES_X.has(x)?"partes":"sims";
+// Cuántos modelos da el banco sin repetir casi todo (mínimo 3: repetir temas también sirve)
+function modelosDe(p){const b=BANK[p.x];if(!b)return MODELOS;let cap=Infinity;
+  for(const [spec,count,lvls,minQs] of p.mezcla){const ts=spec.split("|").filter(t=>b.byTask[t]?.length);if(!ts.length)continue;
+    const okL=s=>!lvls||lvls.includes(s.lvl);
+    const n=ts.reduce((a,t)=>{const pool=b.byTask[t],f=pool.filter(s=>okL(s)&&(!minQs||s.qs.length>=minQs));return a+(f.length>=count?f.length:pool.filter(okL).length)},0);
+    cap=Math.min(cap,Math.floor(n/count))}
+  return Math.max(3,Math.min(MODELOS,cap===Infinity?MODELOS:cap))}
+function buildParte(p,k){
+  const b=BANK[p.x],r=rng(hashStr(p.id+":"+k)),items=[];
+  for(const [spec,count,lvls,minQs] of p.mezcla){
+    const task=pickTask(b,spec,r);if(!task)continue;
+    let pool=b.byTask[task];
+    const okL=s=>!lvls||lvls.includes(s.lvl);
+    const f=pool.filter(s=>okL(s)&&(!minQs||s.qs.length>=minQs));
+    if(f.length>=count)pool=f;else{const f2=pool.filter(okL);if(f2.length>=count)pool=f2}
+    const order=shuffle(pool,rng(hashStr(p.id+task)));
+    for(let i=0;i<count;i++)items.push(...expand(order[(k*count+i)%order.length]));
+  }
+  return items;
+}
+// Formato real de matemáticas: sin opciones. Se escribe el resultado y se compara con la solución paso a paso.
+function aReal(it){const q=it.q;if(q.t!=="mcq")return it;return {...it,q:{t:"real",q:q.q,a:q.o[q.a],e:q.e}}}
+function normMat(s){
+  let t=String(s??"").toLowerCase().replace(/[−–—]/g,"-").replace(/sqrt/g,"√").replace(/pi/g,"π").replace(/√\((\d+)\)/g,"√$1").replace(/\s+(or|and|y|o)\s+/g,",").replace(/\s+/g,"").replace(/;/g,",");
+  t=t.replace(/(^|,)[^,=\d.\-][^,=]*=/g,"$1").replace(/[·×]/g,"*").replace(/\.$/,"").replace(/^\{|\}$/g,"");
+  return t.split(",").filter(Boolean).sort().join(",");
+}
+function numMat(e){if(/^-?\d+(\.\d+)?$/.test(e))return parseFloat(e);const m=e.match(/^(-?\d+)\/(\d+)$/);return m&&+m[2]?+m[1]/+m[2]:null}
+function autoOk(txt,sol){
+  const a=normMat(txt),b=normMat(sol);if(!a)return false;if(a===b)return true;
+  const A=a.split(","),B=b.split(",");if(A.length!==B.length)return false;
+  const nA=A.map(numMat).sort((x,y)=>x-y),nB=B.map(numMat).sort((x,y)=>x-y);
+  return nA.every(v=>v!=null)&&nB.every(v=>v!=null)&&nA.every((v,i)=>Math.abs(v-nB[i])<1e-9);
+}
+async function startParte(id,k,mode){
+  const p=PARTE_BY_ID[id];if(!p)return;
+  try{await loadBank(p.x)}catch(e){toast(e.message);return}
+  loadTemario();
+  let items=buildParte(p,k);if(p.real&&S.realMat!==false)items=items.map(aReal);
+  startRun(p.x,"p:"+id+":"+k,mode||route.mode||"study",items,`${p.grupo.titulo} · ${p.titulo} · modelo ${k+1}`,{min:p.min,part:id});
+}
+function partesVista(x){
+  const done=S.exams[x]||{},mode=route.mode||"study",real=S.realMat!==false;
+  if(!BANK[x])loadBank(x).then(()=>{if(route.v==="exam"&&route.tab==="partes"&&route.x===x)render()}).catch(()=>{});
+  const grupos=PARTES.map(g=>({g,ps:g.partes.filter(p=>p.x===x)})).filter(o=>o.ps.length);
+  const fila=p=>{const nm=modelosDe(p);const tiles=Array.from({length:nm},(_,k)=>{const r=done["p:"+p.id+":"+k];
+      return `<button class="tile ${r?"done":""}" data-part="${p.id}" data-k="${k}" aria-label="${h(p.titulo)}, modelo ${k+1}"><span class="b">${r?Math.round(r.best*100):""}</span><span class="n">${k+1}</span><small>${r?h(r.s):p.min+" min"}</small></button>`}).join("");
+    const hechos=Array.from({length:nm},(_,k)=>done["p:"+p.id+":"+k]).filter(Boolean),media=hechos.length?Math.round(hechos.reduce((a,r)=>a+r.best,0)/hechos.length*100):null;
+    return `<div class="parte"><div class="parte-h">${p.bloque?`<span class="pill">${h(p.bloque)}</span>`:""}<b>${h(p.titulo)}</b><span class="muted">${h(p.que)} · ${p.min} min${p.real&&real?" · sin opciones":""}${media!=null?` · tu media: ${media} %`:""}</span></div><div class="board">${tiles}</div></div>`};
+  return `<div class="mode-pick"><span class="eyebrow">Modo</span><div class="seg" role="group"><button data-mode="study" aria-pressed="${mode==="study"}">Práctica · te corrige cada pregunta al momento</button><button data-mode="exam" aria-pressed="${mode==="exam"}">Examen · con reloj, corrección al final</button></div></div>
+    ${x==="mat"?`<div class="mode-pick"><span class="eyebrow">Formato</span><div class="seg" role="group"><button data-real-fmt="1" aria-pressed="${real}">Como el real · sin opciones</button><button data-real-fmt="0" aria-pressed="${!real}">Test · con 4 opciones</button></div></div>`:""}
+    <div class="card partes-intro"><p><b>Cómo funciona.</b> Cada parte es un trozo del examen real, con el mismo tipo de preguntas y los mismos temas. Cada una tiene varios modelos (hasta ${MODELOS}): los temas se repiten y las preguntas cambian.</p>
+    <p><b>Si fallas</b>, te dice qué pusiste, cuál era lo correcto, cómo se resuelve paso a paso y la técnica del temario para no volver a fallar. Los fallos van solos a tus tarjetas. Empieza en Práctica; cuando aciertes el 70 %, pasa a Examen con reloj.</p>
+    ${x==="mat"?`<p><b>Sin opciones, como el examen.</b> Resuelve en papel, escribe el resultado y pulsa Comprobar: si coincide, se corrige solo; si no, ves la solución paso a paso y marcas tú si la tenías bien.</p>`:""}
+    <p class="muted" style="margin-bottom:0">Antes de una parte, repasa su tema en la pestaña <b>Temario</b>: técnicas, ejemplos resueltos y errores típicos.</p></div>
+    ${grupos.map(({g,ps})=>`<section class="parte-g"><div class="eyebrow">${h(g.cuando)}</div><h2>${h(g.titulo)}</h2><p class="muted">${h(g.real)}</p>${ps.map(fila).join("")}</section>`).join("")}`;
+}
+/* El tema del temario que explica una pregunta: por sección y, si hay varios (gramática), por palabras de la explicación */
+function temaDe(x,it){
+  const ts=((TEMARIO&&TEMARIO[x])||[]).filter(t=>t.sec===it.set.sec);
+  if(ts.length<=1)return ts[0]||null;
+  const txt=((it.q.e||"")+" "+(it.q.q||"")+" "+it.set.task).toLowerCase();
+  let best=null,bs=0;
+  for(const t of ts){const ws=(t.titulo+" "+String(t.id||"").replace(/-/g," ")).toLowerCase().split(/[^a-záéíóúñüа-яё]+/).filter(w=>w.length>4);
+    const sc=ws.filter(w=>txt.includes(w.slice(0,6))).length;if(sc>bs){bs=sc;best=t}}
+  return best;
+}
+function tecnicaHTML(x,it,boton){
+  const t=temaDe(x,it);if(!t)return "";
+  return `<details class="tec-mini"><summary>Repasa la técnica: <b>${h(t.titulo)}</b></summary>${(t.tecnicas||[]).map(tc=>`<div class="tec"><h4>${h(tc.nombre)}</h4>${(tc.pasos||[]).length?`<ol>${tc.pasos.map(p=>`<li>${h(p)}</li>`).join("")}</ol>`:""}</div>`).join("")}${(t.errores||[]).length?`<p class="muted"><b>Error típico:</b> ${h(t.errores[0])}</p>`:""}${boton?`<button class="btn ghost" data-tema="${h(t.id)}" data-tx="${x}">Abrir el tema entero, con ejemplos</button>`:""}</details>`;
+}
+/* ============ Temario: las técnicas de cada tipo de pregunta, con ejemplos resueltos ============ */
+let TEMARIO=null,temarioCargando=false;
+async function loadTemario(){
+  if(TEMARIO||temarioCargando)return;temarioCargando=true;
+  try{const r=await fetch("temario.json");if(!r.ok)throw new Error();TEMARIO=await r.json()}catch(e){TEMARIO={};toast("No se pudo cargar el temario")}
+  temarioCargando=false;if(route.v==="exam"&&route.tab==="temario")render();
+}
+function temarioVista(x){
+  if(!TEMARIO){loadTemario();return `<p class="muted">Cargando el temario…</p>`}
+  const ts=TEMARIO[x]||[],lg=x==="rusa1"?"ru":"en";
+  if(!ts.length)return `<p class="muted">El temario de este examen está en preparación.</p>`;
+  const kv=(t,arr)=>arr&&arr.length?`<h4>${t}</h4><div class="tema-kv">${arr.map(([k,v])=>`<div class="kv"><span>${h(k)}</span><b>${h(v)}</b></div>`).join("")}</div>`:"";
+  return `<p class="muted">Lee la técnica, mira el ejemplo resuelto y luego practica ese tema. ${ts.length} temas.</p>
+    <div class="temario">${ts.map((t,i)=>`<details class="card tema" id="tema-${h(t.id)}" ${(route.tema?route.tema===t.id:i===0)?"open":""}><summary><span class="tema-n mono">${String(i+1).padStart(2,"0")}</span><b>${h(t.titulo)}</b></summary>
+      ${t.idea?`<p>${h(t.idea)}</p>`:""}
+      ${(t.tecnicas||[]).map(tc=>`<div class="tec"><h4>${h(tc.nombre)}</h4>${tc.cuando?`<p class="muted"><b>Cuándo:</b> ${h(tc.cuando)}</p>`:""}
+        ${(tc.pasos||[]).length?`<ol>${tc.pasos.map(p=>`<li>${h(p)}</li>`).join("")}</ol>`:""}
+        ${tc.ejemplo?`<div class="ej"><div class="eyebrow">Ejemplo resuelto</div><div class="passage" lang="${lg}">${h(tc.ejemplo.enunciado)}</div>${(tc.ejemplo.solucion||[]).length?`<ol class="sol">${tc.ejemplo.solucion.map(s=>`<li>${h(s)}</li>`).join("")}</ol>`:""}${tc.ejemplo.respuesta?`<span class="pill ok">Respuesta: ${h(tc.ejemplo.respuesta)}</span>`:""}</div>`:""}</div>`).join("")}
+      ${kv("Fórmulas y tablas",t.formulas)}${kv("Palabras del examen",t.vocab)}
+      ${(t.errores||[]).length?`<h4>Errores típicos</h4><ul>${t.errores.map(e=>`<li>${h(e)}</li>`).join("")}</ul>`:""}
+      ${t.sec&&EX[x].secs.includes(t.sec)?`<button class="btn acc" data-drill="${t.sec}">Practicar este tema · 12 preguntas</button>`:""}
+    </details>`).join("")}</div>`;
+}
 const SEC_LABEL={algebra:"Álgebra",funcs:"Funciones",logs:"Exponentes y logaritmos",seqs:"Sucesiones",trig:"Trigonometría",geom:"Geometría",prob:"Combinatoria y probabilidad",words:"Problemas de texto",numbers:"Números y horas",azcloud:"Conceptos de nube",azarch:"Arquitectura y servicios",azgov:"Gestión y gobierno",theory:"Teoría y valores",team:"Equipo Scrum",events:"Eventos",artifacts:"Artefactos",secure:"Seguridad",resilient:"Resiliencia",performance:"Rendimiento",cost:"Costes",reading:"Lectura",listening:"Escucha",vocab:"Vocabulario",grammar:"Gramática",writing:"Escritura",speaking:"Expresión oral"};
 const N5_LISTEN=new Set(["listening"]);
 const PLAN=[
@@ -1071,7 +1260,7 @@ function toast(msg){const t=document.createElement("div");t.className="toast";t.
 const norm=s=>String(s).toLowerCase().replace(/[.,!?;:"'’`]/g,"").replace(/\s+/g," ").trim();
 
 /* ============ Estado y guardado ============ */
-const BLANK={v:1,xp:0,streak:0,last:null,daily:{d:null,n:0},goal:20,exams:{},hist:[],sec:{},srs:{},cards:0,rayo:{},badges:[],remind:{time:"20:00"},target:{aws:"720",toefl:"4.5",ielts:"6.5",n5:"aprobar",det:"120",az900:"700",psm:"85",mat:"60",ingb2:"70",rusa1:"66"},match:{},kana:{}};
+const BLANK={v:1,xp:0,streak:0,last:null,daily:{d:null,n:0},goal:20,exams:{},hist:[],sec:{},srs:{},cards:0,rayo:{},badges:[],remind:{time:"20:00"},target:{esa2:"60",aws:"720",toefl:"4.5",ielts:"6.5",n5:"aprobar",det:"120",az900:"700",psm:"85",mat:"60",ingb2:"70",rusa1:"66"},match:{},kana:{}};
 /* Rellena lo que falte (exámenes nuevos, estados guardados con versiones anteriores) */
 function normalize(){if(!S.vozMig){if(!S.voz||S.voz==="mao")S.voz="nanami";S.vozMig=1}S.kana??={};for(const x of Object.keys(EX)){S.exams[x]??={};S.sec[x]??={};S.rayo[x]??=0;S.match??={};S.match[x]??=0;S.target[x]??=BLANK.target[x]}}
 let S=structuredClone(BLANK);
@@ -1079,6 +1268,7 @@ let store={kind:"local",db:null,path:null};
 function loadLocal(){try{const r=localStorage.getItem("dojo");if(r)S=Object.assign(structuredClone(BLANK),JSON.parse(r))}catch(e){}normalize()}
 let saveTimer=null;
 function save(){
+  {const n=plvl(S.xp||0);if(S.plvl==null)S.plvl=n;else if(n>S.plvl){S.plvl=n;setTimeout(()=>levelUp(n),350)}}
   try{localStorage.setItem("dojo",JSON.stringify(S))}catch(e){}
   if(store.kind==="api")subir();
   if(store.db){clearTimeout(saveTimer);saveTimer=setTimeout(async()=>{
@@ -1261,7 +1451,7 @@ function bindCerts(){chIndicador(true);
     const rx=gsap.quickTo(c,"rotationX",{duration:.5,ease:"power3"}),ry=gsap.quickTo(c,"rotationY",{duration:.5,ease:"power3"});
     c.onpointermove=e=>{const r=c.getBoundingClientRect();ry(((e.clientX-r.left)/r.width-.5)*10);rx(-((e.clientY-r.top)/r.height-.5)*10)};
     c.onpointerleave=()=>{rx(0);ry(0)}});
-  document.querySelectorAll("[data-cir]").forEach(b=>b.onclick=()=>{const r=JSON.parse(b.dataset.cir);if(r.v==="exam"){go({...r,tab:"sims"});loadBank(r.x).catch(e=>toast(e.message))}else go(r)})}
+  document.querySelectorAll("[data-cir]").forEach(b=>b.onclick=()=>{const r=JSON.parse(b.dataset.cir);if(r.v==="exam"){go({...r,tab:r.tab&&r.tab!=="sims"?r.tab:tabDe(r.x)});loadBank(r.x).catch(e=>toast(e.message))}else go(r)})}
 function certsHome(){return `<button class="certs-home reveal" data-go="teclas"><span class="eyebrow">Nuevo · juego</span><b>⌨ Mecanografía en 5 idiomas</b><span class="muted">Escribe sin mirar en español, inglés, portugués, ruso y japonés · lluvia de palabras y carrera</span><span aria-hidden="true">→</span></button>`+`<button class="certs-home reveal" data-go="certs"><span class="eyebrow">Nuevo</span><b>Certificados que abren puertas</b><span class="muted">Trabajo rápido, universidad y los gratis · IELTS, CIPLE, ТРКИ, AWS…</span><span aria-hidden="true">→</span></button>`}
 
 /* ============ Plan de 12 semanas: objetivo semanal, misiones de cada día, jefe y medallas ============ */
@@ -1280,7 +1470,7 @@ const RUTA=[
   {t:"La universidad",ru:"ruuni",pt:"pt",obj:[{s:"ruuni",n:17},{ex:"ielts",n:5}],jefe:"ruuni"},
   {t:"Examen final",ru:"ruvocab",pt:"pt",obj:[{s:"cirilico",n:33},{s:"ruvocab",n:64},{s:"pt",n:85}],jefe:"ruvocab"},
 ];
-const AREA_DE_EX={ielts:"en",toefl:"en",det:"en",n5:"ja",aws:"aws",az900:"aws",psm:"aws",mat:"mat",ingb2:"en",rusa1:"ru"};
+const AREA_DE_EX={ielts:"en",toefl:"en",det:"en",n5:"ja",aws:"aws",az900:"aws",psm:"aws",mat:"mat",ingb2:"en",rusa1:"ru",esa2:"es"};
 const addD=(d,n)=>{const x=new Date(d+"T12:00:00");x.setDate(x.getDate()+n);return x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0")};
 const fechaCorta=(d,o={weekday:"short",day:"numeric",month:"short"})=>new Date(d+"T12:00:00").toLocaleDateString("es-ES",o);
 // Actividad del día por área: ru, pt, en, ja, aws, libre (la registran los tests, simulacros, Rayo y Manos libres)
@@ -1358,7 +1548,7 @@ TK_LAY.ja=TK_LAY.en;
 const TK_DEDO=[[0,0,1,2,3,3,4,4,5,6,7,7,7],[0,1,2,3,3,4,4,5,6,7,7,7],[0,1,2,3,3,4,4,5,6,7,7,7],[0,0,1,2,3,3,4,4,5,6,7]];
 const TK_DEDOS=["meñique izq.","anular izq.","corazón izq.","índice izq.","índice der.","corazón der.","anular der.","meñique der."];
 const TK_IDIOMAS={es:["Español","🇪🇸"],en:["Inglés","🇬🇧"],pt:["Portugués","🇵🇹"],ru:["Ruso","🇷🇺"],ja:["Japonés (romaji)","🇯🇵"]};
-const TK_AREA={es:"",en:"en",pt:"pt",ru:"ru",ja:"ja"};
+const TK_AREA={es:"es",en:"en",pt:"pt",ru:"ru",ja:"ja"};
 const TK_PAL={
   es:"de la que el en y a los se del las un por con no una su para es al lo como más pero sus le ya este sí porque esta entre cuando muy sin sobre también me hasta hay donde quien desde todo nos durante todos uno les contra otros ese eso ante ellos esto antes algunos qué unos yo otro otras otra tanto esa estos mucho nada muchos cual poco ella estar algo nosotros año niño mañana español casa agua tiempo día vida mundo",
   en:"the be to of and a in that have it for not on with he as you do at this but his by from they we say her she or an will my one all would there their what so up out if about who get which go me when make can like time no just him know take people into year your good some could them see other than then now look only come over think also back after use two how our work first well way even new want because any these give day most",
@@ -1386,7 +1576,7 @@ function tkLeccion(lang,lec){const r=shuffle;
   if(lec==="arriba")return tkGrupos([...tkLetras(lang,1),...cen.slice(0,9)],12);
   if(lec==="abajo")return tkGrupos([...tkLetras(lang,3),...cen.slice(0,9)],12);
   if(lec==="palabras"){const p=TK_PAL[lang].split(" ");return r(p,Math.random).slice(0,18).map(t=>({t}))}
-  const K=KANA||{},fr=lang==="es"?Object.values(K).flat().map(i=>i.fe):lang==="pt"?[...(K.pt||[]),...(K.ptverbos||[])].map(i=>i.f):lang==="ru"?[...(K.ruvocab||[]),...(K.rugram||[])].map(i=>i.f):TK_FRASES_EN;
+  const K=KANA||{},fr=lang==="es"?esFrases(K):lang==="pt"?[...(K.pt||[]),...(K.ptverbos||[])].map(i=>i.f):lang==="ru"?[...(K.ruvocab||[]),...(K.rugram||[])].map(i=>i.f):TK_FRASES_EN;
   return r(fr.filter(f=>f&&f.length<70&&!/[«»…—]/.test(f)).map(f=>(S.tkFlex??true)?f.replace(/[¿¡]/g,""):f),Math.random).slice(0,3).join(" ").split(" ").map(t=>({t}))}
 function tkEmpezar(lang,lec,modo="leccion"){
   const toks=modo==="carrera"?shuffle(lang==="ja"?(KANA?.vocab||[]).filter(i=>/^[a-z ]+$/.test(i.r||"")).map(i=>({t:i.r,k:i.c})):TK_PAL[lang].split(" ").map(t=>({t})),Math.random).slice(0,60):tkLeccion(lang,lec);
@@ -1413,7 +1603,7 @@ const tkCodeRu=(()=>{const m={};TK_LAY.ru.forEach((fila,i)=>[...fila].forEach((c
 /* --- Dictado: oyes la frase grabada y la escribes (sin signos ni mayúsculas) --- */
 const TK_DICT={es:"Español",pt:"Portugués",ru:"Ruso"};
 function tkFrasesDe(lang){const K=KANA||{};
-  const L=lang==="es"?Object.values(K).flat().map(i=>i.fe):lang==="pt"?[...(K.pt||[]),...(K.ptverbos||[])].map(i=>i.f):[...(K.ruvocab||[]),...(K.rugram||[])].map(i=>i.f);
+  const L=lang==="es"?esFrases(K):lang==="pt"?[...(K.pt||[]),...(K.ptverbos||[])].map(i=>i.f):[...(K.ruvocab||[]),...(K.rugram||[])].map(i=>i.f);
   return [...new Set(L.filter(f=>f&&f.length<60))]}
 const tkLimpia=f=>f.toLowerCase().replace(/[^\p{L}\p{N}' ]+/gu," ").replace(/\s+/g," ").trim();
 function tkDictado(lang){const fr=shuffle(tkFrasesDe(lang),Math.random).slice(0,5);if(!fr.length)return toast("No hay frases");
@@ -1609,10 +1799,10 @@ function viewLeccion(){
         return `<button class="lc-opt ${cls}" data-lcop="${k}" ${a!=null?"disabled":""} ${inv||(Q.t==="oido"&&LEC_ALFA.has(set))?`lang="${lang}"`:""}><kbd>${kbL(k)}</kbd><span>${h(txt)}</span></button>`}).join("")}</div>
       ${a!=null?`<div class="lc-pie lc-fb ${Q.opts[a]===it?"ok":"mal"}"><div class="lc-pie-in"><span><b>${Q.opts[a]===it?["¡Bien!","¡Eso es!","¡Perfecto!","¡Muy bien!"][lc.q%4]:"Casi. La buena es:"}</b>${Q.opts[a]===it?"":` <span lang="${lang}">${h(it.c)}</span> = ${h(lecResp(set,it))}`}</span><button class="btn acc" data-lcnext>Seguir <kbd>Espacio</kbd></button></div></div>`:`<div class="lc-pie"><div class="lc-pie-in"><span class="lc-kb"><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><kbd>F</kbd> elegir · <kbd>E</kbd> oír</span></div></div>`}</div>`}
   const pc=Math.round(lc.ok/Math.max(1,lc.ok+lc.mal)*100),hech=lecHechas(set),tot=lecTotal(set),fin=hech>=tot;
-  const id=({ru:"ru",pt:"pt",kana:"ja"})[KEXT(set)||"kana"],est=camEstado(id),niv=est.ns.find(n=>n.ir.k===set);
+  const id=({ru:"ru",pt:"pt",es:"es",kana:"ja"})[KEXT(set)||"kana"],est=camEstado(id),niv=est.ns.find(n=>n.ir.k===set);
   return top+`<div class="lc-card lc-fin"><div class="lc-medalla">${fin?"🏆":"⭐"}</div><h1>${fin?"¡Nivel superado!":"¡Lección "+(lc.n+1)+" completada!"}</h1>
     <div class="lc-stats"><div><b>+${lc.xp}</b><span>XP</span></div><div><b>${pc} %</b><span>aciertos</span></div><div><b>🔥 ${lc.max}</b><span>mejor racha</span></div></div>
-    <p class="muted">${niv?`Nivel ${niv.i+1} · ${h(niv.t)}`:""}</p><div class="lc-nivel"><i data-w="${Math.round(hech/tot*100)}" style="width:${Math.round(Math.max(0,hech-1)/tot*100)}%"></i></div><p class="mono muted">${hech} de ${tot} lecciones</p>
+    <p class="muted">${niv?`${est.C.pixel?"Mundo":"Nivel"} ${niv.i+1} · ${h(niv.t)}`:""}</p><div class="lc-nivel"><i data-w="${Math.round(hech/tot*100)}" style="width:${Math.round(Math.max(0,hech-1)/tot*100)}%"></i></div><p class="mono muted">${hech} de ${tot} lecciones</p>
     <div class="lc-pie"><div class="lc-pie-in"><button class="btn ghost" data-lcruta>Volver al camino</button>${fin?`<button class="btn acc" data-lcruta>Ver el siguiente nivel →</button>`:`<button class="btn acc" data-lcotra="${lc.n+1}">Lección ${lc.n+2} <kbd>Espacio</kbd></button>`}</div></div></div>`}
 function lcSigue(){if(!lc)return;
   if(lc.fase==="aprende"){if(lc.i+1<lc.items.length){lc.i++;render();lcSuena(lc.items[lc.i])}else{lc.fase="practica";lcOpciones();render();const Q=lc.cola[0];if(Q.t==="oido")lcSuena(Q.it)}return}
@@ -1676,6 +1866,89 @@ const JA_INFO={jaempieza:["Primeros pasos","はじめまして","Saludar, dar la
 const kNum=set=>KANA?.[set]?KANA[set].filter(i=>kKnown(set,i.c)).length:0;
 const leidas=lang=>Object.keys(S.leido||{}).filter(k=>k.startsWith(lang+"-")).length;
 const hechos=(x,pre)=>Object.keys(S.exams[x]||{}).filter(k=>!pre||k[0]===pre).length;
+/* ============ Español para francófonos (curso de Iheb): datos en kana.json, generados por datos/es_gen.py ============ */
+const ES_SETS=["es1","es2","es3","es4","es5","es6","es7","es8","es9","es10","es11","es12"];
+const ES_INFO={es1:["Premiers pas","¡Hola!","Saluer, se présenter, dire merci et pardon."],es2:["Les sons de l'espagnol","ñ · j · rr","Les sons qui piègent les francophones : j, rr, ñ, ll, h muette."],
+  es3:["Être et avoir","ser · estar","Ser, estar, tener et hay au présent."],es4:["Nombres, heures et prix","¿Cuánto?","Compter, dire l'heure, les jours, payer."],
+  es5:["Manger et commander","¡Buen provecho!","Au restaurant : halal, allergies, l'addition."],es6:["Se déplacer en ville","¿Dónde está…?","Directions, gare, métro, demander son chemin."],
+  es7:["Le présent au quotidien","Me levanto","Verbes irréguliers, pronominaux et la routine."],es8:["Guide en espagnol","¡Seguidme!","Guider des touristes hispanophones à Tokyo."],
+  es9:["Faux amis","¡Ojo!","Les mots qui trahissent les francophones."],es10:["Raconter le passé","Ayer fui…","Perfecto, indefinido et imparfait."],
+  es11:["Projets et futur","Voy a viajar","Futur proche, futur, conditionnel."],es12:["Parler comme un natif","¡Vale, guay!","Expressions, connecteurs, premiers subjonctifs (B1)."]};
+// Un icono por mundo del camino (16 paradas: 12 mundos, 2 lecturas, 2 jefes)
+const ES_ICO=["👋","🔤","🧱","🪙","🍽","🚉","📖","⏰","🚩","⚠","👾","📜","🚀","💬","📚","🐉"];
+function esFrases(K){const del=ES_SETS.flatMap(s=>(K[s]||[]).map(i=>i.f));
+  const otras=Object.entries(K).filter(([k,v])=>Array.isArray(v)&&!ES_SETS.includes(k)).flatMap(([,v])=>v.map(i=>i.fe));
+  return [...del,...otras].filter(t=>typeof t==="string"&&t.length>3)}
+
+/* ============ Nivel de jugador y «LEVEL UP» (para todos los idiomas) ============ */
+// Nivel = raíz de la XP: los primeros niveles llegan rápido y luego cuesta más, como en un juego.
+const plvl=xp=>Math.floor(Math.sqrt(Math.max(0,xp)/20))+1;
+const plvlXp=n=>20*(n-1)*(n-1);
+const plvlPc=xp=>{const n=plvl(xp),a=plvlXp(n),b=plvlXp(n+1);return Math.round((xp-a)/(b-a)*100)};
+function levelUp(n){if(document.querySelector(".lvlup"))return;const L=level(),fr=uiFr();
+  const el=document.createElement("div");el.className="lvlup";el.setAttribute("role","status");
+  el.innerHTML=`<div class="lvlup-in"><div class="lvlup-blocks" aria-hidden="true">${Array.from({length:14},(_,i)=>`<i style="--i:${i}"></i>`).join("")}</div>
+    <p class="px lvlup-t">LEVEL UP!</p><p class="lvlup-n"><span>${fr?"Niveau":"Nivel"}</span><b class="px">${n}</b></p>
+    <p class="muted">${h(fr?(FR[L.name]||L.name):L.name)} · ${S.xp} XP</p><p class="lvlup-sig">${fr?`Encore ${plvlXp(n+1)-S.xp} XP pour le niveau ${n+1}`:`Te faltan ${plvlXp(n+1)-S.xp} XP para el nivel ${n+1}`}</p>
+    <button class="btn acc">${fr?"Continuer":"Seguir"} <kbd>Espacio</kbd></button></div>`;
+  const cierra=()=>{el.remove();window.removeEventListener("keydown",tecla,true)};
+  const tecla=e=>{if(e.key===" "||e.key==="Escape"||e.key==="Enter"){e.preventDefault();e.stopImmediatePropagation();cierra()}};
+  el.onclick=cierra;window.addEventListener("keydown",tecla,true);document.body.appendChild(el);try{confetti()}catch(e){}try{sfx(true)}catch(e){}
+  setTimeout(()=>{if(el.isConnected)cierra()},6000)}
+
+/* ============ Interfaz en francés ============ */
+// Se traduce la página ya pintada (texto y etiquetas), sin tocar lo que va marcado con lang="es"/"ja"/"ru"/"pt":
+// así las palabras que se aprenden nunca se traducen. Se activa con ?fr o con el botón ES/FR.
+const uiFr=()=>S.ui==="fr";
+const FR={"sin":"sans","aburrirte":"t'ennuyer","Aprende idiomas":"Apprends les langues","Elige un idioma y sigue el camino: cada nivel te dice qué hacer y cuándo pasar al siguiente. Empiezas desde cero.":"Choisis une langue et suis le chemin : chaque monde te dit quoi faire et quand passer au suivant. Tu pars de zéro.",
+  "días":"jours","Vocabulario":"Vocabulaire","Gramática":"Grammaire","Lectura":"Lecture","Escucha":"Écoute","Escritura":"Écriture","Expresión oral":"Expression orale","Estudio":"Étude","Práctica":"Entraînement","← Anterior":"← Précédent","Anterior":"Précédent","Espacio":"Espace","atrás":"retour","comprobar":"vérifier","español":"espagnol","ruso":"russe","portugués":"portugais","japonés":"japonais","inglés":"anglais","desde casa":"depuis chez toi","Camino completo":"Chemin terminé","día":"jour","tarjeta":"carte","tarjetas":"cartes","Inicio":"Accueil","Plan":"Plan","Ruso":"Russe","Portugués":"Portugais","Japonés":"Japonais","Español":"Espagnol","Inglés":"Anglais","Tarjetas":"Cartes","Teclado":"Clavier","Más ⋯":"Plus ⋯","Ir a…":"Aller à…",
+  "Aprender":"Apprendre","Leer":"Lire","Aprende idiomas":"Apprends les langues","¿Qué aprendes hoy?":"Tu apprends quoi aujourd'hui ?","¿Qué quieres aprender?":"Tu veux apprendre quoi ?","PASO 1":"ÉTAPE 1","PASO 2":"ÉTAPE 2",
+  "Empieza aquí ↓":"Commence ici ↓","Hazlos en orden. Si ya sabes algo, puedes saltar.":"Fais-les dans l'ordre. Si tu sais déjà, tu peux sauter.","Elige un idioma arriba y aquí verás sus 5 niveles, del primero al último.":"Choisis une langue en haut et tu verras ici tous ses niveaux.",
+  "Gratis · sin anuncios · con voz real":"Gratuit · sans pub · avec une vraie voix","Meta de hoy":"Objectif du jour","Aún no has practicado hoy.":"Tu ne t'es pas encore entraîné aujourd'hui.","5 minutos ahora":"5 minutes maintenant","Tu cinturón":"Ta ceinture","Más cosas del Dojo":"Plus de choses dans le Dojo","Guardar":"Enregistrer","Modo":"Mode",
+  "Todo con voz real ·":"Tout avec une vraie voix ·","🎧 o escúchalo sin mirar":"🎧 ou écoute sans regarder","dominadas":"maîtrisées","simulacros":"examens blancs","lecciones":"leçons","lecturas":"lectures",
+  "Lecciones":"Leçons","Todas las palabras":"Tous les mots","Test":"Test","Tabla y trucos":"Tableau et astuces","Tu camino":"Ton chemin","Superado":"Réussi","Empieza aquí":"Commence ici","Más adelante":"Plus tard","Ir →":"Y aller →",
+  "Empezar":"Commencer","Empezar →":"Commencer →","Seguir":"Continuer","Seguir →":"Continuer →","Repetir":"Refaire","Siguiente":"Suivant","Siguiente →":"Suivant →","¡A practicar!":"On s'entraîne !","🔊 Oír":"🔊 Écouter","Oír":"Écouter","oír":"écouter","elegir":"choisir","elegir ·":"choisir ·",
+  "Practica":"Entraîne-toi","Repaso de la lección anterior":"Révision de la leçon précédente","¿Qué has oído?":"Qu'as-tu entendu ?","¿Cuál es…?":"Lequel est… ?","¿Qué significa?":"Ça veut dire quoi ?","¿Cómo suena?":"Ça se prononce comment ?",
+  "¡Bien!":"Bien !","¡Eso es!":"C'est ça !","¡Perfecto!":"Parfait !","¡Muy bien!":"Très bien !","Casi. La buena es:":"Presque. La bonne réponse :","¡Nivel superado!":"Niveau réussi !","aciertos":"bonnes réponses","mejor racha":"meilleure série","Volver al camino":"Retour au chemin","Ver el siguiente nivel →":"Voir le niveau suivant →",
+  "🏆 Nivel superado. Repite cualquier lección cuando quieras.":"🏆 Niveau réussi. Refais n'importe quelle leçon quand tu veux.","Salir de la lección":"Quitter la leçon","Aciertos seguidos":"Bonnes réponses d'affilée","Escuchar otra vez":"Réécouter","Cargando…":"Chargement…",
+  "Todo mezclado":"Tout mélangé","Los que más fallo":"Ceux que je rate le plus","Dirección":"Sens","Todos":"Tous","Visto":"Vu","Significa":"Ça veut dire","Significado":"Sens","Ejemplo":"Exemple","Truco":"Astuce","🐢 Lento":"🐢 Lent","🎙 Dilo tú":"🎙 Dis-le","▶ Frase":"▶ Phrase","▶ Escuchar":"▶ Écouter","▶ Oír otra vez":"▶ Réécouter",
+  "Tarjetas de repaso":"Cartes de révision","¡Mazo terminado!":"Paquet terminé !","Volver a los mazos":"Retour aux paquets","← Mazos":"← Paquets","Toca o pulsa espacio para girar":"Touche ou appuie sur espace pour retourner","Nuevas por día":"Nouvelles par jour","otra vez":"encore","bien":"bien","nueva":"nouvelle","nuevas":"nouvelles","para repasar":"à réviser",
+  "📖 Lecturas":"📖 Lectures","← Lecturas":"← Lectures","Siguiente lectura →":"Lecture suivante →","Leer y escuchar · A1-A2":"Lire et écouter · A1-A2",
+  "Mecanografía":"Dactylographie","Dictado":"Dictée","palabras/min":"mots/min","Lluvia de palabras":"Pluie de mots","Escribe la palabra antes de que toque el suelo":"Tape le mot avant qu'il touche le sol","Escribe sin mirar · 5 idiomas":"Tape sans regarder · 5 langues","Números al oído":"Les nombres à l'oreille",
+  "Examen":"Examen","Simulacro":"Examen blanc","Simulacros":"Examens blancs","Calentamiento":"Échauffement","Empareja":"Associe","Rayo":"Éclair","Modo Rayo":"Mode Éclair","Temario":"Programme","Guía de estudio":"Guide d'étude","Formato":"Format","Tu objetivo:":"Ton objectif :","Tu resultado:":"Ton résultat :","Tu respuesta:":"Ta réponse :","Lo correcto:":"La bonne réponse :","Por qué:":"Pourquoi :",
+  "Comprobar":"Vérifier","Volver":"Retour","← Exámenes":"← Examens","Otra ronda":"Encore une manche","Otra vez":"Encore","Empezar de nuevo":"Recommencer","Repasar los fallos ahora":"Réviser mes erreurs maintenant","Acierto por sección":"Réussite par partie","Tus últimas notas":"Tes dernières notes","Tiempo":"Temps","Sin opciones, como el examen.":"Sans choix, comme à l'examen.",
+  "Examen · con reloj":"Examen · chronométré","Examen · con reloj, corrección al final":"Examen · chronométré, correction à la fin","Práctica · te corrige cada pregunta al momento":"Entraînement · correction immédiate","Estudio · ves la solución al momento":"Étude · tu vois la solution tout de suite","Toca las piezas en orden":"Touche les morceaux dans l'ordre",
+  "Tu cuenta":"Ton compte","Tu cuenta · amigos · liga":"Ton compte · amis · ligue","Cuentas y amigos":"Comptes et amis","Usuario":"Nom d'utilisateur","Contraseña":"Mot de passe","Entrar":"Se connecter","Crear cuenta":"Créer un compte","Ya tengo cuenta":"J'ai déjà un compte","Cerrar sesión":"Se déconnecter","¿Olvidaste la contraseña?":"Mot de passe oublié ?",
+  "Gratis · sin correo · sin anuncios":"Gratuit · sans e-mail · sans pub","Código de recuperación":"Code de récupération","Guárdalo ahora: no se vuelve a enseñar":"Garde-le maintenant : il ne sera plus affiché","Ya lo he guardado":"Je l'ai gardé","Recupera tu cuenta":"Récupère ton compte","Sin correo: con tu código":"Sans e-mail : avec ton code","Poner contraseña nueva":"Choisir un nouveau mot de passe","Contraseña nueva":"Nouveau mot de passe",
+  "Tu nombre (lo ven tus amigos)":"Ton nom (visible par tes amis)","Guardar nombre":"Enregistrer le nom","Tu usuario:":"Ton nom d'utilisateur :","Añadir amigo":"Ajouter un ami","Invitar a un amigo":"Inviter un ami","Invitar":"Inviter","Añadir":"Ajouter","Liga de la semana":"Ligue de la semaine","XP desde el lunes. Se reinicia cada semana.":"XP depuis lundi. Remise à zéro chaque semaine.","Regalos recibidos":"Cadeaux reçus",
+  "Aún no tienes amigos aquí. Pásales tu usuario":"Tu n'as pas encore d'amis ici. Donne-leur ton nom d'utilisateur","o el enlace de invitar.":"ou le lien d'invitation.","Enviar":"Envoyer","Aún no habéis hablado. ¡Salúdale!":"Vous n'avez pas encore parlé. Dis-lui bonjour !","Cambiar contraseña":"Changer le mot de passe","Descargar mis datos":"Télécharger mes données","Borrar mi cuenta":"Supprimer mon compte","Borrar para siempre":"Supprimer définitivement","Cancelar":"Annuler","Aceptar":"Accepter",
+  "🔔 Avisos en este dispositivo":"🔔 Notifications sur cet appareil","Activar avisos":"Activer les notifications","Desactivar":"Désactiver","Recordatorio de racha":"Rappel de série","Recordatorio diario":"Rappel quotidien","Hora":"Heure","⚡ Reto de hoy":"⚡ Défi du jour","⚡ Reto del día · cambia a medianoche":"⚡ Défi du jour · change à minuit","10 preguntas, las mismas para todos":"10 questions, les mêmes pour tous",
+  "Nadie lo ha hecho todavía. ¡Sé el primero!":"Personne ne l'a encore fait. Sois le premier !","Medallas":"Médailles","Ver medallas":"Voir les médailles","Plan y medallas":"Plan et médailles","Las 12 semanas":"Les 12 semaines","Semana":"Semaine","✓ Hecho":"✓ Fait","Hacer →":"Faire →","Hacer ahora":"Faire maintenant","Luchar →":"Combattre →",
+  "Manos libres":"Mains libres","Sin manos · sin mirar · sin internet":"Sans les mains · sans regarder · sans internet","Voces":"Voix","Voz del sistema":"Voix du système","Guardar para sin conexión":"Enregistrer pour hors ligne","Buscar":"Chercher","Atajos de teclado":"Raccourcis clavier","Cerrar · Esc":"Fermer · Échap","cerrar":"fermer","Salir":"Quitter","← Salir":"← Quitter","Espacio":"Espace","espacio":"espace",
+  "Principiante":"Débutant","Aprendiz":"Apprenti","Constante":"Régulier","Avanzado":"Avancé","Experto":"Expert","Maestro del dojo":"Maître du dojo","Leyenda":"Légende","Racha de días":"Série de jours","Prioridad":"Priorité","🏠 Desde casa":"🏠 Depuis chez toi","Certificados":"Certificats","Volver a la portada":"Retour à l'accueil","← Volver a la portada":"← Retour à l'accueil",
+  "Más secciones":"Plus de rubriques","Buscar o ir a…":"Chercher ou aller à…","Explícamelo mejor":"Explique-moi mieux","¿Lo has entendido?":"Tu as compris ?","Sí, la tenía bien":"Oui, je l'avais juste","No, la tenía mal":"Non, je l'avais fausse","Autoevalúate":"Auto-évalue-toi","Tu turno: dilo en voz alta":"À toi : dis-le à voix haute","¡Correcto!":"Correct !","Sigue así":"Continue comme ça","Objetivo conseguido":"Objectif atteint",
+  "Mundo":"Monde"};
+const FR_RE=[[/^A S D F: elegir · Espacio: (comprobar|siguiente) · Q: atrás$/,(m,a)=>`A S D F : choisir · Espace : ${a==="comprobar"?"vérifier":"suivant"} · Q : retour`],[/^(Nivel|Mundo) (\d+) de (\d+)$/,(m,t,a,b)=>`${t==="Mundo"?"Monde":"Niveau"} ${a} sur ${b}`],[/^Sigue: (.+) · (Nivel|Mundo) (\d+) →$/,(m,l,t,n)=>`Continue : ${FR[l]||l} · ${t==="Mundo"?"Monde":"Niveau"} ${n} →`],[/^(.+) · (\d+) XP$/,(m,r,x)=>`${FR[r]||r} · ${x} XP`],[/^Repasar (\d+) tarjetas?$/,"Réviser $1 carte(s)"],[/^(\d+) días?$/,"$1 jour(s)"],[/^Lección (\d+)$/,"Leçon $1"],[/^Lección (\d+) · aprende (\d+) de (\d+)$/,"Leçon $1 · apprends $2 sur $3"],[/^¡Lección (\d+) completada!$/,"Leçon $1 terminée !"],[/^Lección (\d+)$/,"Leçon $1"],
+  [/^(Nivel|Mundo) (\d+)( · empieza aquí| · superado| · Superado| · Empieza aquí| · Más adelante)?$/,(m,a,n,b)=>`${a==="Mundo"?"Monde":"Niveau"} ${n}${b?(" · "+(FR[b.slice(3)]||({"empieza aquí":"commence ici","superado":"réussi"})[b.slice(3)]||b.slice(3))):""}`],
+  [/^(Nivel|Mundo) (\d+) · (.+)$/,(m,t,n,r)=>`${t==="Mundo"?"Monde":"Niveau"} ${n} · ${r}`],[/^Seguir: lección (\d+) →$/,"Continuer : leçon $1 →"],[/^Empezar la lección 1 →$/,"Commencer la leçon 1 →"],[/^(\d+) de (\d+) lecciones$/,(m,a,b)=>`${a} leçon${a==="1"?"":"s"} sur ${b}`],
+  [/^(\d+)\/(\d+) (dominadas|lecciones|lecturas|simulacros)$/,(m,a,b,c)=>`${a}/${b} ${FR[c]}`],[/^Tu camino de (.+)$/,"Ton chemin : $1"],[/^Test de (.+)$/,"Test : $1"],[/^(\d+) días?$/,"$1 jour(s)"],[/^Faltan (\d+) días para (.+)$/,"Plus que $1 jours pour $2"],
+  [/^(.*)A S D F: responder · Espacio: siguiente(.*)$/,"$1A S D F : répondre · Espace : suivant$2"],[/^(.*)Flechas: moverte · Espacio: escuchar(.*)$/,"$1Flèches : se déplacer · Espace : écouter$2"]];
+const FR_SKIP='[lang^="es"],[lang="ja"],[lang^="ru"],[lang^="pt"],script,style,textarea,.no-tr';
+function frTxt(t){const tr=t.trim();if(!tr||tr.length>160)return null;let r=FR[tr];if(r==null){for(const [re,to] of FR_RE)if(re.test(tr)){r=tr.replace(re,to);break}}
+  return r==null||r===tr?null:t.replace(tr,r)}
+function traducir(root){if(!uiFr()||!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;const cambia=[];
+  while((n=w.nextNode())){const p=n.parentElement;if(!p||p.closest(FR_SKIP))continue;const r=frTxt(n.nodeValue);if(r)cambia.push([n,r])}
+  cambia.forEach(([n,r])=>n.nodeValue=r);
+  (root.querySelectorAll?root:document).querySelectorAll("[aria-label],[title],[placeholder],[data-key]").forEach(el=>{if(el.closest(FR_SKIP))return;for(const a of ["aria-label","title","placeholder","data-key"]){const v=el.getAttribute(a);if(v){const r=frTxt(v);if(r)el.setAttribute(a,r)}}})}
+let frObs=null;
+function frActiva(){document.documentElement.lang=uiFr()?"fr":"es";if(frObs){frObs.disconnect();frObs=null}if(!uiFr())return;
+  traducir(document.body);let pend=false;frObs=new MutationObserver(()=>{if(pend)return;pend=true;requestAnimationFrame(()=>{pend=false;traducir(document.body)})});
+  frObs.observe(document.body,{childList:true,subtree:true})}
+function uiCambia(l){S.ui=l;if(l==="fr"&&!S.camino)S.camino="es";if(l==="fr")S.camino="es";save();frActiva();render()}
+{const q=new URLSearchParams(location.search);if(q.has("fr")||q.get("ui")==="fr"||q.get("lang")==="fr"){S.ui="fr";S.camino="es"}else if(q.get("ui")==="es")S.ui="es"}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-ui]");if(b){e.preventDefault();uiCambia(uiFr()?"es":"fr")}});
+addEventListener("DOMContentLoaded",frActiva);setTimeout(frActiva,0);
+
 const CAMINO={
   ru:{n:"Ruso",w:"Привет",l:"ru",c:"ru",niv:[
     ["Las letras","Las 33 letras del cirílico: 5 iguales, 7 engañosas y 21 nuevas.",{v:"ru",k:"cirilico"},()=>lecHechas("cirilico"),()=>lecTotal("cirilico")],
@@ -1683,7 +1956,7 @@ const CAMINO={
     ["Frases y gramática","Pronombres, verbos en presente y los primeros casos.",{v:"ru",k:"rugram"},()=>lecHechas("rugram"),()=>lecTotal("rugram")],
     ["Leer y escuchar","Historias cortas con voz: café, metro, tienda, Kazán.",{v:"leer",lang:"ru"},()=>leidas("ru"),4],
     ["La universidad","Подфак, ТРКИ, residencia: lo que vas a vivir allí.",{v:"ru",k:"ruuni"},()=>lecHechas("ruuni"),()=>lecTotal("ruuni")],
-    ["Olimpiada SPbU · A1","Simulacros de la prueba escrita de ruso: casos, verbos, números y lectura.",{v:"exam",x:"rusa1",tab:"sims"},()=>hechos("rusa1"),3]]},
+    ["Olimpiada SPbU · A1","Simulacros de la prueba escrita de ruso: casos, verbos, números y lectura.",{v:"exam",x:"rusa1",tab:"partes"},()=>hechos("rusa1"),3]]},
   pt:{n:"Portugués",w:"Olá!",l:"pt-PT",c:"pt",niv:[
     ["Para sobrevivir","Lo de cada día en Portugal: saludar, comprar, moverte.",{v:"pt",k:"pt"},()=>lecHechas("pt"),()=>lecTotal("pt")],
     ["Los verbos","Ser, estar, ir, tener… y el «estou a fazer».",{v:"pt",k:"ptverbos"},()=>lecHechas("ptverbos"),()=>lecTotal("ptverbos")],
@@ -1707,6 +1980,14 @@ const CAMINO={
     ["Palabras N3","Avisos, noticias sencillas, el trabajo.",{v:"kana",k:"javocab3"},()=>lecHechas("javocab3"),()=>lecTotal("javocab3")],
     ["Nivel N2","El japonés de las noticias y la oficina.",{v:"kana",k:"jagram2"},()=>lecHechas("jagram2"),()=>lecTotal("jagram2")],
     ["Nivel N1","Lo más alto: escrito, formal y literario.",{v:"kana",k:"jagram1"},()=>lecHechas("jagram1"),()=>lecTotal("jagram1")]]},
+  es:{n:"Español",w:"¡Hola!",l:"es",c:"es",pixel:1,niv:[
+    ...ES_SETS.slice(0,6).map(k=>[ES_INFO[k][0],ES_INFO[k][2],{v:"es",k},()=>lecHechas(k),()=>lecTotal(k)]),
+    ["Lire et écouter · A1","Trois petites histoires avec la voix : Iheb, le resto halal, Akihabara.",{v:"leer",lang:"es"},()=>leidas("es"),3],
+    ...ES_SETS.slice(6,9).map(k=>[ES_INFO[k][0],ES_INFO[k][2],{v:"es",k},()=>lecHechas(k),()=>lecTotal(k)]),
+    ["Boss · Examen A1-A2","Trois échauffements au format du DELE. Bats le boss pour passer à la suite !",{v:"exam",x:"esa2",tab:"sims"},()=>hechos("esa2","c"),3],
+    ...ES_SETS.slice(9).map(k=>[ES_INFO[k][0],ES_INFO[k][2],{v:"es",k},()=>lecHechas(k),()=>lecTotal(k)]),
+    ["Lire et écouter · B1","Les six histoires, jusqu'au passé et aux projets.",{v:"leer",lang:"es"},()=>leidas("es"),6],
+    ["Boss final · DELE","Simulacres chronométrés jusqu'à dépasser 60 %. Après ça : le vrai DELE.",{v:"exam",x:"esa2",tab:"sims"},()=>hechos("esa2","s"),5]]},
   en:{n:"Inglés",w:"Hello",l:"en",c:"det",niv:[
     ["Tu punto de partida","Tres calentamientos fáciles del Duolingo Test para ver tu nivel.",{v:"exam",x:"det",tab:"sims"},()=>hechos("det","c"),3],
     ["Palabras y escucha","Empareja y Modo Rayo: vocabulario que cae siempre.",{v:"exam",x:"det",tab:"learn"},()=>Math.min(S.match?.det||0,5),5],
@@ -1717,9 +1998,9 @@ const CAMINO={
 function camEstado(id){const C=CAMINO[id];const ns=C.niv.map(([t,d,ir,f,nd],i)=>{const need=Math.max(1,typeof nd==="function"?nd():nd),v=Math.min(f(),need);return{i,t,d,ir,v,need,ok:v>=need}});
   const cur=ns.findIndex(n=>!n.ok);return{C,ns,cur:cur<0?ns.length:cur}}
 function camino(id,compacto,sel){const {C,ns,cur}=camEstado(id);
-  return `<ol class="camino ${compacto?"mini":""}" style="--c:var(--${C.c})">${ns.map(n=>{const est=n.ok?"ok":n.i===cur?"ahora":"luego";
-    return `<li class="cam-n ${est} ${sel&&n.ir.k===sel?"sel":""}"><button data-cam='${h(JSON.stringify(n.ir))}'><span class="cam-dot">${n.ok?"✓":n.i+1}</span>
-      <span class="cam-tx"><span class="eyebrow">Nivel ${n.i+1}${est==="ahora"?" · empieza aquí":est==="ok"?" · superado":""}</span><b>${h(n.t)}</b>${compacto?"":`<small>${h(n.d)}</small>`}
+  return `<ol class="camino ${compacto?"mini":""} ${C.pixel?"pixel":""}" style="--c:var(--${C.c})">${ns.map(n=>{const est=n.ok?"ok":n.i===cur?"ahora":"luego";
+    return `<li class="cam-n ${est} ${sel&&n.ir.k===sel?"sel":""}"><button data-cam='${h(JSON.stringify(n.ir))}'><span class="cam-dot">${n.ok?"✓":C.pixel?(ES_ICO[n.i]||n.i+1):n.i+1}</span>
+      <span class="cam-tx"><span class="eyebrow">${C.pixel?"Mundo":"Nivel"} ${n.i+1}${est==="ahora"?" · empieza aquí":est==="ok"?" · superado":""}</span><b>${h(n.t)}</b>${compacto?"":`<small>${h(n.d)}</small>`}
       <span class="cam-bar"><i style="width:${Math.round(n.v/n.need*100)}%"></i></span><small class="mono">${n.v}/${n.need}</small></span>${est==="ahora"&&!compacto?`<span class="btn acc cam-go">${n.v?"Seguir":"Empezar"} →</span>`:""}</button></li>`}).join("")}</ol>`}
 function bindCamino(){document.querySelectorAll("[data-cam]").forEach(b=>b.onclick=()=>{const r=JSON.parse(b.dataset.cam);if(route.v==="home"&&r.k&&KANA&&lecHechas(r.k)<lecTotal(r.k)){lecNueva(r.k,lecHechas(r.k));return}if(r.v==="leer"){lee=null}if(r.v==="exam"){go(r);loadBank(r.x).catch(e=>toast(e.message))}else go(r)});
   document.querySelectorAll("[data-camid]").forEach(b=>b.onclick=()=>{S.camino=b.dataset.camid;save();
@@ -1728,6 +2009,7 @@ function bindCamino(){document.querySelectorAll("[data-cam]").forEach(b=>b.oncli
 
 /* ============ Portada: los idiomas, con su progreso y accesos directos ============ */
 const IDIOMAS=[
+  {v:"es",n:"Español",w:"¡Hola!",l:"es",c:"es",sub:"Pour francophones : 16 mondes, de zéro au B1 en 8 mois, avec XP et boss.",sets:ES_SETS,a:[["Aprender",{v:"es"}],["Tarjetas",{v:"cards"}],["Leer",{v:"leer",lang:"es"}],["Teclado",{v:"teclas",lang:"es"}]]},
   {v:"ru",n:"Ruso",w:"Привет",l:"ru",c:"ru",sub:"Desde cero: cirílico, palabras, gramática y vida universitaria.",sets:["cirilico","ruvocab","rugram","ruuni"],a:[["Aprender",{v:"ru"}],["Tarjetas",{v:"cards"}],["Leer",{v:"leer",lang:"ru"}],["Teclado",{v:"teclas",lang:"ru"}]]},
   {v:"pt",n:"Portugués",w:"Olá!",l:"pt-PT",c:"pt",sub:"De Portugal: día a día, verbos, trabajo de guía y trámites.",sets:["pt","ptverbos","falsos","tramites"],a:[["Aprender",{v:"pt"}],["Tarjetas",{v:"cards"}],["Leer",{v:"leer",lang:"pt"}],["Teclado",{v:"teclas",lang:"pt"}]]},
   {v:"kana",n:"Japonés",w:"こんにちは",l:"ja",c:"n5",sub:"Desde cero hasta el N1: comprar, comer, moverse, kana, kanji, gramática y el japonés de Osaka.",sets:["hira","kata","kanji","vocab","kansai",...JA_EXTRA],a:[["Aprender",{v:"kana"}],["Tarjetas",{v:"cards"}],["Examen N5",{v:"exam",x:"n5",tab:"sims"}],["Teclado",{v:"teclas",lang:"ja"}]]},
@@ -1750,7 +2032,7 @@ function go0(r){if(r.v!=="leer")lee=null;if(r.v!=="teclas"&&tk){clearInterval(tk
 function render(){
   const v=route.v, app=$("#app");
   if(v==="run"){app.innerHTML=viewRun();bindRun();return}
-  app.innerHTML=topBar()+'<main class="wrap">'+(v==="home"?viewHome():v==="exam"?viewExam():v==="result"?viewResult():v==="guide"?viewGuide():v==="certs"?viewCerts():v==="plan"?viewPlan():v==="teclas"?viewTeclas():v==="leer"?viewLeer():v==="cards"?viewCards():v==="rayo"?viewRayo():v==="kana"||v==="pt"||v==="ru"?viewKana():v==="libre"?viewLibre():v==="social"?viewSocial():v==="clase"?viewClase():v==="perdido"?viewPerdido():v==="leccion"?viewLeccion():"")+"</main>";
+  app.innerHTML=topBar()+'<main class="wrap">'+(v==="home"?viewHome():v==="exam"?viewExam():v==="result"?viewResult():v==="guide"?viewGuide():v==="certs"?viewCerts():v==="plan"?viewPlan():v==="teclas"?viewTeclas():v==="leer"?viewLeer():v==="cards"?viewCards():v==="rayo"?viewRayo():v==="kana"||v==="pt"||v==="ru"||v==="es"?viewKana():v==="libre"?viewLibre():v==="social"?viewSocial():v==="clase"?viewClase():v==="perdido"?viewPerdido():v==="leccion"?viewLeccion():"")+"</main>";
   bindCommon();
   if(v==="cards")bindCards(); if(v==="rayo")bindRayo(); if(v==="guide")bindGuide(); if(v==="certs")bindCerts(); if(v==="plan")bindPlan(); if(v==="teclas")bindTeclas(); if(v==="leer")bindLeer(); document.querySelectorAll("[data-golee]").forEach(b=>b.onclick=()=>go({v:"leer",lang:b.dataset.golee})); if(v==="home"){bindPlanBtns();bindIdiomas();bindCamino();if(!KANA)loadKana().then(()=>{if(route.v==="home")render()}).catch(()=>{})} if(v==="kana"||v==="pt"||v==="ru")bindCamino(); if(v==="exam")bindLearn(); if(v==="kana"||v==="pt"||v==="ru")bindKana(); if(v==="libre")bindLibre(); if(v==="social")bindSocial(); if(v==="clase")bindClase(); if(v==="perdido")bindPerdido(); if(v==="leccion")bindLeccion(); bindVoz(); if(window.dojoFx)dojoFx(v);
 }
@@ -1759,12 +2041,12 @@ function topBar(){
   const nb=(v,l,kk)=>`<button data-go="${v}" data-key="${kk}" ${cur===v?'aria-current="page"':""}>${l}</button>`;
   return `<header class="top"><div class="top-in">
     <button class="brand" data-go="home" aria-label="Inicio"><span class="brand-mark"></span>Dojo</button>
-    <nav class="nav">${nb("home","Inicio","H")}${nb("plan","Plan","O")}${nb("ru","Ruso","R")}${nb("pt","Portugués","P")}${nb("kana","Japonés","K")}${nb("cards","Tarjetas","T")}${nb("teclas","Teclado","E")}<button data-cmd class="nav-mas" aria-label="Más secciones">Más ⋯</button></nav>
+    <nav class="nav">${nb("home","Inicio","H")}${S.ui==="fr"?nb("es","Español","Y"):""}${nb("plan","Plan","O")}${uiFr()?"":nb("ru","Ruso","R")+nb("pt","Portugués","P")+nb("kana","Japonés","K")}${nb("cards","Tarjetas","T")}${nb("teclas","Teclado","E")}<button data-cmd class="nav-mas" aria-label="Más secciones">Más ⋯</button></nav>
     <div class="stats">
-      ${socBtn()}
+      <button class="ui-btn" data-ui title="Idioma de la página · Langue de la page">${uiFr()?"FR":"ES"}</button>${socBtn()}
       <button class="cmd-btn" data-cmd aria-label="Buscar o ir a…"><span aria-hidden="true">⌕</span><span class="cmd-t">Ir a…</span><kbd>/</kbd></button>
       <span class="stat" title="Racha de días"><svg class="flame" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 0C8 4 13 6 13 11a6 6 0 0 1-12 0c0-3 2-4 2-7 2 2 2 3 2 4 1-2 2-5 2-8z" fill="${streakAlive()?"var(--warn)":"var(--line)"}"/></svg>${S.streak||0}</span>
-      <span class="stat" title="Experiencia · ${h(L.name)}">${S.xp} XP</span>
+      <span class="stat lvl-stat" title="Experiencia · ${h(L.name)}"><b class="px">Nv ${plvl(S.xp)}</b><span class="lvl-bar"><i style="width:${plvlPc(S.xp)}%"></i></span>${S.xp} XP</span>
     </div>
   </div></header>
   <nav class="mnav" aria-label="Secciones">${[["home","試","Inicio"],["plan","標","Plan"],["kana","あ","Kana"],["pt","ポ","Portugués"],["ru","露","Ruso"],["libre","耳","Libre"]].map(([v,k,l])=>`<button data-go="${v}" ${cur===v||(v==="home"&&cur==="exam")?'aria-current="page"':""}><span lang="ja">${k}</span>${l}</button>`).join("")}<button data-cmd aria-label="Más secciones: tarjetas, teclado, guía, certificados…"><span aria-hidden="true">⋯</span>Más</button></nav>`;
@@ -1772,13 +2054,13 @@ function topBar(){
 
 /* ============ Portada ============ */
 function ringSvg(p,size=84,stroke=9){const r=(size-stroke)/2,c=2*Math.PI*r;return `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" aria-hidden="true"><circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="var(--bubble)" stroke-width="${stroke}"/><circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="var(--accent)" stroke-width="${stroke}" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c*(1-Math.min(1,p))}" transform="rotate(-90 ${size/2} ${size/2})"/></svg>`}
-function examDone(x){return Object.keys(S.exams[x]).length}
-const EX_GLYPH={aws:"雲",toefl:"英",ielts:"語",n5:"日",det:"話",az900:"蒼",psm:"回",mat:"数",ingb2:"英",rusa1:"露"};
+function examDone(x){return Object.keys(S.exams[x]).filter(k=>!k.startsWith("p:")).length}
+const EX_GLYPH={aws:"雲",toefl:"英",ielts:"語",n5:"日",det:"話",az900:"蒼",psm:"回",mat:"数",ingb2:"英",rusa1:"露",esa2:"ñ"};
 // Olimpiadas de Rusia 2027: qué prueba prepara cada banco y cuándo es (las teclas 1-3 abren cada uno)
 const RU27=[["mat","2027-01-25","Faltan {d} días para HSE","HSE · test 1 Mathematics: desde el 25-01-2027 · Financiera · Economics: hasta el 1-03-2027"],
   ["ingb2","2027-03-01","La etapa cierra en {d} días","Financiera · Economics: test de inglés B2, hasta el 1-03-2027 · vale también para el inglés B1 de SPbU (27-01 a 15-03-2027)"],
   ["rusa1","2027-01-27","Faltan {d} días para SPbU","SPbU · Management: ruso A1 escrito (léxico, gramática y lectura), del 27-01 al 15-03-2027"]];
-function ru27Home(){
+function ru27Home(){if(uiFr())return "";
   return `<section class="ru27" aria-labelledby="ru27t"><div class="sec-title reveal"><h2 id="ru27t"><span class="num">RUSIA 2027 · OLIMPIADAS</span>Tus exámenes de las olimpiadas</h2><span class="muted">Online con cámara · cada pregunta con la solución explicada</span></div>
     <div class="exams">${RU27.map(([x,f,para,cuando],i)=>{const E=EX[x],d=dayDiff(today(),f),best=lastScore(x);
       return `<button class="exam-card reveal" style="--c:var(--${x})" data-exam="${x}" data-key="${i+1}"><span class="glyph" aria-hidden="true">${EX_GLYPH[x]}</span><span class="prio casa">${d>0?para.replace("{d}",d):"Ya en fechas"}</span>
@@ -1786,7 +2068,7 @@ function ru27Home(){
         <span class="muted" style="font-size:14.5px">${h(E.blurb)}</span>
         <span class="ru27-f">📅 ${h(cuando).replace(/(\d)-(\d)/g,"$1&#8209;$2")}</span>
         <span class="meta"><span>${examDone(x)}/33 hechos</span><span>${best?"Última: "+h(best):"Sin empezar"}</span></span></button>`}).join("")}</div>
-    <p class="muted ru27-nota reveal">Empieza por un calentamiento en modo Estudio: ves la solución de cada pregunta al momento. Los fallos pasan solos a tus tarjetas.</p></section>`}
+    <p class="muted ru27-nota reveal">Entra en cada examen y empieza por «Por partes»: el examen real dividido en trozos de 10 a 35 minutos, con 10 modelos cada uno. En «Temario» tienes las técnicas de cada tipo de pregunta con ejemplos resueltos.</p></section>`}
 function viewHome(){
   const L=level(), dn=S.daily.d===today()?S.daily.n:0, p=dn/S.goal;
   const due=dueCards().length;
@@ -1812,14 +2094,14 @@ function viewHome(){
     <div><p class="eyebrow reveal">Gratis · sin anuncios · con voz real</p>
       <h1 class="reveal">Aprende idiomas<br>sin <span class="red">aburrirte</span>.</h1>
       <p class="lead reveal">Elige un idioma y sigue el camino: cada nivel te dice qué hacer y cuándo pasar al siguiente. Empiezas desde cero.</p>
-      <div class="cta reveal">${sig?`<button class="btn acc" data-cam='${h(JSON.stringify(sig.ir))}'>Sigue: ${h(est.C.n)} · Nivel ${sig.i+1} →</button>`:`<a class="btn acc" href="#elige" data-lenis-anchor>Empieza aquí ↓</a>`}${due?`<button class="btn ghost" data-go="cards">Repasar ${due} ${due===1?"tarjeta":"tarjetas"}</button>`:""}</div></div>
+      <div class="cta reveal">${sig?`<button class="btn acc" data-cam='${h(JSON.stringify(sig.ir))}'>Sigue: ${h(est.C.n)} · ${est.C.pixel?"Mundo":"Nivel"} ${sig.i+1} →</button>`:`<a class="btn acc" href="#elige" data-lenis-anchor>Empieza aquí ↓</a>`}${due?`<button class="btn ghost" data-go="cards">Repasar ${due} ${due===1?"tarjeta":"tarjetas"}</button>`:""}</div></div>
     <div class="today mini reveal"><div class="ring">${ringSvg(p)}<div><div class="eyebrow">Meta de hoy</div><div style="font:900 30px var(--f-display)">${dn} / ${S.goal}</div></div></div>
       <div class="goal-row"><span class="pill">${h(L.name)} · ${S.xp} XP</span><span class="pill">🔥 ${S.streak||0} ${S.streak===1?"día":"días"}</span></div></div>
   </section>
   ${!practicedToday&&S.last?`<div class="banner"><span><b>Aún no has practicado hoy.</b> Tu racha de ${S.streak} días se pierde a medianoche.</span><button class="btn acc" data-quick="1">5 minutos ahora</button></div>`:""}
   ${ru27Home()}
   <section id="elige" class="elige"><div class="sec-title reveal"><h2><span class="num">PASO 1</span>¿Qué quieres aprender?</h2></div>
-    <div class="cam-tabs" role="tablist">${Object.entries(CAMINO).map(([k,C])=>{const e=camEstado(k);return `<button role="tab" class="cam-tab reveal" style="--c:var(--${C.c})" data-camid="${k}" aria-selected="${k===cid}"><span class="idioma-w" lang="${C.l}">${h(C.w)}</span><b>${C.n}</b><small class="mono">${e.cur>=e.ns.length?"Camino completo":"Nivel "+(e.cur+1)+" de "+e.ns.length}</small></button>`}).join("")}
+    <div class="cam-tabs" role="tablist">${Object.entries(CAMINO).sort(([a],[b])=>uiFr()?(b==="es")-(a==="es"):0).map(([k,C])=>{const e=camEstado(k);return `<button role="tab" class="cam-tab reveal" style="--c:var(--${C.c})" data-camid="${k}" aria-selected="${k===cid}"><span class="idioma-w" lang="${C.l}">${h(C.w)}</span><b>${C.n}</b><small class="mono">${e.cur>=e.ns.length?"Camino completo":(C.pixel?"Mundo ":"Nivel ")+(e.cur+1)+" de "+e.ns.length}</small></button>`}).join("")}
       <button class="cam-tab reveal" style="--c:var(--az900)" data-go="certs"><span class="idioma-w">🏠</span><b>Certificados</b><small class="mono">desde casa</small></button></div></section>
   <section class="reveal"><div class="sec-title"><h2 id="camTit"><span class="num">PASO 2</span>${cid?"Tu camino de "+h(CAMINO[cid].n.toLowerCase()):"Tu camino"}</h2><span class="muted">Hazlos en orden. Si ya sabes algo, puedes saltar.</span></div>
     <div id="camBox">${cid?camino(cid):`<p class="muted cam-vacio">Elige un idioma arriba y aquí verás sus 5 niveles, del primero al último.</p>`}</div></section>
@@ -1839,10 +2121,12 @@ function lastScore(x){const l=[...S.hist].reverse().find(r=>r.x===x);return l?l.
 
 /* ============ Vista de un examen ============ */
 function viewExam(){
-  const x=route.x,E=EX[x],tab=route.tab||"sims",mode=route.mode||"exam";
-  const tabs=[["sims","Simulacros"],["learn","Aprende"],["drill","Por secciones"],["tricks","Trucos"],["format","Formato"],["progress","Progreso"]];
+  const x=route.x,E=EX[x],tab=route.tab||(route.tab=tabDe(x)),mode=route.mode||"exam";
+  const tabs=[...(PARTES_X.has(x)?[["partes","Por partes"],["temario","Temario"]]:[]),["sims","Simulacros"],["learn","Aprende"],["drill","Por secciones"],["tricks","Trucos"],["format","Formato"],["progress","Progreso"]];
   let body="";
-  if(tab==="sims"){
+  if(tab==="partes"&&PARTES_X.has(x)){body=partesVista(x)}
+  else if(tab==="temario"&&PARTES_X.has(x)){body=temarioVista(x)}
+  else if(tab==="sims"){
     const tile=(key,label,sub,easy)=>{const r=S.exams[x][key];return `<button class="tile ${r?"done":""} ${easy?"easy":""}" data-start="${key}"><span class="b">${r?Math.round(r.best*100):""}</span><span class="n">${label}</span><small>${r?h(r.s):sub}</small></button>`};
     body=`<div class="mode-pick"><span class="eyebrow">Modo</span><div class="seg" role="group">
       <button data-mode="exam" aria-pressed="${mode==="exam"}">Examen · con reloj</button><button data-mode="study" aria-pressed="${mode==="study"}">Estudio · ves la solución al momento</button></div></div>
@@ -1885,27 +2169,28 @@ function lineChart(hs){
 }
 
 /* ============ Corredor de preguntas ============ */
-async function startRun(x,key,mode,items,title){
+async function startRun(x,key,mode,items,title,opts={}){
   try{await loadBank(x)}catch(e){toast(e.message);return}
   if(!items){if(key==="full")items=buildExam(x,0,false,true);else items=buildExam(x,+key.slice(1),key[0]==="c")}
   if(!items.length){toast("Este examen aún no tiene preguntas cargadas");return}
   const per=EX[x].per||(x==="aws"?{mcq:120,multi:120}:{mcq:50,fill:45,order:60,multi:60,open:0});
   let secs=items.reduce((a,it)=>a+(per[it.q.t]??50)+(it.q.t==="open"?(it.set.sec==="writing"?(/Task 2|Discussion/.test(it.set.task)?600:420):90):0),0);
-  run={x,key,mode,items,i:0,ans:{},title,start:Date.now(),limit:mode==="exam"?secs:0,plays:{},checked:{},rub:{}};
+  if(opts.min)secs=opts.min*60;
+  run={x,key,mode,items,i:0,ans:{},title,start:Date.now(),limit:mode==="exam"?secs:0,plays:{},checked:{},rub:{},part:opts.part||null};
   route={v:"run",x};document.body.dataset.x=x;render();
 }
 function viewRun(){
   const it=run.items[run.i],s=it.set,q=it.q,x=run.x,n=run.items.length;
   const hasCtx=(s.passage&&q.t!=="open"&&s.sec!=="speaking")||s.audio;
   const showCtx=hasCtx&&!(q.t==="open");
-  const ctx=showCtx?`<aside class="ctx" ${x==="n5"?'lang="ja"':x==="rusa1"?'lang="ru"':""}>${s.audio?audioBox(it):""}${s.passage&&s.sec!=="listening"?`<div class="passage">${h(s.passage)}</div>`:""}</aside>`:"";
+  const ctx=showCtx?`<aside class="ctx" ${x==="n5"?'lang="ja"':x==="rusa1"?'lang="ru"':x==="esa2"?'lang="es"':""}>${s.audio?audioBox(it):""}${s.passage&&s.sec!=="listening"?`<div class="passage">${h(s.passage)}</div>`:""}</aside>`:"";
   return `<div class="run"><div class="run-top"><div class="run-top-in">
       <button class="x-btn" id="quit" data-key="Esc">Salir</button>
       <div class="progress" aria-label="Pregunta ${run.i+1} de ${n}"><i style="width:${(run.i)/n*100}%"></i></div>
       <span class="mono" style="font-weight:700">${run.i+1}/${n}</span>
-      ${run.limit?`<span class="timer" id="timer">${fmtTime(run.limit)}</span>`:`<span class="pill">Estudio</span>`}
+      ${run.limit?`<span class="timer" id="timer">${fmtTime(run.limit)}</span>`:`<span class="pill">${run.part?"Práctica":"Estudio"}</span>`}
     </div></div>
-    <div class="stage ${showCtx?"":"solo"}">${ctx}<section class="qbox" ${x==="n5"?'lang="ja"':x==="rusa1"?'lang="ru"':""}>
+    <div class="stage ${showCtx?"":"solo"}">${ctx}<section class="qbox" ${x==="n5"?'lang="ja"':x==="rusa1"?'lang="ru"':x==="esa2"?'lang="es"':""}>
       <div class="qtask"><span class="pill">${h(SEC_LABEL[s.sec]||s.sec)}</span><span class="eyebrow">${h(s.task)}</span></div>
       ${q.t==="open"?openTask(it):q.t==="order"&&s.passage?`<div class="passage" style="font-style:italic" lang="en">“${h(s.passage)}”</div>`:""}
       ${q.t!=="open"?`<div class="qtext">${run.mode==="study"?hl(q.q,x):h(q.q)}</div>`:""}
@@ -1914,8 +2199,8 @@ function viewRun(){
     </section></div>
     <div class="dock"><div class="dock-in">
       <button class="btn ghost" id="prev" data-key="Q" ${run.i?"":"disabled"}>← Anterior</button>
-      <span class="kbd">${q.t==="mcq"||q.t==="multi"?KB_OPC.slice(0,q.o.length).toUpperCase().split("").join(" ")+": elegir · ":""}Espacio: ${run.mode==="study"&&q.t!=="open"&&!run.checked[run.i]?"comprobar":"siguiente"} · Q: atrás${it.set.audio?" · E: oír":""}</span>
-      ${run.mode==="study"&&q.t!=="open"&&!run.checked[run.i]?`<button class="btn acc" id="check" data-key="Espacio">Comprobar</button>`:`<button class="btn acc" id="next" data-key="Espacio">${run.i===n-1?"Terminar":"Siguiente →"}</button>`}
+      <span class="kbd">${q.t==="mcq"||q.t==="multi"?KB_OPC.slice(0,q.o.length).toUpperCase().split("").join(" ")+": elegir · ":""}${q.t==="real"&&!run.checked[run.i]?"Intro: comprobar":"Espacio: "+((run.mode==="study"||q.t==="real")&&q.t!=="open"&&!run.checked[run.i]?"comprobar":"siguiente")} · Q: atrás${it.set.audio?" · E: oír":""}</span>
+      ${(run.mode==="study"||q.t==="real")&&q.t!=="open"&&!run.checked[run.i]?`<button class="btn acc" id="check" data-key="Espacio">Comprobar</button>`:`<button class="btn acc" id="next" data-key="Espacio">${run.i===n-1?"Terminar":"Siguiente →"}</button>`}
     </div></div></div>`;
 }
 function audioBox(it){
@@ -1939,6 +2224,9 @@ function answerUI(it){
     return `<p class="pill warn" style="margin:0 0 10px">Elige ${need===2?"DOS":need===3?"TRES":need}: marca y desmarca</p><div class="opts">${ord.map((oi,k)=>{let c=sel.includes(oi)?"sel":"";if(chk){if(q.a.includes(oi))c="right";else if(sel.includes(oi))c="wrong"}
       return `<button class="opt multi ${c}" data-m="${oi}" ${chk?"disabled":""}><span class="bub">${kbL(k)}</span><span>${h(q.o[oi])}</span></button>`}).join("")}</div>`;
   }
+  if(q.t==="real"){const st=a||{};
+    if(!chk)return `<p class="muted" style="margin:0 0 8px">Como en el examen: sin opciones. Resuélvelo en papel y escribe solo el resultado.</p><input class="fill-in" id="realIn" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Tu resultado (p. ej. 8, -2, 1/3 o x = 2, x = 5)" value="${h(st.txt||"")}">`;
+    return `<span class="pill">Tu resultado: ${h(st.txt||"(en blanco)")}</span>`}
   if(q.t==="fill")return `<input class="fill-in" id="fill" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Escribe la palabra" value="${h(a||"")}" ${chk?"disabled":""}>`;
   if(q.t==="order"){
     const picked=a||[];const pool=shuffle(q.w.map((_,i)=>i),rng(hashStr("o"+it.set.id))).filter(i=>!picked.includes(i));
@@ -1953,18 +2241,23 @@ function isRight(it,a){
   if(q.t==="multi")return Array.isArray(a)&&a.length===q.a.length&&q.a.every(i=>a.includes(i));
   if(q.t==="fill")return a!=null&&q.a.some(v=>norm(v)===norm(a));
   if(q.t==="order")return Array.isArray(a)&&a.map(i=>q.w[i]).join(" ")===q.a;
+  if(q.t==="real")return a!=null&&a.ok===true;
   return null;
 }
-function solText(q){return q.t==="fill"?q.a[0]:q.t==="order"?q.a:q.t==="multi"?q.a.map(i=>q.o[i]).join(" + "):q.o[q.a]}
-function mineText(q,a){if(a==null||(Array.isArray(a)&&!a.length))return "(sin responder)";return q.t==="mcq"?q.o[a]:q.t==="multi"?a.map(i=>q.o[i]).join(" + "):q.t==="order"?a.map(k=>q.w[k]).join(" "):a}
+function solText(q){return q.t==="real"?q.a:q.t==="fill"?q.a[0]:q.t==="order"?q.a:q.t==="multi"?q.a.map(i=>q.o[i]).join(" + "):q.o[q.a]}
+function mineText(q,a){if(a==null||(Array.isArray(a)&&!a.length))return "(sin responder)";if(q.t==="real")return a.txt||"(sin responder)";return q.t==="mcq"?q.o[a]:q.t==="multi"?a.map(i=>q.o[i]).join(" + "):q.t==="order"?a.map(k=>q.w[k]).join(" "):a}
 /* Resalta las frases que deciden la respuesta en AWS: aprender a verlas es medio examen */
 const AWS_KEYS=/(LEAST operational overhead|LEAST amount of operational effort|MOST cost-effective|most cost-effective|cheapest|lowest cost|MOST secure|most secure|highly available|minimal downtime|lowest possible network latency|lowest latency|fastest|in real time|near real time|without managing servers|automatically|exactly once|in the order|millisecond|microsecond|RTO|RPO|must not|without|any second|simplest|Choose TWO)/g;
 function hl(text,x){const s=h(text);return x==="aws"?s.replace(AWS_KEYS,"<mark>$1</mark>"):s}
 function feedbackHTML(it){
   if(!run.checked[run.i]||it.q.t==="open")return "";
+  if(it.q.t==="real"){const q=it.q,st=run.ans[run.i]||{};
+    const marca=st.ok===true?`<b>${st.auto?"¡Correcto! Coincide con la solución.":"Marcada como bien."}</b>`:st.ok===false?`<b>Fallo apuntado: volverá en tus tarjetas hasta que te salga.</b>`:`<b>¿Tu resultado es el mismo, aunque esté escrito de otra forma?</b><div class="row"><button class="btn acc" data-real="1">Sí, la tenía bien</button><button class="btn ghost" data-real="0">No, la tenía mal</button></div>`;
+    return `<div class="feedback ${st.ok===false?"bad":st.ok?"ok":""}"><div>Tu resultado: <b>${h(st.txt||"(en blanco)")}</b> · Lo correcto: <b>${h(q.a)}</b></div><span lang="es"><b>Cómo se resuelve:</b>\n${h(q.e||"")}</span>${marca}${st.ok===false?tecnicaHTML(run.x,it):""}</div>`}
   const ok=isRight(it,run.ans[run.i]);const q=it.q;
   const sol=solText(q);
-  return `<div class="feedback ${ok?"ok":"bad"}"><b>${ok?"¡Correcto!":"Respuesta: "+h(sol)}</b><span lang="es">${h(q.e||"")}</span></div>`;
+  if(ok)return `<div class="feedback ok"><b>¡Correcto!</b><span lang="es">${h(q.e||"")}</span></div>`;
+  return `<div class="feedback bad"><div>Tu respuesta: <b>${h(mineText(q,run.ans[run.i]))}</b></div><div>Lo correcto: <b>${h(sol)}</b></div><span lang="es"><b>Por qué:</b> ${h(q.e||"")}</span>${tecnicaHTML(run.x,it)}</div>`;
 }
 function openTask(it){
   const s=it.set,isW=s.sec==="writing",rep=s.task==="Listen and Repeat";
@@ -1994,11 +2287,13 @@ function openTask(it){
 let timerInt=null,talkInt=null;
 function bindRun(){
   const it=run.items[run.i],q=it.q;
-  $("#quit").onclick=()=>{clearInterval(timerInt);go({v:"exam",x:run.x,tab:"sims"})};
+  $("#quit").onclick=()=>{clearInterval(timerInt);go({v:"exam",x:run.x,tab:run.part?"partes":"sims"})};
   $("#prev").onclick=()=>{run.i--;rerun()};
   const nx=$("#next"),ck=$("#check");
   if(nx)nx.onclick=()=>{collect();if(run.i===run.items.length-1)finish();else{run.i++;rerun()}};
-  if(ck)ck.onclick=()=>{collect();run.checked[run.i]=true;const ok=isRight(it,run.ans[run.i]);sfx(ok);if(!ok)addCard(qid(run.x,it));rerun()};
+  if(ck)ck.onclick=()=>{collect();run.checked[run.i]=true;if(q.t==="real"){const st=(run.ans[run.i]??={});if(autoOk(st.txt,q.a)){st.ok=true;st.auto=true;sfx(true)}rerun(true);return}const ok=isRight(it,run.ans[run.i]);sfx(ok);if(!ok)addCard(qid(run.x,it));rerun()};
+  document.querySelectorAll("[data-real]").forEach(b=>b.onclick=()=>{const st=(run.ans[run.i]??={});st.ok=b.dataset.real==="1";st.auto=false;sfx(st.ok);rerun(true)});
+  const ri=$("#realIn");if(ri){ri.oninput=()=>{(run.ans[run.i]??={}).txt=ri.value};ri.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();(ck||nx).click()}};ri.focus()}
   document.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{run.ans[run.i]=+b.dataset.o;rerun(true)});
   document.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{const v=+b.dataset.m,cur=run.ans[run.i]||[];run.ans[run.i]=cur.includes(v)?cur.filter(i=>i!==v):[...cur,v];rerun(true)});
   document.querySelectorAll("[data-pick]").forEach(b=>b.onclick=()=>{run.ans[run.i]=[...(run.ans[run.i]||[]),+b.dataset.pick];rerun(true)});
@@ -2442,7 +2737,7 @@ function cmdItems(){
     if(nx)add("Empezar",`${E.short} · ${simName(nx)} (el siguiente que te falta)`,()=>startRun(x,nx,"exam",null,E.short+" · "+simName(nx)));
     add("Estudiar",`${E.short} · ${simName(nx||"s1")} en modo estudio`,()=>startRun(x,nx||"s1","study",null,E.short+" · "+simName(nx||"s1")));
     if(E.full)add("Empezar",`${E.short} · examen real completo`,()=>startRun(x,"full","exam",null,E.short+" · Examen real"))});
-  Object.entries(KSETS).forEach(([k,[n,j]])=>{const v=KEXT(k)||"kana",g={pt:"Portugués",ru:"Ruso",kana:"Kana"}[v];
+  Object.entries(KSETS).forEach(([k,[n,j]])=>{const v=KEXT(k)||"kana",g={pt:"Portugués",ru:"Ruso",es:"Español",kana:"Kana"}[v];
     add(g,`${n} ${j} · tabla`,()=>go({v,k}),"",k);add(g,`${n} · test`,()=>go({v,k,kt:"test"}),"",k+" examen practicar");if(v==="kana")add(g,`${n} · dibuja`,()=>go({v,k,kt:"dibuja"}),"",k+" escribir trazar")});
   VOZ_JA.forEach(([k,n,d])=>add("Voz",`Voz japonesa ${n} · ${d}${(S.voz||"nanami")===k?" (la que tienes)":""}`,()=>{S.voz=k;save();render();sayJa("こんにちは！いっしょに がんばろうね。")},"",k));
   add("Voz","Voz japonesa del sistema",()=>{S.voz="sys";save();render();sayJa("こんにちは！いっしょに がんばろうね。")});
@@ -2492,7 +2787,7 @@ document.addEventListener("keydown",e=>{
   // Sobre un botón enfocado con Tab, Intro y Espacio hacen lo suyo (accesibilidad)
   const onCtl=ae&&ae!==document.body&&/BUTTON|^A$|SUMMARY/.test(tag)&&(k==="Enter"||k===" ");
   const v=route.v,act=b=>{if(kbClick(b))e.preventDefault()};
-  const enPreguntas=(v==="cards"&&deck)||v==="rayo"||v==="leccion"||v==="teclas"||(v==="leer"&&lee)||(v==="exam"&&route.tab==="learn")||((v==="kana"||v==="pt"||v==="ru")&&route.kt==="test");
+  const enPreguntas=(v==="cards"&&deck)||v==="rayo"||v==="leccion"||v==="teclas"||(v==="leer"&&lee)||(v==="exam"&&route.tab==="learn")||((v==="kana"||v==="pt"||v==="ru"||v==="es")&&route.kt==="test");
   if(v!=="run"&&!e.shiftKey&&!enPreguntas){const to={h:"home",o:"plan",e:"teclas",k:"kana",p:"pt",r:"ru",l:"libre",t:"cards",g:"guide",f:"social"}[lk];if(to&&!(v==="libre"&&lk==="r")){e.preventDefault();if(to==="cards")deck=null;go({v:to});return}}
   if(v==="run"&&run){
     const it=run.items[run.i],q=it.q;
@@ -2508,9 +2803,10 @@ document.addEventListener("keydown",e=>{
   if(onCtl)return;
   if(k==="Escape"){e.preventDefault();if(kSheet&&$("[data-kclose]")?.offsetParent){act($("[data-kclose]"));return}
     if(v==="result"||v==="rayo")go({v:"exam",x:route.x,tab:"sims"});else if(v==="clase")go({v:"social"});else if(v==="exam"&&route.tab&&route.tab!=="sims"){route.tab="sims";render()}else if(v!=="home")go({v:"home"});return}
-  if(e.shiftKey&&(k==="ArrowUp"||k==="ArrowDown")&&(v==="kana"||v==="pt"||v==="ru")){const ss=[...document.querySelectorAll("[data-kset]")];if(ss.length){e.preventDefault();const i=Math.max(0,ss.findIndex(b=>b.classList.contains("on")));ss[(i+(k==="ArrowDown"?1:-1)+ss.length)%ss.length].click()}return}
+  if(e.shiftKey&&(k==="ArrowUp"||k==="ArrowDown")&&(v==="kana"||v==="pt"||v==="ru"||v==="es")){const ss=[...document.querySelectorAll("[data-kset]")];if(ss.length){e.preventDefault();const i=Math.max(0,ss.findIndex(b=>b.classList.contains("on")));ss[(i+(k==="ArrowDown"?1:-1)+ss.length)%ss.length].click()}return}
   if(e.shiftKey&&(k==="ArrowLeft"||k==="ArrowRight")){const ts=[...document.querySelectorAll('#app [role="tab"]')];if(ts.length){e.preventDefault();const i=Math.max(0,ts.findIndex(t=>t.getAttribute("aria-selected")==="true"));ts[(i+(k==="ArrowRight"?1:-1)+ts.length)%ts.length].click()}return}
   if(v==="home"&&/^[1-9]$/.test(k)){act(document.querySelectorAll(".exam-card[data-exam]")[+k-1]);return}
+  if(v==="exam"&&route.tab==="partes"&&k==="Enter"){act(document.querySelector("[data-part]:not(.done)")||document.querySelector("[data-part]"));return}
   if(v==="exam"&&(route.tab||"sims")==="sims"){
     if(k==="Enter"){const done=S.exams[route.x]||{},keys=[...document.querySelectorAll("[data-start]")].map(b=>b.dataset.start).filter(x=>x!=="full");act($(`[data-start="${keys.find(x=>!done[x])||keys[0]}"]`));return}
     if(lk==="m"){act($(`[data-mode="${(route.mode||"exam")==="exam"?"study":"exam"}"]`));return}}
@@ -2536,7 +2832,7 @@ document.addEventListener("keydown",e=>{
     if(/^[1-5]$/.test(k)){act(document.querySelectorAll("[data-ml]")[+k-1]);return}
     if(/^[a-e]$/.test(lk)){act(document.querySelectorAll("[data-mr]")["abcde".indexOf(lk)]);return}
     return}
-  if((v==="kana"||v==="pt"||v==="ru")&&KANA){
+  if((v==="kana"||v==="pt"||v==="ru"||v==="es")&&KANA){
     const tab=route.kt||"ruta",d=/^Digit[123]$/.test(e.code)?+e.code.slice(5):0;
     if(e.shiftKey&&d){act(document.querySelectorAll("[data-kt]")[d-1]);return}
     if(tab==="tabla"){
@@ -2602,12 +2898,15 @@ function viewResult(){
     <div><h1 style="font-size:clamp(28px,4vw,40px)">${h(r.band.s)} ${r.band.pass?'<span class="pill ok">Objetivo conseguido</span>':'<span class="pill warn">Sigue así</span>'}</h1><p class="muted">${h(r.band.sub)}</p>
     <div class="secbars">${Object.entries(r.per).map(([sec,v])=>`<div class="secbar"><span>${SEC_LABEL[sec]}</span><span class="t"><i style="width:${v[0]/v[1]*100}%"></i></span><span class="mono">${Math.round(v[0]/v[1]*100)}%</span></div>`).join("")}</div>
     <div class="row" style="margin-top:16px"><span class="pill ok">+${r.gained} XP</span><span class="pill">${wrong.length} fallos guardados en tus tarjetas</span></div></div></section>
-    <div class="row" style="margin-bottom:24px">${r.reto?`<button class="btn acc" data-go="social">⚡ ${cuenta?"Ver cómo van tus amigos":"Crea tu cuenta y compite con amigos"}</button>`:""}<button class="btn ${r.reto?"ghost":"acc"}" data-exam="${x}">Volver a ${EX[x].short}</button>${wrong.length?`<button class="btn ghost" data-go="cards">Repasar los fallos ahora</button>`:""}</div>
-    <div class="sec-title"><h2>Repaso de fallos</h2><span class="muted">Lee el truco de cada uno: aquí se aprende</span></div>
+    <div class="row" style="margin-bottom:24px">${r.reto?`<button class="btn acc" data-go="social">⚡ ${cuenta?"Ver cómo van tus amigos":"Crea tu cuenta y compite con amigos"}</button>`:""}<button class="btn ${r.reto?"ghost":"acc"}" data-exam="${x}">Volver a ${EX[x].short}</button>${r.key&&r.key.startsWith("p:")?`<button class="btn ghost" data-next-part="${h(r.key)}" data-pm="${h(r.mode||"exam")}">Siguiente modelo de esta parte →</button>`:""}${wrong.length?`<button class="btn ghost" data-go="cards">Repasar los fallos ahora</button>`:""}</div>
+    ${PARTES_X.has(x)&&wrong.length?(()=>{const c={};wrong.forEach(({it})=>{const t=temaDe(x,it);const k=t?t.id:"";(c[k]??={t,task:it.set.task,n:0}).n++});
+      const top=Object.values(c).sort((a,b)=>b.n-a.n).slice(0,3);
+      return `<div class="card"><h3 style="margin-top:0">Para mejorar más rápido</h3><p class="muted" style="margin-top:0">Lo que más has fallado en esta parte. Repasa la técnica y repite la parte con el siguiente modelo.</p>${top.map(o=>`<div class="kv"><span>${h(o.t?o.t.titulo:o.task)} · ${o.n} ${o.n===1?"fallo":"fallos"}</span>${o.t?`<button class="btn ghost" data-tema="${h(o.t.id)}" data-tx="${x}">Ver la técnica</button>`:""}</div>`).join("")}</div>`})():""}
+    <div class="sec-title"><h2>Repaso de fallos</h2><span class="muted">Qué pusiste, lo correcto y cómo se resuelve</span></div>
     <div class="review" ${x==="n5"?'lang="ja"':x==="rusa1"?'lang="ru"':""}>${wrong.length?wrong.map(({it,i})=>{const q=it.q;const sol=solText(q);const mine=mineText(q,r.ans[i]);
-      return `<div class="rv"><span class="eyebrow">${h(it.set.task)}</span><div class="q">${hl(q.q,x)}</div><div><span class="pill bad">Tú: ${h(mine)}</span> <span class="pill ok">Bien: ${h(sol)}</span></div><div class="muted" lang="es">${h(q.e||"")}</div>${aiOn?`<button class="btn ghost" style="justify-self:start;padding:8px 14px" data-explain="${i}">Explícamelo mejor</button><div id="ex${i}"></div>`:""}</div>`}).join(""):'<p class="muted">Ni un fallo. Prueba el siguiente simulacro o sube a modo examen.</p>'}</div>`;
+      return `<div class="rv"><span class="eyebrow">${h(it.set.task)}</span><div class="q">${hl(q.q,x)}</div><div><span class="pill bad">Tú: ${h(mine)}</span> <span class="pill ok">Bien: ${h(sol)}</span></div><div class="muted" lang="es" style="white-space:pre-line">${h(q.e||"")}</div>${PARTES_X.has(x)?tecnicaHTML(x,it,true):""}${aiOn?`<button class="btn ghost" style="justify-self:start;padding:8px 14px" data-explain="${i}">Explícamelo mejor</button><div id="ex${i}"></div>`:""}</div>`}).join(""):'<p class="muted">Ni un fallo. Prueba el siguiente simulacro o sube a modo examen.</p>'}</div>`;
 }
-function isRightAns(it,a){const q=it.q;if(q.t==="mcq")return a===q.a;if(q.t==="multi")return Array.isArray(a)&&a.length===q.a.length&&q.a.every(i=>a.includes(i));if(q.t==="fill")return a!=null&&q.a.some(v=>norm(v)===norm(a));if(q.t==="order")return Array.isArray(a)&&a.map(i=>q.w[i]).join(" ")===q.a;return true}
+function isRightAns(it,a){const q=it.q;if(q.t==="real")return a!=null&&a.ok===true;if(q.t==="mcq")return a===q.a;if(q.t==="multi")return Array.isArray(a)&&a.length===q.a.length&&q.a.every(i=>a.includes(i));if(q.t==="fill")return a!=null&&q.a.some(v=>norm(v)===norm(a));if(q.t==="order")return Array.isArray(a)&&a.map(i=>q.w[i]).join(" ")===q.a;return true}
 
 /* ============ Tarjetas con repetición espaciada (desliza: derecha = la sé, izquierda = otra vez) ============ */
 const BOX_DAYS=[0,1,3,7,16,35];
@@ -2615,7 +2914,7 @@ function addCard(id){const c=S.srs[id];S.srs[id]={b:0,due:today()};if(!c&&Object
 function dueCards(){const t=today();return Object.entries(S.srs).filter(([,c])=>c.due<=t).map(([id])=>id)}
 let deck=null;
 // Mazos: fallos de exámenes + uno por idioma con las fichas de kana.json (id «k:set:carácter»)
-const MAZOS={ru:{n:"Ruso",f:"🇷🇺",w:"Привет",sets:["cirilico","ruvocab","rugram","ruuni"]},pt:{n:"Portugués",f:"🇵🇹",w:"Olá",sets:["pt","ptverbos","falsos","tramites"]},
+const MAZOS={es:{n:"Español",f:"🇪🇸",w:"¡Hola!",sets:ES_SETS},ru:{n:"Ruso",f:"🇷🇺",w:"Привет",sets:["cirilico","ruvocab","rugram","ruuni"]},pt:{n:"Portugués",f:"🇵🇹",w:"Olá",sets:["pt","ptverbos","falsos","tramites"]},
   ja:{n:"Japonés",f:"🇯🇵",w:"こんにちは",sets:["hira","kata","vocab","kanji","kansai",...JA_EXTRA]},x:{n:"Fallos de exámenes",f:"📝",w:"✗→✓",sets:[]}};
 const mazoDe=id=>{if(!id.startsWith("k:"))return "x";const set=id.split(":")[1];return Object.keys(MAZOS).find(m=>MAZOS[m].sets.includes(set))||"x"};
 const tarNuevasDia=()=>S.tarNuevas??10;
@@ -2644,7 +2943,7 @@ function viewCards(){
     return `<div class="ex-head"><div><span class="eyebrow">Repetición espaciada · vuelve justo antes de olvidarla</span><h1 style="margin-top:8px">Tarjetas</h1>
       <p class="muted" style="max-width:60ch">Cada día, ${tarNuevasDia()} palabras nuevas por idioma y las que te tocan repasar. Lo que sabes vuelve en 1, 3, 7, 16 y 35 días; lo que fallas, hoy mismo.</p></div></div>
       <div class="mazos">${Object.entries(MAZOS).map(([m,M])=>{const p=tarPendientes(m).length,nv=m==="x"?0:Math.min(tarNuevas(m,99).length,Math.max(0,tarNuevasDia()-tarNuevasHoy(m)));
-        return `<button class="mazo reveal" data-mazo="${m}" style="--c:var(--${({ru:"ru",pt:"pt",ja:"n5",x:"hanko"})[m]})"><span class="mazo-w" ${m==="ja"?'lang="ja"':m==="ru"?'lang="ru"':""}>${M.w}</span><b>${M.f} ${M.n}</b>
+        return `<button class="mazo reveal" data-mazo="${m}" style="--c:var(--${({ru:"ru",pt:"pt",es:"es",ja:"n5",x:"hanko"})[m]})"><span class="mazo-w" ${m==="ja"?'lang="ja"':m==="ru"?'lang="ru"':""}>${M.w}</span><b>${M.f} ${M.n}</b>
           <span class="mazo-n"><span><b>${p}</b> para repasar</span>${m==="x"?"":`<span><b>${KANA?nv:"…"}</b> nuevas</span>`}</span>${p+nv?`<span class="mazo-go">Empezar →</span>`:`<span class="muted">${m==="x"?"Los fallos de los simulacros entran aquí":"Al día ✓"}</span>`}</button>`}).join("")}</div>
       <div class="row" style="margin-top:16px;align-items:center">${tot?`<button class="btn acc" data-mazo="">Repasar todo lo pendiente (${tot})</button>`:""}
         <label class="lib-row" style="margin:0">Nuevas por día <select class="inp" id="tarN">${[5,10,15,20,30].map(n=>`<option ${n===tarNuevasDia()?"selected":""}>${n}</option>`).join("")}</select></label></div>`}
@@ -2820,12 +3119,12 @@ async function sendChat(text){
 
 /* ============ Kana y kanji: tabla, test y dibujo ============ */
 let KANA=null, kq=null, kSel=null, kSheet=false;
-const KSETS={...Object.fromEntries(JA_EXTRA.map(k=>[k,JA_INFO[k]])),hira:["Hiragana","ひらがな","La base: se escribe con ella todo lo japonés."],kata:["Katakana","カタカナ","Palabras extranjeras: コーヒー, テレビ, スペイン."],kanji:["Kanji N5","漢字","Los ~100 kanji que entran en el N5."],vocab:["Vocabulario N5","ことば","Las palabras del día a día que caen en el N5."],kansai:["Kansai y calle","関西弁","No entra en el examen: es para dejar a los japoneses con la boca abierta."],pt:["Para vivir allí","Olá!","Lo de cada día en Portugal, con humor."],falsos:["Falsos amigos","≠","Las palabras que traicionan a los hispanohablantes."],tramites:["Trámites","NIF","El papeleo para vivir y estudiar en Portugal."],ptverbos:["Verbos","Sou/Estou","Ser, estar, ir, tener… y el «estou a fazer» de Portugal."],rugram:["Gramática","Я/Мы","Pronombres, verbos en presente y los primeros casos."],cirilico:["Alfabeto cirílico","Аа","Las 33 letras: 5 iguales, 7 engañosas y 21 nuevas."],ruvocab:["Palabras y frases","Привет","Lo básico para sobrevivir, con la pronunciación."],ruuni:["Estudiar en Rusia","ВУЗ","La universidad por dentro: подфак, ТРКИ, residencia…"]};
-const KGRUPO={kana:["hira","kata","kanji","vocab","kansai",...JA_EXTRA],pt:["pt","ptverbos","falsos","tramites"],ru:["cirilico","ruvocab","rugram","ruuni"]};
+const KSETS={...ES_INFO,...Object.fromEntries(JA_EXTRA.map(k=>[k,JA_INFO[k]])),hira:["Hiragana","ひらがな","La base: se escribe con ella todo lo japonés."],kata:["Katakana","カタカナ","Palabras extranjeras: コーヒー, テレビ, スペイン."],kanji:["Kanji N5","漢字","Los ~100 kanji que entran en el N5."],vocab:["Vocabulario N5","ことば","Las palabras del día a día que caen en el N5."],kansai:["Kansai y calle","関西弁","No entra en el examen: es para dejar a los japoneses con la boca abierta."],pt:["Para vivir allí","Olá!","Lo de cada día en Portugal, con humor."],falsos:["Falsos amigos","≠","Las palabras que traicionan a los hispanohablantes."],tramites:["Trámites","NIF","El papeleo para vivir y estudiar en Portugal."],ptverbos:["Verbos","Sou/Estou","Ser, estar, ir, tener… y el «estou a fazer» de Portugal."],rugram:["Gramática","Я/Мы","Pronombres, verbos en presente y los primeros casos."],cirilico:["Alfabeto cirílico","Аа","Las 33 letras: 5 iguales, 7 engañosas y 21 nuevas."],ruvocab:["Palabras y frases","Привет","Lo básico para sobrevivir, con la pronunciación."],ruuni:["Estudiar en Rusia","ВУЗ","La universidad por dentro: подфак, ТРКИ, residencia…"]};
+const KGRUPO={es:ES_SETS,kana:["hira","kata","kanji","vocab","kansai",...JA_EXTRA],pt:["pt","ptverbos","falsos","tramites"],ru:["cirilico","ruvocab","rugram","ruuni"]};
 // Idiomas «de fuera» (portugués y ruso): mismo formato de fichas, cada uno con su voz grabada
-const KEXT=set=>KGRUPO.pt.includes(set)?"pt":KGRUPO.ru.includes(set)?"ru":"";
+const KEXT=set=>KGRUPO.pt.includes(set)?"pt":KGRUPO.ru.includes(set)?"ru":KGRUPO.es.includes(set)?"es":"";
 const KPT=set=>!!KEXT(set);
-const KLANGS={pt:"pt-PT",ru:"ru-RU"};
+const KLANGS={pt:"pt-PT",ru:"ru-RU",es:"es-ES"};
 const kGv=()=>KGRUPO[route.v]&&route.v!=="kana"?route.v:"kana";
 function kLang(set){return KPT(set)?KLANGS[KEXT(set)]:"ja"}
 function kSpeak(set,t){KPT(set)?sayPT(t,set):sayJa(t)}
@@ -2898,10 +3197,10 @@ function kDetail(set){
 }
 function viewKana(){
   if(!KANA){loadKana().then(render).catch(e=>toast(e.message));return `<p class="muted" style="padding:40px 0">Cargando…</p>`}
-  const camId=({ru:"ru",pt:"pt",kana:"ja"})[route.v],ce=camEstado(camId),camSet=ce.ns[ce.cur]?.ir?.k;
+  const camId=({ru:"ru",pt:"pt",es:"es",kana:"ja"})[route.v],ce=camEstado(camId),camSet=ce.ns[ce.cur]?.ir?.k;
   const grp=KGRUPO[kGv()], set=grp.includes(route.k)?route.k:grp.includes(camSet)?camSet:grp[0], tab=kWord(set)&&route.kt==="dibuja"?"tabla":(route.kt||"ruta"), L=KANA[set];
   const known=L.filter(i=>kKnown(set,i.c)).length;
-  const kl=route.v==="ru"?"ru":route.v==="pt"?"pt-PT":"ja";
+  const kl=route.v==="ru"?"ru":route.v==="pt"?"pt-PT":route.v==="es"?"es":"ja";
   const sw=grp.map(k=>[k,KSETS[k]]).map(([k,[n,j]])=>`<button class="kset ${k===set?"on":""}" data-kset="${k}"><span lang="${kl}">${j}</span><b>${n}</b><small class="mono">${KANA[k].filter(i=>kKnown(k,i.c)).length}/${KANA[k].length}</small></button>`).join("");
   let body="";
   if(tab==="ruta"){body=rutaVista(camId,set)}
@@ -2922,7 +3221,7 @@ function viewKana(){
       <p class="muted" style="font-size:14px">Ahora: <b lang="ja" style="font-size:22px">${h(c)}</b> ${h(set==="kanji"?(L.find(i=>i.c===c)||{}).m:(L.find(i=>i.c===c)||{}).r)}</p></div></div>`;
   }
   const tabs=[["ruta","Lecciones"],...(set==="cirilico"?[["tabla","Todas las letras"],["test","Test"]]:kWord(set)?[["tabla","Todas las palabras"],["test","Test"]]:[["tabla","Tabla y trucos"],["test","Test"],["dibuja","Dibuja"]])];
-  return `<div class="ex-head"><div>${route.v==="ru"?`<span class="eyebrow">Desde cero · para la beca y la universidad</span><h1 class="k-tit"><span class="ptv">Русский</span> desde cero</h1>`:route.v==="pt"?`<span class="eyebrow">Portugal · para vivir y estudiar</span><h1 class="k-tit"><span class="ptv">Português</span> de Portugal</h1>`:`<span class="eyebrow">Desde cero hasta el N1 · empieza aquí</span><h1 class="k-tit"><span lang="ja">にほんご</span>, paso a paso</h1>`}</div></div>
+  return `<div class="ex-head"><div>${route.v==="ru"?`<span class="eyebrow">Desde cero · para la beca y la universidad</span><h1 class="k-tit"><span class="ptv">Русский</span> desde cero</h1>`:route.v==="es"?`<span class="eyebrow px">Monde par monde · de zéro au B1 en 8 mois</span><h1 class="k-tit"><span class="ptv" lang="es">¡Español!</span> en mode jeu</h1>`:route.v==="pt"?`<span class="eyebrow">Portugal · para vivir y estudiar</span><h1 class="k-tit"><span class="ptv">Português</span> de Portugal</h1>`:`<span class="eyebrow">Desde cero hasta el N1 · empieza aquí</span><h1 class="k-tit"><span lang="ja">にほんご</span>, paso a paso</h1>`}</div></div>
     ${tab==="ruta"?"":camino(camId,true,set)}${route.v!=="kana"||tab==="ruta"?"":vozPicker(true)}
     <div class="tabs" role="tablist">${tabs.map(([k,l])=>`<button role="tab" data-kt="${k}" aria-selected="${tab===k}">${l}</button>`).join("")}</div><p class="kbd kb-line">${({tabla:"Flechas: moverte · Espacio: escuchar",test:"A S D F: responder · Espacio: siguiente",dibuja:"Retroceso: borrar · V: guía · Intro: otra"})[tab]} · Shift+←→: pestañas · Shift+↑↓: conjunto · / buscar · ? ayuda</p>${body}`;
 }
@@ -3027,10 +3326,15 @@ function dojoFx(v){
 /* ============ Enlaces comunes ============ */
 function bindCommon(){
   document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{if(b.dataset.go==="cards")deck=null;go({v:b.dataset.go})});
-  document.querySelectorAll("[data-exam]").forEach(b=>b.onclick=()=>{go({v:"exam",x:b.dataset.exam,tab:"sims"});loadBank(b.dataset.exam).catch(e=>toast(e.message))});
+  document.querySelectorAll("[data-exam]").forEach(b=>b.onclick=()=>{go({v:"exam",x:b.dataset.exam,tab:tabDe(b.dataset.exam)});loadBank(b.dataset.exam).catch(e=>toast(e.message))});
   document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{route.tab=b.dataset.tab;render()});
   document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{route.mode=b.dataset.mode;render()});
   document.querySelectorAll("[data-start]").forEach(b=>b.onclick=()=>{const k=b.dataset.start;startRun(route.x,k,route.mode||"exam",null,EX[route.x].short+" · "+(k[0]==="c"?"Calentamiento "+k.slice(1):"Simulacro "+k.slice(1)))});
+  document.querySelectorAll("[data-part]").forEach(b=>b.onclick=()=>startParte(b.dataset.part,+b.dataset.k));
+  document.querySelectorAll("[data-tema]").forEach(b=>b.onclick=()=>go({v:"exam",x:b.dataset.tx,tab:"temario",tema:b.dataset.tema}));
+  if(route.v==="exam"&&route.tab==="temario"&&route.tema){const el=document.getElementById("tema-"+route.tema);if(el){el.open=true;setTimeout(()=>el.scrollIntoView({block:"start",behavior:"smooth"}),60)}}
+  document.querySelectorAll("[data-real-fmt]").forEach(b=>b.onclick=()=>{S.realMat=b.dataset.realFmt==="1";save();render()});
+  document.querySelectorAll("[data-next-part]").forEach(b=>b.onclick=()=>{const [,id,k]=b.dataset.nextPart.split(":");startParte(id,(+k+1)%modelosDe(PARTE_BY_ID[id]),b.dataset.pm)});
   document.querySelectorAll("[data-drill]").forEach(b=>b.onclick=async()=>{const x=route.x;await loadBank(x);startRun(x,null,"study",buildDrill(x,b.dataset.drill),EX[x].short+" · "+SEC_LABEL[b.dataset.drill])});
   document.querySelectorAll("[data-rayo]").forEach(b=>b.onclick=()=>{rayo=null;go({v:"rayo",x:route.x})});
   document.querySelectorAll("[data-explain]").forEach(b=>b.onclick=()=>{const r=route.res,it=r.items[+b.dataset.explain];const q=it.q;

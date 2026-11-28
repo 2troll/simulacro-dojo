@@ -16,7 +16,7 @@ SECS = {"reading", "listening", "vocab", "grammar", "writing", "speaking",
         "azcloud", "azarch", "azgov", "theory", "team", "events", "artifacts",
         # Olimpiadas de Rusia 2027: matemáticas en inglés y números del ruso A1
         "algebra", "funcs", "logs", "seqs", "trig", "geom", "prob", "words", "numbers"}
-EXAMENES = ("aws", "toefl", "ielts", "n5", "det", "az900", "psm", "mat", "ingb2", "rusa1")
+EXAMENES = ("aws", "toefl", "ielts", "n5", "det", "az900", "psm", "mat", "ingb2", "rusa1", "esa2")
 
 
 def cargar(ruta):

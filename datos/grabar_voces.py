@@ -121,9 +121,14 @@ def textos_es():
     for s, L in _kana().items():
         if not isinstance(L, list):  # «lecturas» y «numeros» no son listas de fichas
             continue
+        if re.fullmatch(r"es\d+", s):  # curso de Iheb: se lee el español; el significado está en francés
+            for it in L:
+                out += [it["c"].replace(" / ", ", "), it.get("f", "")]
+            continue
         for it in L:
             out.append("Se lee " + it["r"] if s in ("hira", "kata") else it.get("m", ""))
             out.append(it.get("fe", ""))
+    out += [f["o"] for lec in _kana().get("lecturas", {}).get("es", []) for f in lec["f"]]
     return [t for t in dict.fromkeys(out) if t]
 
 
